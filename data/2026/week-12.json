@@ -2,8 +2,8 @@
   "season": 2026,
   "week": 12,
   "status": "partial",
-  "capturedAt": "2026-11-28T19:15:00-05:00",
-  "robTiebreaker": null,
+  "capturedAt": "2026-11-28T19:21:00-05:00",
+  "robTiebreaker": 43,
   "completedGames": 5,
   "expectedGames": 16,
   "games": [
@@ -251,15 +251,7 @@
       "awayScore": null,
       "homeScore": null,
       "winner": null,
-      "pick": null
-    },
-    {
-      "away": "SEA",
-      "home": "SF",
-      "awayScore": null,
-      "homeScore": null,
-      "winner": null,
-      "pick": null
+      "pick": "NE"
     },
     {
       "away": "WAS",
@@ -267,7 +259,15 @@
       "awayScore": null,
       "homeScore": null,
       "winner": null,
-      "pick": null
+      "pick": "WAS"
+    },
+    {
+      "away": "SEA",
+      "home": "SF",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": "SF"
     },
     {
       "away": "LV",
@@ -275,7 +275,7 @@
       "awayScore": null,
       "homeScore": null,
       "winner": null,
-      "pick": null
+      "pick": "CLE"
     },
     {
       "away": "CAR",
@@ -283,7 +283,7 @@
       "awayScore": null,
       "homeScore": null,
       "winner": null,
-      "pick": null
+      "pick": "TB"
     }
   ],
   "players": [
@@ -464,7 +464,7 @@
       "points": 3,
       "seasonPoints": 102,
       "rank": 3,
-      "tiebreaker": null,
+      "tiebreaker": 43,
       "picks": [
         "LAR",
         "CHI",
@@ -477,11 +477,11 @@
         "NYJ",
         "MIN",
         "JAC",
-        null,
-        null,
-        null,
-        null,
-        null
+        "NE",
+        "WAS",
+        "SF",
+        "CLE",
+        "TB"
       ],
       "pickStatuses": [
         "observed",
@@ -495,11 +495,11 @@
         "observed",
         "observed",
         "observed",
-        "unobserved",
-        "unobserved",
-        "unobserved",
-        "unobserved",
-        "unobserved"
+        "observed",
+        "observed",
+        "observed",
+        "observed",
+        "observed"
       ]
     },
     {
@@ -1154,10 +1154,12 @@
     "source": "CBS Pick'em Week 12 partial standings screenshot supplied by user",
     "images": [
       "IMG_1348.png",
-      "IMG_1349.jpeg"
+      "IMG_1349.jpeg",
+      "IMG_1350.jpeg",
+      "IMG_1351.jpeg"
     ],
     "poolSize": 20
   },
   "oddsNote": "Paired archived pregame moneylines from LineSmart; DEN-PIT uses DraftKings at 2:45 PM ET Nov 27. No-vig probabilities normalized before rounding. No closing lines or pool ownership asserted for games not yet played.",
-  "snapshotNote": "First eleven matchups follow visible CBS columns. Remaining five matchups are ordered by published kickoff schedule, not verified CBS column order. Rob's visible unlocked picks are recorded as observed but may change; hidden or offscreen picks and tiebreakers remain null. Explicit dashes for completed games are no_pick, distinct from unobserved. Nov 28 screenshot confirms fifth completed matchup and first six Sunday picks; remaining games remain unobserved."
+  "snapshotNote": "Nov 28 CBS standings and personal pick-sheet screenshots confirm five completed games, all 16 of Rob's submitted picks, and his Monday tiebreaker of 43. Game order follows the CBS pick sheet, with Washington-Arizona before Seattle-San Francisco; first eleven also match the visible standings columns. Unplayed picks remain subject to change before kickoff. Other players' hidden picks and tiebreakers remain unobserved; explicit dashes for completed games are no_pick. JAC is retained as the existing CBS pick code for Jacksonville (JAX)."
 }
