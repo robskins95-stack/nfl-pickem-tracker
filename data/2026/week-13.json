@@ -15,10 +15,10 @@
       "homeScore": null,
       "winner": null,
       "pick": null,
-      "awayPoolPicks": null,
-      "homePoolPicks": null,
-      "awayPoolPct": null,
-      "homePoolPct": null,
+      "awayPoolPicks": 9,
+      "homePoolPicks": 8,
+      "awayPoolPct": 45,
+      "homePoolPct": 40,
       "awayMoneyline": -120,
       "homeMoneyline": -100,
       "awayImpliedWinPct": 54.55,
@@ -72,7 +72,26 @@
         "observedAt": "2026-12-03T16:06:40Z",
         "retrievedOn": "2026-12-03"
       },
-      "closingOdds": null
+      "closingOdds": null,
+      "noPickPoolPicks": 3,
+      "noPickPoolPct": 15,
+      "ownershipSnapshot": {
+        "source": "User-reported CBS pick counts",
+        "observedAt": "2026-12-03T20:21-05:00",
+        "poolSize": 20,
+        "submittedPicks": 17,
+        "awayPicks": 9,
+        "homePicks": 8,
+        "noPicks": 3,
+        "awaySubmittedPct": 52.94,
+        "homeSubmittedPct": 47.06
+      },
+      "initialOwnershipProjection": {
+        "awayPct": 70,
+        "homePct": 30,
+        "source": "Pregame conversational estimate",
+        "note": "Two-team projection did not explicitly model no-picks."
+      }
     },
     {
       "away": "CIN",
@@ -950,7 +969,7 @@
   "finalGameTotal": null,
   "weeklyWinners": [],
   "oddsNote": "Initial weekly pregame snapshot, not sportsbook opening lines or closing odds. Primary values are source-reported consensus prices as displayed on the 9:37 AM ET board on Dec 3; exact individual quote times and aggregation method are not supplied. FanDuel paired lines are an independent cross-check; exact quote timestamps unavailable. Top-level odds are the initial snapshot for dashboard compatibility; preserve initialOdds when refreshing or recording closingOdds. No-vig percentages normalize paired raw implied probabilities and are rounded to two decimals.",
-  "snapshotNote": "Market-only snapshot. CBS game order and actual pool selections, ownership, results and tiebreakers not yet collected. Games use primary board schedule order and team identities; reconcile by team pair, not array index, when importing CBS picks. Do not treat null picks as submitted no-picks.",
+  "snapshotNote": "Initial market snapshot plus user-reported aggregate KC @ LAR ownership. Individual CBS selections, remaining ownership, results and tiebreakers not yet collected. Games use primary board schedule order and team identities; reconcile by team pair, not array index, when importing CBS picks. Do not treat null picks as submitted no-picks.",
   "marketSnapshot": {
     "source": "Gridiron & Wine NFL odds board",
     "sourceUrl": "https://gridironandwine.com/nfl/games/odds/",
