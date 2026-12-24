@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "status": "current",
-  "capturedAt": "2026-12-24T11:00:00Z",
+  "status": "final",
+  "capturedAt": "2026-12-24T11:04:00Z",
   "robTiebreaker": 37,
   "completedGames": 15,
   "expectedGames": 15,
@@ -82,12 +82,12 @@
       "homeScore": 32,
       "winner": "TB",
       "pick": "TB",
-      "awayPoolPicks": null,
-      "homePoolPicks": null,
-      "noPickPoolPicks": null,
-      "awayPoolPct": null,
-      "homePoolPct": null,
-      "noPickPoolPct": null,
+      "awayPoolPicks": 7,
+      "homePoolPicks": 12,
+      "noPickPoolPicks": 1,
+      "awayPoolPct": 35,
+      "homePoolPct": 60,
+      "noPickPoolPct": 5,
       "awayMoneyline": 114,
       "homeMoneyline": -137,
       "awayImpliedWinPct": 46.73,
@@ -140,12 +140,6 @@
       "initialOwnershipProjection": {
         "awayPct": 24.5,
         "homePct": 75.5
-      },
-      "partialOwnershipCounts": {
-        "awayPicks": 7,
-        "homePicks": 0,
-        "noPicks": 0,
-        "unknown": 13
       }
     },
     {
@@ -156,12 +150,12 @@
       "homeScore": 52,
       "winner": "CAR",
       "pick": "CAR",
-      "awayPoolPicks": null,
-      "homePoolPicks": null,
-      "noPickPoolPicks": null,
-      "awayPoolPct": null,
-      "homePoolPct": null,
-      "noPickPoolPct": null,
+      "awayPoolPicks": 0,
+      "homePoolPicks": 19,
+      "noPickPoolPicks": 1,
+      "awayPoolPct": 0,
+      "homePoolPct": 95,
+      "noPickPoolPct": 5,
       "awayMoneyline": 201,
       "homeMoneyline": -245,
       "awayImpliedWinPct": 33.22,
@@ -213,12 +207,6 @@
       "initialOwnershipProjection": {
         "awayPct": 11,
         "homePct": 89
-      },
-      "partialOwnershipCounts": {
-        "awayPicks": 0,
-        "homePicks": 7,
-        "noPicks": 0,
-        "unknown": 13
       }
     },
     {
@@ -229,12 +217,12 @@
       "homeScore": 27,
       "winner": "CLE",
       "pick": "CLE",
-      "awayPoolPicks": null,
-      "homePoolPicks": null,
-      "noPickPoolPicks": null,
-      "awayPoolPct": null,
-      "homePoolPct": null,
-      "noPickPoolPct": null,
+      "awayPoolPicks": 2,
+      "homePoolPicks": 17,
+      "noPickPoolPicks": 1,
+      "awayPoolPct": 10,
+      "homePoolPct": 85,
+      "noPickPoolPct": 5,
       "awayMoneyline": 145,
       "homeMoneyline": -174,
       "awayImpliedWinPct": 40.82,
@@ -286,12 +274,6 @@
       "initialOwnershipProjection": {
         "awayPct": 15,
         "homePct": 85
-      },
-      "partialOwnershipCounts": {
-        "awayPicks": 0,
-        "homePicks": 7,
-        "noPicks": 0,
-        "unknown": 13
       }
     },
     {
@@ -302,12 +284,12 @@
       "homeScore": 31,
       "winner": "DET",
       "pick": "DET",
-      "awayPoolPicks": null,
-      "homePoolPicks": null,
-      "noPickPoolPicks": null,
-      "awayPoolPct": null,
-      "homePoolPct": null,
-      "noPickPoolPct": null,
+      "awayPoolPicks": 0,
+      "homePoolPicks": 19,
+      "noPickPoolPicks": 1,
+      "awayPoolPct": 0,
+      "homePoolPct": 95,
+      "noPickPoolPct": 5,
       "awayMoneyline": 387,
       "homeMoneyline": -524,
       "awayImpliedWinPct": 20.53,
@@ -360,12 +342,6 @@
       "initialOwnershipProjection": {
         "awayPct": 2,
         "homePct": 98
-      },
-      "partialOwnershipCounts": {
-        "awayPicks": 0,
-        "homePicks": 7,
-        "noPicks": 0,
-        "unknown": 13
       }
     },
     {
@@ -1052,10 +1028,10 @@
       "tiebreaker": 38,
       "picks": [
         "NE",
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "CLE",
+        "DET",
         "CHI",
         "DEN",
         "IND",
@@ -1069,10 +1045,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1083,8 +1059,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 3
+      ]
     },
     {
       "name": "Jim Davis",
@@ -1111,10 +1086,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "inferred",
-        "inferred",
-        "inferred",
-        "inferred",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1125,8 +1100,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 4
+      ]
     },
     {
       "name": "Bonnie Schendell",
@@ -1136,10 +1110,10 @@
       "tiebreaker": 42,
       "picks": [
         "MIN",
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "CLE",
+        "DET",
         "CHI",
         "DEN",
         "PHI",
@@ -1153,10 +1127,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1167,8 +1141,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 3
+      ]
     },
     {
       "name": "Aaron Cahn",
@@ -1195,10 +1168,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "inferred",
-        "inferred",
-        "inferred",
-        "inferred",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1209,8 +1182,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 4
+      ]
     },
     {
       "name": "BringBackPatThePatriot",
@@ -1220,10 +1192,10 @@
       "tiebreaker": 43,
       "picks": [
         "NE",
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "CLE",
+        "DET",
         "CHI",
         "DEN",
         "PHI",
@@ -1237,10 +1209,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1251,8 +1223,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 3
+      ]
     },
     {
       "name": "Liz Greene",
@@ -1262,10 +1233,10 @@
       "tiebreaker": 44,
       "picks": [
         "MIN",
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "CLE",
+        "DET",
         "CHI",
         "DEN",
         "PHI",
@@ -1279,10 +1250,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1293,8 +1264,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 3
+      ]
     },
     {
       "name": "Morgan Doxer",
@@ -1321,10 +1291,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "inferred",
-        "inferred",
-        "inferred",
-        "inferred",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1335,8 +1305,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 4
+      ]
     },
     {
       "name": "Beth Gulding",
@@ -1363,10 +1332,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "inferred",
-        "inferred",
-        "inferred",
-        "inferred",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1377,8 +1346,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 4
+      ]
     },
     {
       "name": "Sydney Jacobs",
@@ -1388,10 +1356,10 @@
       "tiebreaker": null,
       "picks": [
         null,
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "CLE",
+        "DET",
         "CHI",
         "DEN",
         "IND",
@@ -1405,10 +1373,10 @@
       ],
       "pickStatuses": [
         "no_pick",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1419,8 +1387,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 3
+      ]
     },
     {
       "name": "Tayler Kenney",
@@ -1430,10 +1397,10 @@
       "tiebreaker": 37,
       "picks": [
         "MIN",
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "CLE",
+        "DET",
         "CHI",
         "DEN",
         "PHI",
@@ -1447,10 +1414,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1461,8 +1428,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 3
+      ]
     },
     {
       "name": "Rob Ham",
@@ -1489,10 +1455,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "inferred",
-        "inferred",
-        "inferred",
-        "inferred",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1503,8 +1469,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 4
+      ]
     },
     {
       "name": "Olin Greene",
@@ -1531,10 +1496,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "inferred",
-        "inferred",
-        "inferred",
-        "inferred",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1545,8 +1510,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 4
+      ]
     },
     {
       "name": "Jen Walton",
@@ -1556,10 +1520,10 @@
       "tiebreaker": 32,
       "picks": [
         "MIN",
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "CLE",
+        "DET",
         "CHI",
         "DEN",
         "PHI",
@@ -1573,10 +1537,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1587,8 +1551,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 3
+      ]
     },
     {
       "name": "Stacy Maggard",
@@ -1598,10 +1561,10 @@
       "tiebreaker": 48,
       "picks": [
         "MIN",
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "ATL",
+        "DET",
         "CHI",
         "DEN",
         "PHI",
@@ -1615,10 +1578,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1629,8 +1592,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 2
+      ]
     },
     {
       "name": "Maggie Burns",
@@ -1640,10 +1602,10 @@
       "tiebreaker": 37,
       "picks": [
         "MIN",
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "CLE",
+        "DET",
         "CHI",
         "DEN",
         "PHI",
@@ -1657,10 +1619,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1671,8 +1633,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 3
+      ]
     },
     {
       "name": "Jim Sharifi",
@@ -1682,10 +1643,10 @@
       "tiebreaker": 39,
       "picks": [
         "NE",
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "CLE",
+        "DET",
         "CHI",
         "DEN",
         "PHI",
@@ -1699,10 +1660,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1713,8 +1674,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 3
+      ]
     },
     {
       "name": "Shaine Anderson",
@@ -1724,10 +1684,10 @@
       "tiebreaker": 47,
       "picks": [
         null,
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "ATL",
+        "DET",
         "CHI",
         "DEN",
         "PHI",
@@ -1741,10 +1701,10 @@
       ],
       "pickStatuses": [
         "no_pick",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1755,8 +1715,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 2
+      ]
     },
     {
       "name": "Sandy Hudson",
@@ -1766,10 +1725,10 @@
       "tiebreaker": 38,
       "picks": [
         "MIN",
-        null,
-        null,
-        null,
-        null,
+        "BAL",
+        "CAR",
+        "CLE",
+        "DET",
         "CHI",
         "DEN",
         "PHI",
@@ -1783,10 +1742,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1797,8 +1756,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 3
+      ]
     },
     {
       "name": "Brian costanzo",
@@ -1825,10 +1783,10 @@
       ],
       "pickStatuses": [
         "observed",
-        "inferred",
-        "inferred",
-        "inferred",
-        "inferred",
+        "observed",
+        "observed",
+        "observed",
+        "observed",
         "observed",
         "observed",
         "observed",
@@ -1839,8 +1797,7 @@
         "observed",
         "observed",
         "observed"
-      ],
-      "unseenFourCorrectPicks": 4
+      ]
     },
     {
       "name": "Susan Bornt",
@@ -1867,10 +1824,10 @@
       ],
       "pickStatuses": [
         "no_pick",
-        "unknown",
-        "unknown",
-        "unknown",
-        "unknown",
+        "no_pick",
+        "no_pick",
+        "no_pick",
+        "no_pick",
         "no_pick",
         "no_pick",
         "no_pick",
@@ -1881,22 +1838,21 @@
         "no_pick",
         "no_pick",
         "no_pick"
-      ],
-      "unseenFourCorrectPicks": 0
+      ]
     }
   ],
   "resultSource": {
-    "source": "CBS Pick'em Week 14 screenshots supplied by user, prior Thursday CBS snapshot, and Probetrics final scoreboard for the hidden games",
+    "source": "CBS Pick'em Week 14 final standings screenshots supplied by user",
     "images": [
       "IMG_1417.webp",
       "IMG_1418.webp",
-      "IMG_1417(1).webp"
+      "IMG_1419.webp"
     ],
     "poolSize": 20,
-    "scoresSource": "https://www.probetrics.com/football/nfl/2026/week-14",
-    "pointsSource": "Week 15 season points minus Week 15 weekly points gives Week 14 season points; subtract Week 13 season points to obtain Week 14 weekly points."
+    "scoresCrossCheck": "https://www.probetrics.com/football/nfl/2026/week-14",
+    "pointsSource": "Weekly scores and all picks are screenshot-observed. CBS shows current YTD totals even in historical weekly view; Week 14 end-of-week seasonPoints are reconstructed from Week 13 ending seasonPoints + Week 14 points, independently verified by subtracting Week 15 points from Week 15 YTD."
   },
-  "snapshotNote": "All game results and standings are final, but the supplied screenshots show only the rightmost ten game columns; the prior Thursday snapshot contains the first game's selections. Four columns (TB-BAL, NO-CAR, ATL-CLE, TEN-DET) are not visible. Status remains current until individual picks are fully confirmed so incomplete ownership/accuracy is not included in finalized dashboard analytics. No-picks shown explicitly are distinguished from unknown selections. Where the derived weekly total requires four wins across those four games, each selection is logically determined and pickStatuses records inferred; otherwise the four picks stay unknown. The old Rob pregame selections are preserved in priorSnapshot rather than treated as locked picks.",
+  "snapshotNote": "Final CBS ranks, weekly points, picks and tiebreakers for all 20 members. All 300 pick slots verified against screenshots, including explicit missed picks. Game order follows CBS and the prior market snapshot. End-of-week season points reconstructed from adjacent finalized records because the historical Week 14 view shows current Week 15 YTD. Ownership percentages include all 20 players. Earlier Rob pregame picks and snapshot context remain in priorSnapshot.",
   "oddsNote": "Original FantasyData consensus retrieved Dec 12 is preserved in initialOdds for the unplayed games; the prior Thursday postgame board observation is preserved separately in postgameOdds. Probetrics archived individual-game closing quotes are recorded separately in closingOdds. The original pregame top-level values remain for existing dashboard compatibility; Thursday now uses archived closing odds. Exact quote times unavailable.",
   "ownershipModelNote": "Pre-kickoff estimates among 19 opponents assuming participation. Average of two logistic fits on Weeks 2–13 with weekly decay 0.96 and 0.80, no-vig odds, team and player effects. Rounded inputs. Not actual CBS picks.",
   "priorSnapshot": {
@@ -1940,10 +1896,10 @@
     "snapshotNote": "CBS order through LAC at LV. Later games ordered by kickoff. Only Thursday and Rob’s first ten Sunday picks visible. Unknown selections and tiebreakers are not missed picks."
   },
   "resultsStatus": "final",
-  "pickMatrixComplete": false,
+  "pickMatrixComplete": true,
   "finalGameTotal": 36,
   "weeklyWinners": [
     "chris ware"
   ],
-  "winnerNote": "Chris Ware scored 12 and won on the tiebreaker (38 vs actual 36); Jim Davis and Bonnie Schendell both guessed 42, Aaron Cahn guessed 52. Weekly totals derived from adjacent weeks' cumulative CBS points; ranks and tiebreakers are screenshot-observed."
+  "winnerNote": "Chris Ware scored 12 and won on the tiebreaker (38 vs actual 36); Jim Davis and Bonnie Schendell both guessed 42, Aaron Cahn guessed 52. All four scored 12."
 }
