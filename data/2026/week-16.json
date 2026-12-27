@@ -1355,7 +1355,7 @@
       "awayScore": null,
       "homeScore": null,
       "winner": null,
-      "pick": "TEN",
+      "pick": "LV",
       "awayPoolPicks": null,
       "homePoolPicks": null,
       "noPickPoolPicks": null,
@@ -2429,7 +2429,7 @@
         "NO",
         "NYJ",
         "BAL",
-        "TEN",
+        "LV",
         "SF",
         "JAC",
         "DET"
@@ -2612,7 +2612,7 @@
     "marketFavoriteSlateEstimatedWinSharePct": 9.45,
     "notes": "220k simulated weeks in each of two models with independent game outcomes, common game-level opponent-pick sentiment shocks and variable participation. All 65536 slates evaluated; ties allocated equal estimated shares, not modeled as actual MNF tiebreakers. Recommendations are provisional, not submitted picks. Compare actual pool ownership after locks and adjust later games to live standings."
   },
-  "lastUpdatedAt": "2026-12-27T18:15:00Z",
+  "lastUpdatedAt": "2026-12-27T20:47:00Z",
   "resultSource": {
     "source": "CBS Week 16 weekly standings screenshots supplied by user",
     "images": [
@@ -2622,7 +2622,8 @@
       "IMG_1423.webp",
       "IMG_1424.webp",
       "IMG_1425.webp",
-      "IMG_1426.webp"
+      "IMG_1426.webp",
+      "IMG_1428.png"
     ],
     "poolSize": 20
   },
@@ -2775,6 +2776,80 @@
         "displayedSeasonPoints": 123,
         "displayedRank": 20
       }
+    ]
+  },
+  "robLatePickSnapshot": {
+    "observedAt": "2026-12-27T20:47:00Z",
+    "source": "IMG_1428.png",
+    "remainingPicks": [
+      "LV",
+      "SF",
+      "JAC",
+      "DET"
+    ],
+    "tiebreaker": 44,
+    "changedFrom": "TEN",
+    "changedTo": "LV",
+    "note": "Observed before 4:05 ET kickoff; prior initial recommendation and morning snapshot retained."
+  },
+  "lateAfternoonLiveSnapshot": {
+    "observedAt": "2026-12-27T20:47:00Z",
+    "source": "IMG_1428.png",
+    "note": "In-progress scores, not final results; completed-game records remain unchanged.",
+    "games": [
+      {
+        "away": "TB",
+        "home": "ATL",
+        "awayScore": 23,
+        "homeScore": 9,
+        "period": 4,
+        "clock": "4:42"
+      },
+      {
+        "away": "CAR",
+        "home": "PIT",
+        "awayScore": 16,
+        "homeScore": 0,
+        "period": 4,
+        "clock": "8:14"
+      },
+      {
+        "away": "CLE",
+        "home": "BAL",
+        "awayScore": 6,
+        "homeScore": 20,
+        "period": 4,
+        "clock": "3:05"
+      },
+      {
+        "away": "LAC",
+        "home": "MIA",
+        "awayScore": 19,
+        "homeScore": 20,
+        "period": 4,
+        "clock": "4:44"
+      },
+      {
+        "away": "ARI",
+        "home": "NO",
+        "awayScore": 16,
+        "homeScore": 38,
+        "period": 4,
+        "clock": "10:06"
+      },
+      {
+        "away": "NE",
+        "home": "NYJ",
+        "awayScore": 0,
+        "homeScore": 31,
+        "period": 4,
+        "clock": "6:42"
+      }
+    ],
+    "displayedFirstPlace": [
+      "Shaine Anderson",
+      "chris ware",
+      "Rob Ham"
     ]
   }
 }
