@@ -5,7 +5,7 @@
   "capturedAt": "2026-12-24T11:00:00Z",
   "capturedAtPrecision": "approximate morning ET; retrieved Dec 24 before Thursday kickoff",
   "robTiebreaker": 44,
-  "completedGames": 6,
+  "completedGames": 11,
   "expectedGames": 16,
   "games": [
     {
@@ -686,9 +686,9 @@
       "away": "TB",
       "home": "ATL",
       "kickoffUtc": "2026-12-27T18:00:00Z",
-      "awayScore": null,
-      "homeScore": null,
-      "winner": null,
+      "awayScore": 26,
+      "homeScore": 9,
+      "winner": "TB",
       "pick": "TB",
       "awayPoolPicks": 14,
       "homePoolPicks": 5,
@@ -797,9 +797,9 @@
       "away": "CAR",
       "home": "PIT",
       "kickoffUtc": "2026-12-27T18:00:00Z",
-      "awayScore": null,
-      "homeScore": null,
-      "winner": null,
+      "awayScore": 16,
+      "homeScore": 0,
+      "winner": "CAR",
       "pick": "CAR",
       "awayPoolPicks": 12,
       "homePoolPicks": 7,
@@ -908,9 +908,9 @@
       "away": "LAC",
       "home": "MIA",
       "kickoffUtc": "2026-12-27T18:00:00Z",
-      "awayScore": null,
-      "homeScore": null,
-      "winner": null,
+      "awayScore": 22,
+      "homeScore": 20,
+      "winner": "LAC",
       "pick": "LAC",
       "awayPoolPicks": 13,
       "homePoolPicks": 6,
@@ -1019,9 +1019,9 @@
       "away": "ARI",
       "home": "NO",
       "kickoffUtc": "2026-12-27T18:00:00Z",
-      "awayScore": null,
-      "homeScore": null,
-      "winner": null,
+      "awayScore": 16,
+      "homeScore": 41,
+      "winner": "NO",
       "pick": "NO",
       "awayPoolPicks": 3,
       "homePoolPicks": 16,
@@ -1130,9 +1130,9 @@
       "away": "NE",
       "home": "NYJ",
       "kickoffUtc": "2026-12-27T18:00:00Z",
-      "awayScore": null,
-      "homeScore": null,
-      "winner": null,
+      "awayScore": 0,
+      "homeScore": 34,
+      "winner": "NYJ",
       "pick": "NYJ",
       "awayPoolPicks": 15,
       "homePoolPicks": 4,
@@ -1356,12 +1356,12 @@
       "homeScore": null,
       "winner": null,
       "pick": "LV",
-      "awayPoolPicks": null,
-      "homePoolPicks": null,
-      "noPickPoolPicks": null,
-      "awayPoolPct": null,
-      "homePoolPct": null,
-      "noPickPoolPct": null,
+      "awayPoolPicks": 2,
+      "homePoolPicks": 17,
+      "noPickPoolPicks": 1,
+      "awayPoolPct": 10,
+      "homePoolPct": 85,
+      "noPickPoolPct": 5,
       "awayMoneyline": 129,
       "homeMoneyline": -154,
       "awayImpliedWinPct": 43.67,
@@ -1439,6 +1439,24 @@
         "retrievedOn": "2026-12-27",
         "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
         "lineType": "sunday_morning_snapshot"
+      },
+      "ownershipSnapshot": {
+        "source": "CBS Week 16 standings screenshot supplied by user, Dec 27 4:33 PM ET",
+        "observedAt": "2026-12-27T21:33:00Z",
+        "poolSize": 20,
+        "submittedPicks": 19,
+        "awayPicks": 2,
+        "homePicks": 17,
+        "noPicks": 1,
+        "awaySubmittedPct": 10.53,
+        "homeSubmittedPct": 89.47,
+        "opponentsOnly": {
+          "awayPicks": 2,
+          "homePicks": 16,
+          "noPicks": 1,
+          "awaySubmittedPct": 11.11,
+          "homeSubmittedPct": 88.89
+        }
       }
     },
     {
@@ -1449,12 +1467,12 @@
       "homeScore": null,
       "winner": null,
       "pick": "SF",
-      "awayPoolPicks": null,
-      "homePoolPicks": null,
-      "noPickPoolPicks": null,
-      "awayPoolPct": null,
-      "homePoolPct": null,
-      "noPickPoolPct": null,
+      "awayPoolPicks": 17,
+      "homePoolPicks": 2,
+      "noPickPoolPicks": 1,
+      "awayPoolPct": 85,
+      "homePoolPct": 10,
+      "noPickPoolPct": 5,
       "awayMoneyline": -175,
       "homeMoneyline": 148,
       "awayImpliedWinPct": 63.64,
@@ -1532,6 +1550,24 @@
         "retrievedOn": "2026-12-27",
         "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
         "lineType": "sunday_morning_snapshot"
+      },
+      "ownershipSnapshot": {
+        "source": "CBS Week 16 standings screenshot supplied by user, Dec 27 4:33 PM ET",
+        "observedAt": "2026-12-27T21:33:00Z",
+        "poolSize": 20,
+        "submittedPicks": 19,
+        "awayPicks": 17,
+        "homePicks": 2,
+        "noPicks": 1,
+        "awaySubmittedPct": 89.47,
+        "homeSubmittedPct": 10.53,
+        "opponentsOnly": {
+          "awayPicks": 16,
+          "homePicks": 2,
+          "noPicks": 1,
+          "awaySubmittedPct": 88.89,
+          "homeSubmittedPct": 11.11
+        }
       }
     },
     {
@@ -1724,9 +1760,9 @@
   "players": [
     {
       "name": "Maggie Burns",
-      "points": 4,
-      "seasonPoints": 157,
-      "rank": 10,
+      "points": 7,
+      "seasonPoints": 160,
+      "rank": 11,
       "tiebreaker": null,
       "picks": [
         "PHI",
@@ -1741,8 +1777,8 @@
         "NO",
         "NYJ",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -1759,17 +1795,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "BringBackPatThePatriot",
-      "points": 5,
-      "seasonPoints": 150,
-      "rank": 3,
+      "points": 8,
+      "seasonPoints": 153,
+      "rank": 4,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -1784,8 +1820,8 @@
         "NO",
         "NE",
         "BAL",
-        null,
-        null,
+        "LV",
+        "KC",
         null,
         null
       ],
@@ -1802,17 +1838,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Sandy Hudson",
-      "points": 4,
-      "seasonPoints": 138,
-      "rank": 10,
+      "points": 6,
+      "seasonPoints": 140,
+      "rank": 18,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -1827,8 +1863,8 @@
         "NO",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -1845,17 +1881,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Liz Greene",
-      "points": 6,
-      "seasonPoints": 153,
-      "rank": 1,
+      "points": 8,
+      "seasonPoints": 155,
+      "rank": 4,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -1870,8 +1906,8 @@
         "ARI",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -1888,17 +1924,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "chris ware",
-      "points": 5,
-      "seasonPoints": 145,
-      "rank": 3,
+      "points": 8,
+      "seasonPoints": 148,
+      "rank": 4,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -1913,8 +1949,8 @@
         "NO",
         "NE",
         "BAL",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -1931,17 +1967,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Jim Sharifi",
-      "points": 6,
-      "seasonPoints": 153,
-      "rank": 1,
+      "points": 8,
+      "seasonPoints": 155,
+      "rank": 4,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -1956,8 +1992,8 @@
         "NO",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -1974,17 +2010,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Bonnie Schendell",
-      "points": 4,
-      "seasonPoints": 145,
-      "rank": 10,
+      "points": 7,
+      "seasonPoints": 148,
+      "rank": 11,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -1999,8 +2035,8 @@
         "NO",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -2017,17 +2053,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Morgan Doxer",
-      "points": 4,
-      "seasonPoints": 139,
-      "rank": 10,
+      "points": 8,
+      "seasonPoints": 143,
+      "rank": 4,
       "tiebreaker": null,
       "picks": [
         "PHI",
@@ -2042,8 +2078,8 @@
         "NO",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -2060,17 +2096,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Olin Greene",
-      "points": 4,
-      "seasonPoints": 148,
-      "rank": 10,
+      "points": 7,
+      "seasonPoints": 151,
+      "rank": 11,
       "tiebreaker": null,
       "picks": [
         null,
@@ -2085,8 +2121,8 @@
         "NO",
         "NE",
         "CLE",
-        null,
-        null,
+        "TEN",
+        "SF",
         null,
         null
       ],
@@ -2103,17 +2139,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Stacy Maggard",
-      "points": 4,
-      "seasonPoints": 142,
-      "rank": 10,
+      "points": 8,
+      "seasonPoints": 146,
+      "rank": 4,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -2128,8 +2164,8 @@
         "NO",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "KC",
         null,
         null
       ],
@@ -2146,17 +2182,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Aaron Cahn",
-      "points": 5,
-      "seasonPoints": 100,
-      "rank": 3,
+      "points": 8,
+      "seasonPoints": 103,
+      "rank": 4,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -2171,8 +2207,8 @@
         "ARI",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -2189,17 +2225,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Beth Gulding",
-      "points": 4,
-      "seasonPoints": 148,
-      "rank": 10,
+      "points": 7,
+      "seasonPoints": 151,
+      "rank": 11,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -2214,8 +2250,8 @@
         "NO",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -2232,17 +2268,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Brian costanzo",
-      "points": 5,
-      "seasonPoints": 128,
-      "rank": 3,
+      "points": 7,
+      "seasonPoints": 130,
+      "rank": 11,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -2257,8 +2293,8 @@
         "ARI",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -2275,17 +2311,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Tayler Kenney",
-      "points": 4,
-      "seasonPoints": 140,
-      "rank": 10,
+      "points": 9,
+      "seasonPoints": 145,
+      "rank": 3,
       "tiebreaker": null,
       "picks": [
         "PHI",
@@ -2300,8 +2336,8 @@
         "NO",
         "NYJ",
         "CLE",
-        null,
-        null,
+        "TEN",
+        "SF",
         null,
         null
       ],
@@ -2318,17 +2354,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Jim Davis",
-      "points": 4,
-      "seasonPoints": 153,
-      "rank": 10,
+      "points": 7,
+      "seasonPoints": 156,
+      "rank": 11,
       "tiebreaker": null,
       "picks": [
         "PHI",
@@ -2343,8 +2379,8 @@
         "NO",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -2361,17 +2397,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Shaine Anderson",
-      "points": 5,
-      "seasonPoints": 154,
-      "rank": 3,
+      "points": 10,
+      "seasonPoints": 159,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -2386,8 +2422,8 @@
         "NO",
         "NYJ",
         "BAL",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -2404,17 +2440,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Rob Ham",
-      "points": 5,
-      "seasonPoints": 140,
-      "rank": 3,
+      "points": 10,
+      "seasonPoints": 145,
+      "rank": 1,
       "tiebreaker": 44,
       "picks": [
         "HOU",
@@ -2455,9 +2491,9 @@
     },
     {
       "name": "Jen Walton",
-      "points": 4,
-      "seasonPoints": 141,
-      "rank": 10,
+      "points": 6,
+      "seasonPoints": 143,
+      "rank": 18,
       "tiebreaker": null,
       "picks": [
         null,
@@ -2472,8 +2508,8 @@
         "NO",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -2490,17 +2526,17 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
     },
     {
       "name": "Susan Bornt",
-      "points": 5,
-      "seasonPoints": 129,
-      "rank": 3,
+      "points": 7,
+      "seasonPoints": 131,
+      "rank": 11,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -2515,8 +2551,8 @@
         "NO",
         "NE",
         "CLE",
-        null,
-        null,
+        "LV",
+        "SF",
         null,
         null
       ],
@@ -2533,8 +2569,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown"
       ]
@@ -2612,7 +2648,7 @@
     "marketFavoriteSlateEstimatedWinSharePct": 9.45,
     "notes": "220k simulated weeks in each of two models with independent game outcomes, common game-level opponent-pick sentiment shocks and variable participation. All 65536 slates evaluated; ties allocated equal estimated shares, not modeled as actual MNF tiebreakers. Recommendations are provisional, not submitted picks. Compare actual pool ownership after locks and adjust later games to live standings."
   },
-  "lastUpdatedAt": "2026-12-27T20:47:00Z",
+  "lastUpdatedAt": "2026-12-27T21:33:00Z",
   "resultSource": {
     "source": "CBS Week 16 weekly standings screenshots supplied by user",
     "images": [
@@ -2623,11 +2659,12 @@
       "IMG_1424.webp",
       "IMG_1425.webp",
       "IMG_1426.webp",
-      "IMG_1428.png"
+      "IMG_1428.png",
+      "IMG_1429.webp"
     ],
     "poolSize": 20
   },
-  "snapshotNote": "Final results, points and ranks through Saturday only. Sunday 1 PM game picks are now locked and observed in Dec 27 1:15 PM screenshot; live displayed standings preserved separately. Four late games remain hidden except Rob's provisional card and Sydney's no-picks. No live scores treated as finals.",
+  "snapshotNote": "Final results through five Sunday 1 PM games, plus six earlier finals. CLE-BAL remains in OT; LV-TEN and SF-KC picks revealed at 4:33 PM ET. Scores and ranks based on completed games only; CBS live displayed ranks recorded separately.",
   "robPregameSnapshot": {
     "capturedAt": "2026-12-27T13:20:00Z",
     "source": "CBS screenshots",
@@ -2849,6 +2886,41 @@
     "displayedFirstPlace": [
       "Shaine Anderson",
       "chris ware",
+      "Rob Ham"
+    ]
+  },
+  "lateAfternoonLiveSnapshot433": {
+    "source": "CBS Week 16 standings screenshot supplied by user, Dec 27 4:33 PM ET",
+    "observedAt": "2026-12-27T21:33:00Z",
+    "note": "In progress; not final.",
+    "games": [
+      {
+        "away": "CLE",
+        "home": "BAL",
+        "awayScore": 20,
+        "homeScore": 20,
+        "period": "OT",
+        "clock": "0:10"
+      },
+      {
+        "away": "TEN",
+        "home": "LV",
+        "awayScore": 0,
+        "homeScore": 3,
+        "period": 1,
+        "clock": "2:01"
+      },
+      {
+        "away": "SF",
+        "home": "KC",
+        "awayScore": 0,
+        "homeScore": 0,
+        "period": 1,
+        "clock": "10:22"
+      }
+    ],
+    "displayedFirstPlace": [
+      "Shaine Anderson",
       "Rob Ham"
     ]
   }
