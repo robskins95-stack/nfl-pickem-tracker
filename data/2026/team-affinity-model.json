@@ -1,0 +1,2020 @@
+{
+  "model": "team-affinity-overlay-v1",
+  "season": 2026,
+  "trainedThrough": "Week 16 Saturday games (2026-12-26)",
+  "asOf": "2026-12-27T13:20:00Z",
+  "sampleRows": 4174,
+  "excluded": "Rob Ham; unsubmitted picks; unresolved games in current week. JAX normalized to JAC, WSH to WAS. Closing no-vig odds preferred over archived initial snapshot.",
+  "strongRules": 10,
+  "leanRules": 30,
+  "notes": "Player likelihood override, not team win probability. Strong rules use Beta(1,1) smoothed full-sample pick rate, lean rules blend 50% with baseline. Opposite affinities are reconciled with baseline and adverse evidence. Rules arose from exploratory multi-player scan, not independently proven fandom. Validate as more data arrives. Only use adjusted and original as separate scenarios; aggregate ownership backtest worsened despite individual improvement.",
+  "profiles": [
+    {
+      "player": "Sandy Hudson",
+      "team": "DEN",
+      "direction": "support",
+      "tier": "strong",
+      "picksFor": 15,
+      "games": 15,
+      "underdogPicks": 6,
+      "underdogGames": 6,
+      "favoritePicks": 9,
+      "favoriteGames": 9,
+      "adverseChoices": 6,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.3257761437908497,
+      "adverseExcess": 0.6742238562091503,
+      "targetTeamPick": 0.9411764705882353,
+      "blendWeight": 1
+    },
+    {
+      "player": "Beth Gulding",
+      "team": "PIT",
+      "direction": "support",
+      "tier": "strong",
+      "picksFor": 14,
+      "games": 14,
+      "underdogPicks": 6,
+      "underdogGames": 6,
+      "favoritePicks": 8,
+      "favoriteGames": 8,
+      "adverseChoices": 6,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.33306100217864926,
+      "adverseExcess": 0.6669389978213507,
+      "targetTeamPick": 0.9375,
+      "blendWeight": 1
+    },
+    {
+      "player": "Jim Davis",
+      "team": "PHI",
+      "direction": "support",
+      "tier": "strong",
+      "picksFor": 15,
+      "games": 15,
+      "underdogPicks": 10,
+      "underdogGames": 10,
+      "favoritePicks": 5,
+      "favoriteGames": 5,
+      "adverseChoices": 10,
+      "adverseGames": 10,
+      "otherPoolAdverseRate": 0.3443306938159879,
+      "adverseExcess": 0.6556693061840121,
+      "targetTeamPick": 0.9411764705882353,
+      "blendWeight": 1
+    },
+    {
+      "player": "Morgan Doxer",
+      "team": "PHI",
+      "direction": "support",
+      "tier": "strong",
+      "picksFor": 15,
+      "games": 15,
+      "underdogPicks": 10,
+      "underdogGames": 10,
+      "favoritePicks": 5,
+      "favoriteGames": 5,
+      "adverseChoices": 10,
+      "adverseGames": 10,
+      "otherPoolAdverseRate": 0.3443306938159879,
+      "adverseExcess": 0.6556693061840121,
+      "targetTeamPick": 0.9411764705882353,
+      "blendWeight": 1
+    },
+    {
+      "player": "Tayler Kenney",
+      "team": "PHI",
+      "direction": "support",
+      "tier": "strong",
+      "picksFor": 15,
+      "games": 15,
+      "underdogPicks": 10,
+      "underdogGames": 10,
+      "favoritePicks": 5,
+      "favoriteGames": 5,
+      "adverseChoices": 10,
+      "adverseGames": 10,
+      "otherPoolAdverseRate": 0.3443306938159879,
+      "adverseExcess": 0.6556693061840121,
+      "targetTeamPick": 0.9411764705882353,
+      "blendWeight": 1
+    },
+    {
+      "player": "Liz Greene",
+      "team": "WAS",
+      "direction": "support",
+      "tier": "strong",
+      "picksFor": 14,
+      "games": 15,
+      "underdogPicks": 9,
+      "underdogGames": 10,
+      "favoritePicks": 5,
+      "favoriteGames": 5,
+      "adverseChoices": 9,
+      "adverseGames": 10,
+      "otherPoolAdverseRate": 0.2868055555555556,
+      "adverseExcess": 0.6131944444444444,
+      "targetTeamPick": 0.8823529411764706,
+      "blendWeight": 1
+    },
+    {
+      "player": "chris ware",
+      "team": "NYJ",
+      "direction": "fade",
+      "tier": "strong",
+      "picksFor": 0,
+      "games": 14,
+      "underdogPicks": 0,
+      "underdogGames": 9,
+      "favoritePicks": 0,
+      "favoriteGames": 5,
+      "adverseChoices": 5,
+      "adverseGames": 5,
+      "otherPoolAdverseRate": 0.4179738562091504,
+      "adverseExcess": 0.5820261437908496,
+      "targetTeamPick": 0.0625,
+      "blendWeight": 1
+    },
+    {
+      "player": "Maggie Burns",
+      "team": "NYG",
+      "direction": "support",
+      "tier": "strong",
+      "picksFor": 13,
+      "games": 14,
+      "underdogPicks": 7,
+      "underdogGames": 8,
+      "favoritePicks": 6,
+      "favoriteGames": 6,
+      "adverseChoices": 7,
+      "adverseGames": 8,
+      "otherPoolAdverseRate": 0.29983660130718953,
+      "adverseExcess": 0.5751633986928104,
+      "targetTeamPick": 0.875,
+      "blendWeight": 1
+    },
+    {
+      "player": "Morgan Doxer",
+      "team": "DAL",
+      "direction": "fade",
+      "tier": "strong",
+      "picksFor": 1,
+      "games": 14,
+      "underdogPicks": 0,
+      "underdogGames": 5,
+      "favoritePicks": 1,
+      "favoriteGames": 9,
+      "adverseChoices": 8,
+      "adverseGames": 9,
+      "otherPoolAdverseRate": 0.3440450254175744,
+      "adverseExcess": 0.5448438634713144,
+      "targetTeamPick": 0.125,
+      "blendWeight": 1
+    },
+    {
+      "player": "Susan Bornt",
+      "team": "NYJ",
+      "direction": "fade",
+      "tier": "strong",
+      "picksFor": 0,
+      "games": 12,
+      "underdogPicks": 0,
+      "underdogGames": 8,
+      "favoritePicks": 0,
+      "favoriteGames": 4,
+      "adverseChoices": 4,
+      "adverseGames": 4,
+      "otherPoolAdverseRate": 0.45996732026143794,
+      "adverseExcess": 0.5400326797385621,
+      "targetTeamPick": 0.07142857142857142,
+      "blendWeight": 1
+    },
+    {
+      "player": "Morgan Doxer",
+      "team": "WAS",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 3,
+      "games": 15,
+      "underdogPicks": 2,
+      "underdogGames": 10,
+      "favoritePicks": 1,
+      "favoriteGames": 5,
+      "adverseChoices": 4,
+      "adverseGames": 5,
+      "otherPoolAdverseRate": 0.1777777777777778,
+      "adverseExcess": 0.6222222222222222,
+      "targetTeamPick": 0.23529411764705882,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Bonnie Schendell",
+      "team": "NO",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 0,
+      "games": 13,
+      "underdogPicks": 0,
+      "underdogGames": 10,
+      "favoritePicks": 0,
+      "favoriteGames": 3,
+      "adverseChoices": 3,
+      "adverseGames": 3,
+      "otherPoolAdverseRate": 0.38888888888888884,
+      "adverseExcess": 0.6111111111111112,
+      "targetTeamPick": 0.06666666666666667,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Susan Bornt",
+      "team": "NO",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 0,
+      "games": 11,
+      "underdogPicks": 0,
+      "underdogGames": 8,
+      "favoritePicks": 0,
+      "favoriteGames": 3,
+      "adverseChoices": 3,
+      "adverseGames": 3,
+      "otherPoolAdverseRate": 0.38888888888888884,
+      "adverseExcess": 0.6111111111111112,
+      "targetTeamPick": 0.07692307692307693,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Beth Gulding",
+      "team": "MIN",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 12,
+      "games": 15,
+      "underdogPicks": 4,
+      "underdogGames": 5,
+      "favoritePicks": 8,
+      "favoriteGames": 10,
+      "adverseChoices": 4,
+      "adverseGames": 5,
+      "otherPoolAdverseRate": 0.20718954248366014,
+      "adverseExcess": 0.5928104575163399,
+      "targetTeamPick": 0.7647058823529411,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Tayler Kenney",
+      "team": "MIN",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 14,
+      "games": 15,
+      "underdogPicks": 4,
+      "underdogGames": 5,
+      "favoritePicks": 10,
+      "favoriteGames": 10,
+      "adverseChoices": 4,
+      "adverseGames": 5,
+      "otherPoolAdverseRate": 0.20718954248366014,
+      "adverseExcess": 0.5928104575163399,
+      "targetTeamPick": 0.8823529411764706,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Morgan Doxer",
+      "team": "CAR",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 3,
+      "games": 13,
+      "underdogPicks": 2,
+      "underdogGames": 7,
+      "favoritePicks": 1,
+      "favoriteGames": 6,
+      "adverseChoices": 5,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.25,
+      "adverseExcess": 0.5833333333333334,
+      "targetTeamPick": 0.26666666666666666,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Sandy Hudson",
+      "team": "TB",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 1,
+      "games": 14,
+      "underdogPicks": 0,
+      "underdogGames": 9,
+      "favoritePicks": 1,
+      "favoriteGames": 5,
+      "adverseChoices": 4,
+      "adverseGames": 5,
+      "otherPoolAdverseRate": 0.22957516339869277,
+      "adverseExcess": 0.5704248366013073,
+      "targetTeamPick": 0.125,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Maggie Burns",
+      "team": "NYJ",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 11,
+      "games": 14,
+      "underdogPicks": 6,
+      "underdogGames": 9,
+      "favoritePicks": 5,
+      "favoriteGames": 5,
+      "adverseChoices": 6,
+      "adverseGames": 9,
+      "otherPoolAdverseRate": 0.11728395061728396,
+      "adverseExcess": 0.5493827160493827,
+      "targetTeamPick": 0.75,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Morgan Doxer",
+      "team": "NYG",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 2,
+      "games": 14,
+      "underdogPicks": 1,
+      "underdogGames": 8,
+      "favoritePicks": 1,
+      "favoriteGames": 6,
+      "adverseChoices": 5,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.30705337690631807,
+      "adverseExcess": 0.5262799564270153,
+      "targetTeamPick": 0.1875,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Brian costanzo",
+      "team": "LV",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 11,
+      "games": 14,
+      "underdogPicks": 9,
+      "underdogGames": 12,
+      "favoritePicks": 2,
+      "favoriteGames": 2,
+      "adverseChoices": 9,
+      "adverseGames": 12,
+      "otherPoolAdverseRate": 0.2412854030501089,
+      "adverseExcess": 0.5087145969498911,
+      "targetTeamPick": 0.75,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Brian costanzo",
+      "team": "PIT",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 12,
+      "games": 14,
+      "underdogPicks": 5,
+      "underdogGames": 6,
+      "favoritePicks": 7,
+      "favoriteGames": 8,
+      "adverseChoices": 5,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.34232026143790845,
+      "adverseExcess": 0.4910130718954249,
+      "targetTeamPick": 0.8125,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Sandy Hudson",
+      "team": "CLE",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 12,
+      "games": 14,
+      "underdogPicks": 9,
+      "underdogGames": 11,
+      "favoritePicks": 3,
+      "favoriteGames": 3,
+      "adverseChoices": 9,
+      "adverseGames": 11,
+      "otherPoolAdverseRate": 0.32872846108140225,
+      "adverseExcess": 0.489453357100416,
+      "targetTeamPick": 0.8125,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Brian costanzo",
+      "team": "SF",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 14,
+      "games": 14,
+      "underdogPicks": 3,
+      "underdogGames": 3,
+      "favoritePicks": 11,
+      "favoriteGames": 11,
+      "adverseChoices": 3,
+      "adverseGames": 3,
+      "otherPoolAdverseRate": 0.5185185185185185,
+      "adverseExcess": 0.4814814814814815,
+      "targetTeamPick": 0.9375,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Maggie Burns",
+      "team": "SF",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 14,
+      "games": 14,
+      "underdogPicks": 3,
+      "underdogGames": 3,
+      "favoritePicks": 11,
+      "favoriteGames": 11,
+      "adverseChoices": 3,
+      "adverseGames": 3,
+      "otherPoolAdverseRate": 0.5185185185185185,
+      "adverseExcess": 0.4814814814814815,
+      "targetTeamPick": 0.9375,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Stacy Maggard",
+      "team": "BAL",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 12,
+      "games": 14,
+      "underdogPicks": 5,
+      "underdogGames": 7,
+      "favoritePicks": 7,
+      "favoriteGames": 7,
+      "adverseChoices": 5,
+      "adverseGames": 7,
+      "otherPoolAdverseRate": 0.24348200818789056,
+      "adverseExcess": 0.47080370609782374,
+      "targetTeamPick": 0.8125,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Sydney Jacobs",
+      "team": "WAS",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 10,
+      "games": 12,
+      "underdogPicks": 7,
+      "underdogGames": 9,
+      "favoritePicks": 3,
+      "favoriteGames": 3,
+      "adverseChoices": 7,
+      "adverseGames": 9,
+      "otherPoolAdverseRate": 0.3183097312999274,
+      "adverseExcess": 0.4594680464778504,
+      "targetTeamPick": 0.7857142857142857,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Brian costanzo",
+      "team": "LAR",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 3,
+      "games": 15,
+      "underdogPicks": 0,
+      "underdogGames": 3,
+      "favoritePicks": 3,
+      "favoriteGames": 12,
+      "adverseChoices": 9,
+      "adverseGames": 12,
+      "otherPoolAdverseRate": 0.3046704793028322,
+      "adverseExcess": 0.4453295206971678,
+      "targetTeamPick": 0.23529411764705882,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Brian costanzo",
+      "team": "NYG",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 10,
+      "games": 14,
+      "underdogPicks": 6,
+      "underdogGames": 8,
+      "favoritePicks": 4,
+      "favoriteGames": 6,
+      "adverseChoices": 6,
+      "adverseGames": 8,
+      "otherPoolAdverseRate": 0.30678104575163395,
+      "adverseExcess": 0.44321895424836605,
+      "targetTeamPick": 0.6875,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Brian costanzo",
+      "team": "WAS",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 11,
+      "games": 15,
+      "underdogPicks": 7,
+      "underdogGames": 10,
+      "favoritePicks": 4,
+      "favoriteGames": 5,
+      "adverseChoices": 7,
+      "adverseGames": 10,
+      "otherPoolAdverseRate": 0.29824346405228763,
+      "adverseExcess": 0.4017565359477123,
+      "targetTeamPick": 0.7058823529411765,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Liz Greene",
+      "team": "JAC",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 12,
+      "games": 13,
+      "underdogPicks": 3,
+      "underdogGames": 4,
+      "favoritePicks": 9,
+      "favoriteGames": 9,
+      "adverseChoices": 3,
+      "adverseGames": 4,
+      "otherPoolAdverseRate": 0.3559027777777778,
+      "adverseExcess": 0.3940972222222222,
+      "targetTeamPick": 0.8666666666666667,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Jen Walton",
+      "team": "CLE",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 11,
+      "games": 14,
+      "underdogPicks": 8,
+      "underdogGames": 11,
+      "favoritePicks": 3,
+      "favoriteGames": 3,
+      "adverseChoices": 8,
+      "adverseGames": 11,
+      "otherPoolAdverseRate": 0.33377896613190733,
+      "adverseExcess": 0.39349376114081996,
+      "targetTeamPick": 0.75,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Sydney Jacobs",
+      "team": "NE",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 2,
+      "games": 10,
+      "underdogPicks": 0,
+      "underdogGames": 4,
+      "favoritePicks": 2,
+      "favoriteGames": 6,
+      "adverseChoices": 4,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.28376906318082773,
+      "adverseExcess": 0.3828976034858389,
+      "targetTeamPick": 0.25,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Maggie Burns",
+      "team": "NE",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 2,
+      "games": 14,
+      "underdogPicks": 0,
+      "underdogGames": 8,
+      "favoritePicks": 2,
+      "favoriteGames": 6,
+      "adverseChoices": 4,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.28431372549019607,
+      "adverseExcess": 0.38235294117647056,
+      "targetTeamPick": 0.1875,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Sydney Jacobs",
+      "team": "BAL",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 11,
+      "games": 13,
+      "underdogPicks": 4,
+      "underdogGames": 6,
+      "favoritePicks": 7,
+      "favoriteGames": 7,
+      "adverseChoices": 4,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.28976034858387806,
+      "adverseExcess": 0.37690631808278857,
+      "targetTeamPick": 0.8,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Jim Davis",
+      "team": "NYG",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 4,
+      "games": 14,
+      "underdogPicks": 2,
+      "underdogGames": 8,
+      "favoritePicks": 2,
+      "favoriteGames": 6,
+      "adverseChoices": 4,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.31631263616557737,
+      "adverseExcess": 0.35035403050108926,
+      "targetTeamPick": 0.3125,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Shaine Anderson",
+      "team": "NYG",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 2,
+      "games": 14,
+      "underdogPicks": 0,
+      "underdogGames": 8,
+      "favoritePicks": 2,
+      "favoriteGames": 6,
+      "adverseChoices": 4,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.3174700435729848,
+      "adverseExcess": 0.3491966230936818,
+      "targetTeamPick": 0.1875,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Susan Bornt",
+      "team": "HOU",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 3,
+      "games": 12,
+      "underdogPicks": 0,
+      "underdogGames": 1,
+      "favoritePicks": 3,
+      "favoriteGames": 11,
+      "adverseChoices": 8,
+      "adverseGames": 11,
+      "otherPoolAdverseRate": 0.3863190730837789,
+      "adverseExcess": 0.3409536541889484,
+      "targetTeamPick": 0.2857142857142857,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Maggie Burns",
+      "team": "PIT",
+      "direction": "support",
+      "tier": "lean",
+      "picksFor": 12,
+      "games": 14,
+      "underdogPicks": 4,
+      "underdogGames": 6,
+      "favoritePicks": 8,
+      "favoriteGames": 8,
+      "adverseChoices": 4,
+      "adverseGames": 6,
+      "otherPoolAdverseRate": 0.35266884531590414,
+      "adverseExcess": 0.3139978213507625,
+      "targetTeamPick": 0.8125,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "chris ware",
+      "team": "DAL",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 3,
+      "games": 14,
+      "underdogPicks": 0,
+      "underdogGames": 5,
+      "favoritePicks": 3,
+      "favoriteGames": 9,
+      "adverseChoices": 6,
+      "adverseGames": 9,
+      "otherPoolAdverseRate": 0.35639070442992005,
+      "adverseExcess": 0.3102759622367466,
+      "targetTeamPick": 0.25,
+      "blendWeight": 0.5
+    },
+    {
+      "player": "Tayler Kenney",
+      "team": "DAL",
+      "direction": "fade",
+      "tier": "lean",
+      "picksFor": 3,
+      "games": 14,
+      "underdogPicks": 0,
+      "underdogGames": 5,
+      "favoritePicks": 3,
+      "favoriteGames": 9,
+      "adverseChoices": 6,
+      "adverseGames": 9,
+      "otherPoolAdverseRate": 0.35639070442992005,
+      "adverseExcess": 0.3102759622367466,
+      "targetTeamPick": 0.25,
+      "blendWeight": 0.5
+    }
+  ],
+  "validation": {
+    "weeks": [
+      {
+        "week": 9,
+        "n": 258,
+        "adjusted": 18,
+        "profiles": 18,
+        "brierBefore": 0.1311988176453791,
+        "brierAfter": 0.13344842403117493,
+        "gameMAEBefore": 0.07791820681826693,
+        "gameMAEAfter": 0.08526484987083845
+      },
+      {
+        "week": 10,
+        "n": 233,
+        "adjusted": 20,
+        "profiles": 29,
+        "brierBefore": 0.11143321357760586,
+        "brierAfter": 0.11129649118288026,
+        "gameMAEBefore": 0.07585370941244164,
+        "gameMAEAfter": 0.07987402586390305
+      },
+      {
+        "week": 11,
+        "n": 247,
+        "adjusted": 35,
+        "profiles": 42,
+        "brierBefore": 0.08813428831109264,
+        "brierAfter": 0.08080886170450595,
+        "gameMAEBefore": 0.09201358155694418,
+        "gameMAEAfter": 0.11117339480592578
+      },
+      {
+        "week": 12,
+        "n": 286,
+        "adjusted": 31,
+        "profiles": 33,
+        "brierBefore": 0.1296963129951309,
+        "brierAfter": 0.12191329457029806,
+        "gameMAEBefore": 0.09087134189470625,
+        "gameMAEAfter": 0.10644262297931122
+      },
+      {
+        "week": 13,
+        "n": 237,
+        "adjusted": 27,
+        "profiles": 39,
+        "brierBefore": 0.06606113893420737,
+        "brierAfter": 0.07185992228481441,
+        "gameMAEBefore": 0.08445842197434031,
+        "gameMAEAfter": 0.09594085633544287
+      },
+      {
+        "week": 14,
+        "n": 268,
+        "adjusted": 32,
+        "profiles": 41,
+        "brierBefore": 0.1078312636436545,
+        "brierAfter": 0.10532024511764736,
+        "gameMAEBefore": 0.0862885126974211,
+        "gameMAEAfter": 0.08823236100724448
+      },
+      {
+        "week": 15,
+        "n": 266,
+        "adjusted": 34,
+        "profiles": 40,
+        "brierBefore": 0.12633068871686676,
+        "brierAfter": 0.11349982863898257,
+        "gameMAEBefore": 0.13175036520879643,
+        "gameMAEAfter": 0.13249552131782283
+      },
+      {
+        "week": 16,
+        "n": 106,
+        "adjusted": 11,
+        "profiles": 40,
+        "brierBefore": 0.10350223149620166,
+        "brierAfter": 0.09056820852761115,
+        "gameMAEBefore": 0.13570412715980631,
+        "gameMAEAfter": 0.16239613772467587
+      }
+    ],
+    "individualCount": 1901,
+    "gameCount": 108,
+    "brierBefore": 0.10931405405929921,
+    "brierAfter": 0.10533223499668548,
+    "logLossBefore": 0.35474673367878956,
+    "logLossAfter": 0.3454503057115182,
+    "gameMAEBefore": 0.0944811625888239,
+    "gameMAEAfter": 0.10395031255256869
+  },
+  "week16SundayProjection": {
+    "source": "Initial per-opponent Week 16 model plus 8 AM DraftKings snapshot, logit market adjustment coefficient 1.2 and 2.2x favorite odds sensitivity; excludes Sydney based on no picks submitted through Saturday.",
+    "games": [
+      {
+        "away": "TB",
+        "home": "ATL",
+        "awayWinProbability": 0.6192,
+        "baselineAwayOwnership": 0.7180318876206836,
+        "adjustedAwayOwnership": 0.700874085299088,
+        "baselineChalkAwayOwnership": 0.8474187558665157,
+        "adjustedChalkAwayOwnership": 0.8268926465649258,
+        "byName": {
+          "Maggie Burns": {
+            "baseline": 0.7192470732600029,
+            "adjusted": 0.7192470732600029,
+            "baselineChalk": 0.8493084343395223,
+            "adjustedChalk": 0.8493084343395223
+          },
+          "BringBackPatThePatriot": {
+            "baseline": 0.5615711147781632,
+            "adjusted": 0.5615711147781632,
+            "baselineChalk": 0.7380771099797031,
+            "adjustedChalk": 0.7380771099797031
+          },
+          "Sandy Hudson": {
+            "baseline": 0.7426808835774443,
+            "adjusted": 0.43384044178872216,
+            "baselineChalk": 0.8639399348572399,
+            "adjustedChalk": 0.4944699674286199
+          },
+          "Liz Greene": {
+            "baseline": 0.7791173368067502,
+            "adjusted": 0.7791173368067502,
+            "baselineChalk": 0.8858452606315185,
+            "adjustedChalk": 0.8858452606315185
+          },
+          "chris ware": {
+            "baseline": 0.6347158009373058,
+            "adjusted": 0.6347158009373058,
+            "baselineChalk": 0.792647608235438,
+            "adjustedChalk": 0.792647608235438
+          },
+          "Jim Sharifi": {
+            "baseline": 0.7358196019848243,
+            "adjusted": 0.7358196019848243,
+            "baselineChalk": 0.8597011631408152,
+            "adjustedChalk": 0.8597011631408152
+          },
+          "Bonnie Schendell": {
+            "baseline": 0.7127967783789249,
+            "adjusted": 0.7127967783789249,
+            "baselineChalk": 0.845203184256912,
+            "adjustedChalk": 0.845203184256912
+          },
+          "Morgan Doxer": {
+            "baseline": 0.747307481928948,
+            "adjusted": 0.747307481928948,
+            "baselineChalk": 0.8667773877788917,
+            "adjustedChalk": 0.8667773877788917
+          },
+          "Olin Greene": {
+            "baseline": 0.7660139970124522,
+            "adjusted": 0.7660139970124522,
+            "baselineChalk": 0.878082557726345,
+            "adjustedChalk": 0.878082557726345
+          },
+          "Stacy Maggard": {
+            "baseline": 0.7270798846093982,
+            "adjusted": 0.7270798846093982,
+            "baselineChalk": 0.8542479473533175,
+            "adjustedChalk": 0.8542479473533175
+          },
+          "Aaron Cahn": {
+            "baseline": 0.7753666719227236,
+            "adjusted": 0.7753666719227236,
+            "baselineChalk": 0.8836362034855584,
+            "adjustedChalk": 0.8836362034855584
+          },
+          "Beth Gulding": {
+            "baseline": 0.745365232655004,
+            "adjusted": 0.745365232655004,
+            "baselineChalk": 0.8655882484308718,
+            "adjustedChalk": 0.8655882484308718
+          },
+          "Brian costanzo": {
+            "baseline": 0.6800403276134367,
+            "adjusted": 0.6800403276134367,
+            "baselineChalk": 0.8238154480927533,
+            "adjustedChalk": 0.8238154480927533
+          },
+          "Tayler Kenney": {
+            "baseline": 0.7232594270566048,
+            "adjusted": 0.7232594270566048,
+            "baselineChalk": 0.8518449076804618,
+            "adjustedChalk": 0.8518449076804618
+          },
+          "Jim Davis": {
+            "baseline": 0.7356339309473123,
+            "adjusted": 0.7356339309473123,
+            "baselineChalk": 0.8595859438501964,
+            "adjustedChalk": 0.8595859438501964
+          },
+          "Shaine Anderson": {
+            "baseline": 0.7399939846358257,
+            "adjusted": 0.7399939846358257,
+            "baselineChalk": 0.8622844229579489,
+            "adjustedChalk": 0.8622844229579489
+          },
+          "Jen Walton": {
+            "baseline": 0.6935461557455652,
+            "adjusted": 0.6935461557455652,
+            "baselineChalk": 0.8327450166355819,
+            "adjustedChalk": 0.8327450166355819
+          },
+          "Susan Bornt": {
+            "baseline": 0.7050182933216199,
+            "adjusted": 0.7050182933216199,
+            "baselineChalk": 0.8402068261642068,
+            "adjustedChalk": 0.8402068261642068
+          }
+        }
+      },
+      {
+        "away": "CAR",
+        "home": "PIT",
+        "awayWinProbability": 0.5772999999999999,
+        "baselineAwayOwnership": 0.5141769674578838,
+        "adjustedAwayOwnership": 0.47035442511972936,
+        "baselineChalkAwayOwnership": 0.695904299231201,
+        "adjustedChalkAwayOwnership": 0.625797401189961,
+        "byName": {
+          "Maggie Burns": {
+            "baseline": 0.43413429988579444,
+            "adjusted": 0.3108171499428972,
+            "baselineChalk": 0.6279551936979159,
+            "adjustedChalk": 0.40772759684895793
+          },
+          "BringBackPatThePatriot": {
+            "baseline": 0.4069459835749933,
+            "adjusted": 0.4069459835749933,
+            "baselineChalk": 0.6015319504108918,
+            "adjustedChalk": 0.6015319504108918
+          },
+          "Sandy Hudson": {
+            "baseline": 0.5785218209085029,
+            "adjusted": 0.5785218209085029,
+            "baselineChalk": 0.7512267353670626,
+            "adjustedChalk": 0.7512267353670626
+          },
+          "Liz Greene": {
+            "baseline": 0.5546231036470232,
+            "adjusted": 0.5546231036470232,
+            "baselineChalk": 0.7325943352840738,
+            "adjustedChalk": 0.7325943352840738
+          },
+          "chris ware": {
+            "baseline": 0.40379017173415477,
+            "adjusted": 0.40379017173415477,
+            "baselineChalk": 0.5983897149155152,
+            "adjustedChalk": 0.5983897149155152
+          },
+          "Jim Sharifi": {
+            "baseline": 0.5244780457199065,
+            "adjusted": 0.5244780457199065,
+            "baselineChalk": 0.7081565957197111,
+            "adjustedChalk": 0.7081565957197111
+          },
+          "Bonnie Schendell": {
+            "baseline": 0.5433138934084353,
+            "adjusted": 0.5433138934084353,
+            "baselineChalk": 0.7235517218207724,
+            "adjustedChalk": 0.7235517218207724
+          },
+          "Morgan Doxer": {
+            "baseline": 0.5591728743456172,
+            "adjusted": 0.4129197705061419,
+            "baselineChalk": 0.7361908076103781,
+            "adjustedChalk": 0.5014287371385224
+          },
+          "Olin Greene": {
+            "baseline": 0.5850189200558077,
+            "adjusted": 0.5850189200558077,
+            "baselineChalk": 0.756183581480671,
+            "adjustedChalk": 0.756183581480671
+          },
+          "Stacy Maggard": {
+            "baseline": 0.6272138622597474,
+            "adjusted": 0.6272138622597474,
+            "baselineChalk": 0.7873022414332891,
+            "adjustedChalk": 0.7873022414332891
+          },
+          "Aaron Cahn": {
+            "baseline": 0.630282743527241,
+            "adjusted": 0.630282743527241,
+            "baselineChalk": 0.7894955387562002,
+            "adjustedChalk": 0.7894955387562002
+          },
+          "Beth Gulding": {
+            "baseline": 0.4767930101886849,
+            "adjusted": 0.0625,
+            "baselineChalk": 0.667203222804721,
+            "adjustedChalk": 0.0625
+          },
+          "Brian costanzo": {
+            "baseline": 0.39738499623144496,
+            "adjusted": 0.2924424981157225,
+            "baselineChalk": 0.5919625492335717,
+            "adjustedChalk": 0.38973127461678586
+          },
+          "Tayler Kenney": {
+            "baseline": 0.4970836577650014,
+            "adjusted": 0.4970836577650014,
+            "baselineChalk": 0.6849882746036561,
+            "adjustedChalk": 0.6849882746036561
+          },
+          "Jim Davis": {
+            "baseline": 0.5770000582322056,
+            "adjusted": 0.5770000582322056,
+            "baselineChalk": 0.7500591324141664,
+            "adjustedChalk": 0.7500591324141664
+          },
+          "Shaine Anderson": {
+            "baseline": 0.5752758502502916,
+            "adjusted": 0.5752758502502916,
+            "baselineChalk": 0.7487331506971691,
+            "adjustedChalk": 0.7487331506971691
+          },
+          "Jen Walton": {
+            "baseline": 0.4313604469813465,
+            "adjusted": 0.4313604469813465,
+            "baselineChalk": 0.6253114377898623,
+            "adjustedChalk": 0.6253114377898623
+          },
+          "Susan Bornt": {
+            "baseline": 0.45279167552571026,
+            "adjusted": 0.45279167552571026,
+            "baselineChalk": 0.6454412021219895,
+            "adjustedChalk": 0.6454412021219895
+          }
+        }
+      },
+      {
+        "away": "LAC",
+        "home": "MIA",
+        "awayWinProbability": 0.6594,
+        "baselineAwayOwnership": 0.7678961278869314,
+        "adjustedAwayOwnership": 0.7678961278869314,
+        "baselineChalkAwayOwnership": 0.8777728450991624,
+        "adjustedChalkAwayOwnership": 0.8777728450991624,
+        "byName": {
+          "Maggie Burns": {
+            "baseline": 0.7217587290341059,
+            "adjusted": 0.7217587290341059,
+            "baselineChalk": 0.8508977497757135,
+            "adjustedChalk": 0.8508977497757135
+          },
+          "BringBackPatThePatriot": {
+            "baseline": 0.6508713853626108,
+            "adjusted": 0.6508713853626108,
+            "baselineChalk": 0.803975483615595,
+            "adjustedChalk": 0.803975483615595
+          },
+          "Sandy Hudson": {
+            "baseline": 0.7704563908477827,
+            "adjusted": 0.7704563908477827,
+            "baselineChalk": 0.8807285406084949,
+            "adjustedChalk": 0.8807285406084949
+          },
+          "Liz Greene": {
+            "baseline": 0.825416469361782,
+            "adjusted": 0.825416469361782,
+            "baselineChalk": 0.9122916094425669,
+            "adjustedChalk": 0.9122916094425669
+          },
+          "chris ware": {
+            "baseline": 0.6649524323141699,
+            "adjusted": 0.6649524323141699,
+            "baselineChalk": 0.8136494967739376,
+            "adjustedChalk": 0.8136494967739376
+          },
+          "Jim Sharifi": {
+            "baseline": 0.8029767276059883,
+            "adjusted": 0.8029767276059883,
+            "baselineChalk": 0.8996607890841347,
+            "adjustedChalk": 0.8996607890841347
+          },
+          "Bonnie Schendell": {
+            "baseline": 0.8052707655625423,
+            "adjusted": 0.8052707655625423,
+            "baselineChalk": 0.9009679262119762,
+            "adjustedChalk": 0.9009679262119762
+          },
+          "Morgan Doxer": {
+            "baseline": 0.7421184156072715,
+            "adjusted": 0.7421184156072715,
+            "baselineChalk": 0.8635938419111968,
+            "adjustedChalk": 0.8635938419111968
+          },
+          "Olin Greene": {
+            "baseline": 0.8538339588670563,
+            "adjusted": 0.8538339588670563,
+            "baselineChalk": 0.927805004968656,
+            "adjustedChalk": 0.927805004968656
+          },
+          "Stacy Maggard": {
+            "baseline": 0.828607549402551,
+            "adjusted": 0.828607549402551,
+            "baselineChalk": 0.9140600946470376,
+            "adjustedChalk": 0.9140600946470376
+          },
+          "Aaron Cahn": {
+            "baseline": 0.837482282656309,
+            "adjusted": 0.837482282656309,
+            "baselineChalk": 0.918942922352611,
+            "adjustedChalk": 0.918942922352611
+          },
+          "Beth Gulding": {
+            "baseline": 0.7941991232168867,
+            "adjusted": 0.7941991232168867,
+            "baselineChalk": 0.8946253084155914,
+            "adjustedChalk": 0.8946253084155914
+          },
+          "Brian costanzo": {
+            "baseline": 0.6690466030245915,
+            "adjusted": 0.6690466030245915,
+            "baselineChalk": 0.8164282610508703,
+            "adjustedChalk": 0.8164282610508703
+          },
+          "Tayler Kenney": {
+            "baseline": 0.7633725409584151,
+            "adjusted": 0.7633725409584151,
+            "baselineChalk": 0.876502271096868,
+            "adjustedChalk": 0.876502271096868
+          },
+          "Jim Davis": {
+            "baseline": 0.7906080950763781,
+            "adjusted": 0.7906080950763781,
+            "baselineChalk": 0.8925495396260102,
+            "adjustedChalk": 0.8925495396260102
+          },
+          "Shaine Anderson": {
+            "baseline": 0.8393768013456551,
+            "adjusted": 0.8393768013456551,
+            "baselineChalk": 0.9199785648629579,
+            "adjustedChalk": 0.9199785648629579
+          },
+          "Jen Walton": {
+            "baseline": 0.7349330486789803,
+            "adjusted": 0.7349330486789803,
+            "baselineChalk": 0.8591507612262804,
+            "adjustedChalk": 0.8591507612262804
+          },
+          "Susan Bornt": {
+            "baseline": 0.7268489830416899,
+            "adjusted": 0.7268489830416899,
+            "baselineChalk": 0.8541030461144237,
+            "adjustedChalk": 0.8541030461144237
+          }
+        }
+      },
+      {
+        "away": "ARI",
+        "home": "NO",
+        "awayWinProbability": 0.2612,
+        "baselineAwayOwnership": 0.14777895594498305,
+        "adjustedAwayOwnership": 0.19077651131276133,
+        "baselineChalkAwayOwnership": 0.07530027487207726,
+        "adjustedChalkAwayOwnership": 0.12261212945159995,
+        "byName": {
+          "Maggie Burns": {
+            "baseline": 0.15885236706174757,
+            "adjusted": 0.15885236706174757,
+            "baselineChalk": 0.07905552539436027,
+            "adjustedChalk": 0.07905552539436027
+          },
+          "BringBackPatThePatriot": {
+            "baseline": 0.03653776977512338,
+            "adjusted": 0.03653776977512338,
+            "baselineChalk": 0.016945801791146874,
+            "adjustedChalk": 0.016945801791146874
+          },
+          "Sandy Hudson": {
+            "baseline": 0.2286402598352286,
+            "adjusted": 0.2286402598352286,
+            "baselineChalk": 0.11873519803219587,
+            "adjustedChalk": 0.11873519803219587
+          },
+          "Liz Greene": {
+            "baseline": 0.11964745418519848,
+            "adjusted": 0.11964745418519848,
+            "baselineChalk": 0.058182315110492835,
+            "adjustedChalk": 0.058182315110492835
+          },
+          "chris ware": {
+            "baseline": 0.09967636095647169,
+            "adjusted": 0.09967636095647169,
+            "baselineChalk": 0.047912381430630986,
+            "adjustedChalk": 0.047912381430630986
+          },
+          "Jim Sharifi": {
+            "baseline": 0.06200152813940771,
+            "adjusted": 0.06200152813940771,
+            "baselineChalk": 0.029168978937018794,
+            "adjustedChalk": 0.029168978937018794
+          },
+          "Bonnie Schendell": {
+            "baseline": 0.14346297417758397,
+            "adjusted": 0.5383981537554586,
+            "baselineChalk": 0.07074653853390726,
+            "adjustedChalk": 0.5020399359336203
+          },
+          "Morgan Doxer": {
+            "baseline": 0.3075503459102139,
+            "adjusted": 0.3075503459102139,
+            "baselineChalk": 0.16797405465768583,
+            "adjustedChalk": 0.16797405465768583
+          },
+          "Olin Greene": {
+            "baseline": 0.0676875751333042,
+            "adjusted": 0.0676875751333042,
+            "baselineChalk": 0.0319465625248576,
+            "adjustedChalk": 0.0319465625248576
+          },
+          "Stacy Maggard": {
+            "baseline": 0.11392464600611857,
+            "adjusted": 0.11392464600611857,
+            "baselineChalk": 0.055215031600588646,
+            "adjustedChalk": 0.055215031600588646
+          },
+          "Aaron Cahn": {
+            "baseline": 0.11626416657266385,
+            "adjusted": 0.11626416657266385,
+            "baselineChalk": 0.05642568590291637,
+            "adjustedChalk": 0.05642568590291637
+          },
+          "Beth Gulding": {
+            "baseline": 0.2682457131318143,
+            "adjusted": 0.2682457131318143,
+            "baselineChalk": 0.1428278464356707,
+            "adjustedChalk": 0.1428278464356707
+          },
+          "Brian costanzo": {
+            "baseline": 0.3294647947481571,
+            "adjusted": 0.3294647947481571,
+            "baselineChalk": 0.18256515684659627,
+            "adjustedChalk": 0.18256515684659627
+          },
+          "Tayler Kenney": {
+            "baseline": 0.1403091273226575,
+            "adjusted": 0.1403091273226575,
+            "baselineChalk": 0.06906237509999544,
+            "adjustedChalk": 0.06906237509999544
+          },
+          "Jim Davis": {
+            "baseline": 0.12407886563329734,
+            "adjusted": 0.12407886563329734,
+            "baselineChalk": 0.06049365770185621,
+            "adjustedChalk": 0.06049365770185621
+          },
+          "Shaine Anderson": {
+            "baseline": 0.06463071466878934,
+            "adjusted": 0.06463071466878934,
+            "baselineChalk": 0.030451093542974383,
+            "adjustedChalk": 0.030451093542974383
+          },
+          "Jen Walton": {
+            "baseline": 0.114011254759262,
+            "adjusted": 0.114011254759262,
+            "baselineChalk": 0.05525979114096423,
+            "adjustedChalk": 0.05525979114096423
+          },
+          "Susan Bornt": {
+            "baseline": 0.1650352889926554,
+            "adjusted": 0.5440561060347893,
+            "baselineChalk": 0.08243695301353184,
+            "adjustedChalk": 0.5027569380452275
+          }
+        }
+      },
+      {
+        "away": "NE",
+        "home": "NYJ",
+        "awayWinProbability": 0.4421,
+        "baselineAwayOwnership": 0.48343733163102126,
+        "adjustedAwayOwnership": 0.526465776517998,
+        "baselineChalkAwayOwnership": 0.30239798102736315,
+        "adjustedChalkAwayOwnership": 0.37069738789511125,
+        "byName": {
+          "Maggie Burns": {
+            "baseline": 0.3987960471956182,
+            "adjusted": 0.2931480235978091,
+            "baselineChalk": 0.23166357719737812,
+            "adjustedChalk": 0.20958178859868906
+          },
+          "BringBackPatThePatriot": {
+            "baseline": 0.30036659278769606,
+            "adjusted": 0.30036659278769606,
+            "baselineChalk": 0.16328175124050903,
+            "adjustedChalk": 0.16328175124050903
+          },
+          "Sandy Hudson": {
+            "baseline": 0.583761743906637,
+            "adjusted": 0.583761743906637,
+            "baselineChalk": 0.38930792284209115,
+            "adjustedChalk": 0.38930792284209115
+          },
+          "Liz Greene": {
+            "baseline": 0.4947529176560541,
+            "adjusted": 0.4947529176560541,
+            "baselineChalk": 0.3080084642042996,
+            "adjustedChalk": 0.3080084642042996
+          },
+          "chris ware": {
+            "baseline": 0.4569724358585144,
+            "adjusted": 0.9375,
+            "baselineChalk": 0.27667915000643617,
+            "adjustedChalk": 0.9375
+          },
+          "Jim Sharifi": {
+            "baseline": 0.4276921102223799,
+            "adjusted": 0.4276921102223799,
+            "baselineChalk": 0.2535569432598024,
+            "adjustedChalk": 0.2535569432598024
+          },
+          "Bonnie Schendell": {
+            "baseline": 0.5269444251391502,
+            "adjusted": 0.5269444251391502,
+            "baselineChalk": 0.336132947492351,
+            "adjustedChalk": 0.336132947492351
+          },
+          "Morgan Doxer": {
+            "baseline": 0.5887060883129922,
+            "adjusted": 0.5887060883129922,
+            "baselineChalk": 0.39416492680061466,
+            "adjustedChalk": 0.39416492680061466
+          },
+          "Olin Greene": {
+            "baseline": 0.4501177702880383,
+            "adjusted": 0.4501177702880383,
+            "baselineChalk": 0.27117837011671586,
+            "adjustedChalk": 0.27117837011671586
+          },
+          "Stacy Maggard": {
+            "baseline": 0.4843235826102095,
+            "adjusted": 0.4843235826102095,
+            "baselineChalk": 0.29918463175834004,
+            "adjustedChalk": 0.29918463175834004
+          },
+          "Aaron Cahn": {
+            "baseline": 0.4889384947860861,
+            "adjusted": 0.4889384947860861,
+            "baselineChalk": 0.3030722329277616,
+            "adjustedChalk": 0.3030722329277616
+          },
+          "Beth Gulding": {
+            "baseline": 0.5884095278703323,
+            "adjusted": 0.5884095278703323,
+            "baselineChalk": 0.3938725173970896,
+            "adjustedChalk": 0.3938725173970896
+          },
+          "Brian costanzo": {
+            "baseline": 0.61534425592231,
+            "adjusted": 0.61534425592231,
+            "baselineChalk": 0.42101106606411137,
+            "adjustedChalk": 0.42101106606411137
+          },
+          "Tayler Kenney": {
+            "baseline": 0.4730744066863453,
+            "adjusted": 0.4730744066863453,
+            "baselineChalk": 0.2898188458945733,
+            "adjustedChalk": 0.2898188458945733
+          },
+          "Jim Davis": {
+            "baseline": 0.5040658628086,
+            "adjusted": 0.5040658628086,
+            "baselineChalk": 0.3160047883425711,
+            "adjustedChalk": 0.3160047883425711
+          },
+          "Shaine Anderson": {
+            "baseline": 0.4054984409715723,
+            "adjusted": 0.4054984409715723,
+            "baselineChalk": 0.2366627747255632,
+            "adjustedChalk": 0.2366627747255632
+          },
+          "Jen Walton": {
+            "baseline": 0.3851683051863208,
+            "adjusted": 0.3851683051863208,
+            "baselineChalk": 0.22164158187548996,
+            "adjustedChalk": 0.22164158187548996
+          },
+          "Susan Bornt": {
+            "baseline": 0.5289389611495252,
+            "adjusted": 0.9285714285714286,
+            "baselineChalk": 0.3379211663468383,
+            "adjustedChalk": 0.9285714285714286
+          }
+        }
+      },
+      {
+        "away": "CLE",
+        "home": "BAL",
+        "awayWinProbability": 0.4193,
+        "baselineAwayOwnership": 0.4770310682070717,
+        "adjustedAwayOwnership": 0.4827322238584868,
+        "baselineChalkAwayOwnership": 0.30262361941217275,
+        "adjustedChalkAwayOwnership": 0.322809010441084,
+        "byName": {
+          "Maggie Burns": {
+            "baseline": 0.555870672151025,
+            "adjusted": 0.555870672151025,
+            "baselineChalk": 0.36261377666970945,
+            "adjustedChalk": 0.36261377666970945
+          },
+          "BringBackPatThePatriot": {
+            "baseline": 0.2145028079767658,
+            "adjusted": 0.2145028079767658,
+            "baselineChalk": 0.11042066305320358,
+            "adjustedChalk": 0.11042066305320358
+          },
+          "Sandy Hudson": {
+            "baseline": 0.706015839369476,
+            "adjusted": 0.759257919684738,
+            "baselineChalk": 0.5218995854833771,
+            "adjustedChalk": 0.6671997927416886
+          },
+          "Liz Greene": {
+            "baseline": 0.4682175005871882,
+            "adjusted": 0.4682175005871882,
+            "baselineChalk": 0.2858228152730546,
+            "adjustedChalk": 0.2858228152730546
+          },
+          "chris ware": {
+            "baseline": 0.342310534654917,
+            "adjusted": 0.342310534654917,
+            "baselineChalk": 0.19131751649400638,
+            "adjustedChalk": 0.19131751649400638
+          },
+          "Jim Sharifi": {
+            "baseline": 0.33863435468140834,
+            "adjusted": 0.33863435468140834,
+            "baselineChalk": 0.18879740977835774,
+            "adjustedChalk": 0.18879740977835774
+          },
+          "Bonnie Schendell": {
+            "baseline": 0.4626881309121086,
+            "adjusted": 0.4626881309121086,
+            "baselineChalk": 0.2813079867391264,
+            "adjustedChalk": 0.2813079867391264
+          },
+          "Morgan Doxer": {
+            "baseline": 0.5976067023437713,
+            "adjusted": 0.5976067023437713,
+            "baselineChalk": 0.40300627403949074,
+            "adjustedChalk": 0.40300627403949074
+          },
+          "Olin Greene": {
+            "baseline": 0.4149767525928916,
+            "adjusted": 0.4149767525928916,
+            "baselineChalk": 0.24381313217692188,
+            "adjustedChalk": 0.24381313217692188
+          },
+          "Stacy Maggard": {
+            "baseline": 0.3384300731408702,
+            "adjusted": 0.26296503657043513,
+            "baselineChalk": 0.18865773355422039,
+            "adjustedChalk": 0.1880788667771102
+          },
+          "Aaron Cahn": {
+            "baseline": 0.504715441549118,
+            "adjusted": 0.504715441549118,
+            "baselineChalk": 0.31656671484839666,
+            "adjustedChalk": 0.31656671484839666
+          },
+          "Beth Gulding": {
+            "baseline": 0.6616149960660318,
+            "adjusted": 0.6616149960660318,
+            "baselineChalk": 0.4705446799961185,
+            "adjustedChalk": 0.4705446799961185
+          },
+          "Brian costanzo": {
+            "baseline": 0.6366643019616598,
+            "adjusted": 0.6366643019616598,
+            "baselineChalk": 0.44335866564534265,
+            "adjustedChalk": 0.44335866564534265
+          },
+          "Tayler Kenney": {
+            "baseline": 0.5130143900268275,
+            "adjusted": 0.5130143900268275,
+            "baselineChalk": 0.32379448454961535,
+            "adjustedChalk": 0.32379448454961535
+          },
+          "Jim Davis": {
+            "baseline": 0.4867881846018859,
+            "adjusted": 0.4867881846018859,
+            "baselineChalk": 0.3012574965523678,
+            "adjustedChalk": 0.3012574965523678
+          },
+          "Shaine Anderson": {
+            "baseline": 0.3715578245132672,
+            "adjusted": 0.3715578245132672,
+            "baselineChalk": 0.21181879061419953,
+            "adjustedChalk": 0.21181879061419953
+          },
+          "Jen Walton": {
+            "baseline": 0.5003124840387128,
+            "adjusted": 0.6251562420193564,
+            "baselineChalk": 0.31276860392159744,
+            "adjustedChalk": 0.5313843019607987
+          },
+          "Susan Bornt": {
+            "baseline": 0.47263823655936565,
+            "adjusted": 0.47263823655936565,
+            "baselineChalk": 0.28945882003000395,
+            "adjustedChalk": 0.28945882003000395
+          }
+        }
+      },
+      {
+        "away": "TEN",
+        "home": "LV",
+        "awayWinProbability": 0.41759999999999997,
+        "baselineAwayOwnership": 0.14904042444744225,
+        "adjustedAwayOwnership": 0.15128110529125824,
+        "baselineChalkAwayOwnership": 0.07418965536704686,
+        "adjustedChalkAwayOwnership": 0.07877844591726352,
+        "byName": {
+          "Maggie Burns": {
+            "baseline": 0.16674482736346188,
+            "adjusted": 0.16674482736346188,
+            "baselineChalk": 0.08337632373266644,
+            "adjustedChalk": 0.08337632373266644
+          },
+          "BringBackPatThePatriot": {
+            "baseline": 0.07293232099629163,
+            "adjusted": 0.07293232099629163,
+            "baselineChalk": 0.03452448262506462,
+            "adjustedChalk": 0.03452448262506462
+          },
+          "Sandy Hudson": {
+            "baseline": 0.2305361873751745,
+            "adjusted": 0.2305361873751745,
+            "baselineChalk": 0.11986138730267445,
+            "adjustedChalk": 0.11986138730267445
+          },
+          "Liz Greene": {
+            "baseline": 0.15229824109808174,
+            "adjusted": 0.15229824109808174,
+            "baselineChalk": 0.07549824599218243,
+            "adjustedChalk": 0.07549824599218243
+          },
+          "chris ware": {
+            "baseline": 0.11922908270510943,
+            "adjusted": 0.11922908270510943,
+            "baselineChalk": 0.0579647176561809,
+            "adjustedChalk": 0.0579647176561809
+          },
+          "Jim Sharifi": {
+            "baseline": 0.10469038476381884,
+            "adjusted": 0.10469038476381884,
+            "baselineChalk": 0.05046848302327372,
+            "adjustedChalk": 0.05046848302327372
+          },
+          "Bonnie Schendell": {
+            "baseline": 0.13885001037641126,
+            "adjusted": 0.13885001037641126,
+            "baselineChalk": 0.0682853235630719,
+            "adjustedChalk": 0.0682853235630719
+          },
+          "Morgan Doxer": {
+            "baseline": 0.21358729330974188,
+            "adjusted": 0.21358729330974188,
+            "baselineChalk": 0.10988723336459533,
+            "adjustedChalk": 0.10988723336459533
+          },
+          "Olin Greene": {
+            "baseline": 0.12649929364508844,
+            "adjusted": 0.12649929364508844,
+            "baselineChalk": 0.061761176298562696,
+            "adjustedChalk": 0.061761176298562696
+          },
+          "Stacy Maggard": {
+            "baseline": 0.1469187128645369,
+            "adjusted": 0.1469187128645369,
+            "baselineChalk": 0.07259914568720542,
+            "adjustedChalk": 0.07259914568720542
+          },
+          "Aaron Cahn": {
+            "baseline": 0.1683390724274822,
+            "adjusted": 0.1683390724274822,
+            "baselineChalk": 0.0842540804194205,
+            "adjustedChalk": 0.0842540804194205
+          },
+          "Beth Gulding": {
+            "baseline": 0.19375108267732233,
+            "adjusted": 0.19375108267732233,
+            "baselineChalk": 0.0984758376713544,
+            "adjustedChalk": 0.0984758376713544
+          },
+          "Brian costanzo": {
+            "baseline": 0.1693354896226268,
+            "adjusted": 0.2096677448113134,
+            "baselineChalk": 0.08480354019220035,
+            "adjustedChalk": 0.1674017700961002
+          },
+          "Tayler Kenney": {
+            "baseline": 0.14721756729058702,
+            "adjusted": 0.14721756729058702,
+            "baselineChalk": 0.07275971706463419,
+            "adjustedChalk": 0.07275971706463419
+          },
+          "Jim Davis": {
+            "baseline": 0.15528700384196148,
+            "adjusted": 0.15528700384196148,
+            "baselineChalk": 0.07711696289946401,
+            "adjustedChalk": 0.07711696289946401
+          },
+          "Shaine Anderson": {
+            "baseline": 0.1146481490506554,
+            "adjusted": 0.1146481490506554,
+            "baselineChalk": 0.05558907767553414,
+            "adjustedChalk": 0.05558907767553414
+          },
+          "Jen Walton": {
+            "baseline": 0.12809284132346446,
+            "adjusted": 0.12809284132346446,
+            "baselineChalk": 0.06259764234803461,
+            "adjustedChalk": 0.06259764234803461
+          },
+          "Susan Bornt": {
+            "baseline": 0.13377007932214569,
+            "adjusted": 0.13377007932214569,
+            "baselineChalk": 0.0655904190907238,
+            "adjustedChalk": 0.0655904190907238
+          }
+        }
+      },
+      {
+        "away": "SF",
+        "home": "KC",
+        "awayWinProbability": 0.5801,
+        "baselineAwayOwnership": 0.7937170396740175,
+        "adjustedAwayOwnership": 0.8026098296336085,
+        "baselineChalkAwayOwnership": 0.8935456746244339,
+        "adjustedChalkAwayOwnership": 0.8964726449906354,
+        "byName": {
+          "Maggie Burns": {
+            "baseline": 0.7876341774142624,
+            "adjusted": 0.8625670887071313,
+            "baselineChalk": 0.8908235250564474,
+            "adjustedChalk": 0.9141617625282237
+          },
+          "BringBackPatThePatriot": {
+            "baseline": 0.6863093862040718,
+            "adjusted": 0.6863093862040718,
+            "baselineChalk": 0.827980063031187,
+            "adjustedChalk": 0.827980063031187
+          },
+          "Sandy Hudson": {
+            "baseline": 0.8268303013573055,
+            "adjusted": 0.8268303013573055,
+            "baselineChalk": 0.9130759889044695,
+            "adjustedChalk": 0.9130759889044695
+          },
+          "Liz Greene": {
+            "baseline": 0.8224891694116644,
+            "adjusted": 0.8224891694116644,
+            "baselineChalk": 0.9106633157166802,
+            "adjustedChalk": 0.9106633157166802
+          },
+          "chris ware": {
+            "baseline": 0.7248418477241092,
+            "adjusted": 0.7248418477241092,
+            "baselineChalk": 0.8528416682427854,
+            "adjustedChalk": 0.8528416682427854
+          },
+          "Jim Sharifi": {
+            "baseline": 0.7907174915002747,
+            "adjusted": 0.7907174915002747,
+            "baselineChalk": 0.8926129110310904,
+            "adjustedChalk": 0.8926129110310904
+          },
+          "Bonnie Schendell": {
+            "baseline": 0.8316232986113171,
+            "adjusted": 0.8316232986113171,
+            "baselineChalk": 0.915725181586251,
+            "adjustedChalk": 0.915725181586251
+          },
+          "Morgan Doxer": {
+            "baseline": 0.7992115506879325,
+            "adjusted": 0.7992115506879325,
+            "baselineChalk": 0.897507437989756,
+            "adjustedChalk": 0.897507437989756
+          },
+          "Olin Greene": {
+            "baseline": 0.8551312185610981,
+            "adjusted": 0.8551312185610981,
+            "baselineChalk": 0.9285007290221355,
+            "adjustedChalk": 0.9285007290221355
+          },
+          "Stacy Maggard": {
+            "baseline": 0.8327389458968221,
+            "adjusted": 0.8327389458968221,
+            "baselineChalk": 0.9163396369471716,
+            "adjustedChalk": 0.9163396369471716
+          },
+          "Aaron Cahn": {
+            "baseline": 0.8237130135821522,
+            "adjusted": 0.8237130135821522,
+            "baselineChalk": 0.9113447718053684,
+            "adjustedChalk": 0.9113447718053684
+          },
+          "Beth Gulding": {
+            "baseline": 0.7852136025584161,
+            "adjusted": 0.7852136025584161,
+            "baselineChalk": 0.8894139795606001,
+            "adjustedChalk": 0.8894139795606001
+          },
+          "Brian costanzo": {
+            "baseline": 0.7672253840404646,
+            "adjusted": 0.8523626920202323,
+            "baselineChalk": 0.8788055417603002,
+            "adjustedChalk": 0.9081527708801501
+          },
+          "Tayler Kenney": {
+            "baseline": 0.7976655433872872,
+            "adjusted": 0.7976655433872872,
+            "baselineChalk": 0.896620378110694,
+            "adjustedChalk": 0.896620378110694
+          },
+          "Jim Davis": {
+            "baseline": 0.8277214955852874,
+            "adjusted": 0.8277214955852874,
+            "baselineChalk": 0.913569728195512,
+            "adjustedChalk": 0.913569728195512
+          },
+          "Shaine Anderson": {
+            "baseline": 0.8473887714930681,
+            "adjusted": 0.8473887714930681,
+            "baselineChalk": 0.9243325095858651,
+            "adjustedChalk": 0.9243325095858651
+          },
+          "Jen Walton": {
+            "baseline": 0.7012815525102973,
+            "adjusted": 0.7012815525102973,
+            "baselineChalk": 0.8377885931701323,
+            "adjustedChalk": 0.8377885931701323
+          },
+          "Susan Bornt": {
+            "baseline": 0.779169963606485,
+            "adjusted": 0.779169963606485,
+            "baselineChalk": 0.8858761835233648,
+            "adjustedChalk": 0.8858761835233648
+          }
+        }
+      },
+      {
+        "away": "JAC",
+        "home": "DAL",
+        "awayWinProbability": 0.6174000000000001,
+        "baselineAwayOwnership": 0.8915219197718248,
+        "adjustedAwayOwnership": 0.8797766592896521,
+        "baselineChalkAwayOwnership": 0.9470305983156321,
+        "adjustedChalkAwayOwnership": 0.9286322480879389,
+        "byName": {
+          "Maggie Burns": {
+            "baseline": 0.8776276125457574,
+            "adjusted": 0.8776276125457574,
+            "baselineChalk": 0.9403978274367878,
+            "adjustedChalk": 0.9403978274367878
+          },
+          "BringBackPatThePatriot": {
+            "baseline": 0.8056290522871574,
+            "adjusted": 0.8056290522871574,
+            "baselineChalk": 0.9011717467210938,
+            "adjustedChalk": 0.9011717467210938
+          },
+          "Sandy Hudson": {
+            "baseline": 0.905415279047964,
+            "adjusted": 0.905415279047964,
+            "baselineChalk": 0.9546682020436441,
+            "adjustedChalk": 0.9546682020436441
+          },
+          "Liz Greene": {
+            "baseline": 0.9199421350046976,
+            "adjusted": 0.8933044008356821,
+            "baselineChalk": 0.961948428127312,
+            "adjustedChalk": 0.9143075473969893
+          },
+          "chris ware": {
+            "baseline": 0.8677820860395599,
+            "adjusted": 0.80889104301978,
+            "baselineChalk": 0.9352297946910321,
+            "adjustedChalk": 0.8426148973455161
+          },
+          "Jim Sharifi": {
+            "baseline": 0.9144603907213581,
+            "adjusted": 0.9144603907213581,
+            "baselineChalk": 0.9592154344353446,
+            "adjustedChalk": 0.9592154344353446
+          },
+          "Bonnie Schendell": {
+            "baseline": 0.9112196502757025,
+            "adjusted": 0.9112196502757025,
+            "baselineChalk": 0.9575916435526111,
+            "adjustedChalk": 0.9575916435526111
+          },
+          "Morgan Doxer": {
+            "baseline": 0.9192704948723617,
+            "adjusted": 0.875,
+            "baselineChalk": 0.961614492377755,
+            "adjustedChalk": 0.875
+          },
+          "Olin Greene": {
+            "baseline": 0.9321633736970373,
+            "adjusted": 0.9321633736970373,
+            "baselineChalk": 0.9679803866560466,
+            "adjustedChalk": 0.9679803866560466
+          },
+          "Stacy Maggard": {
+            "baseline": 0.9019590133418752,
+            "adjusted": 0.9019590133418752,
+            "baselineChalk": 0.9529181221990397,
+            "adjustedChalk": 0.9529181221990397
+          },
+          "Aaron Cahn": {
+            "baseline": 0.9339604781895356,
+            "adjusted": 0.9339604781895356,
+            "baselineChalk": 0.968860336361031,
+            "adjustedChalk": 0.968860336361031
+          },
+          "Beth Gulding": {
+            "baseline": 0.8956117900094578,
+            "adjusted": 0.8956117900094578,
+            "baselineChalk": 0.9496859826158454,
+            "adjustedChalk": 0.9496859826158454
+          },
+          "Brian costanzo": {
+            "baseline": 0.7638730755908163,
+            "adjusted": 0.7638730755908163,
+            "baselineChalk": 0.8768021240659838,
+            "adjustedChalk": 0.8768021240659838
+          },
+          "Tayler Kenney": {
+            "baseline": 0.9132308332359096,
+            "adjusted": 0.8316154166179548,
+            "baselineChalk": 0.9586000672897643,
+            "adjustedChalk": 0.8543000336448822
+          },
+          "Jim Davis": {
+            "baseline": 0.9125603258121492,
+            "adjusted": 0.9125603258121492,
+            "baselineChalk": 0.9582641275000642,
+            "adjustedChalk": 0.9582641275000642
+          },
+          "Shaine Anderson": {
+            "baseline": 0.9084280284317012,
+            "adjusted": 0.9084280284317012,
+            "baselineChalk": 0.9561880416100251,
+            "adjustedChalk": 0.9561880416100251
+          },
+          "Jen Walton": {
+            "baseline": 0.8928311215905911,
+            "adjusted": 0.8928311215905911,
+            "baselineChalk": 0.9482625201673247,
+            "adjustedChalk": 0.9482625201673247
+          },
+          "Susan Bornt": {
+            "baseline": 0.8714298151992163,
+            "adjusted": 0.8714298151992163,
+            "baselineChalk": 0.9371514918306706,
+            "adjustedChalk": 0.9371514918306706
+          }
+        }
+      },
+      {
+        "away": "NYG",
+        "home": "DET",
+        "awayWinProbability": 0.2878,
+        "baselineAwayOwnership": 0.11736790001094806,
+        "adjustedAwayOwnership": 0.17724396204999235,
+        "baselineChalkAwayOwnership": 0.05849514416682617,
+        "adjustedChalkAwayOwnership": 0.1315499731080274,
+        "byName": {
+          "Maggie Burns": {
+            "baseline": 0.2116300088043089,
+            "adjusted": 0.875,
+            "baselineChalk": 0.1087488309376658,
+            "adjustedChalk": 0.875
+          },
+          "BringBackPatThePatriot": {
+            "baseline": 0.033862829336889624,
+            "adjusted": 0.033862829336889624,
+            "baselineChalk": 0.015681848846500344,
+            "adjustedChalk": 0.015681848846500344
+          },
+          "Sandy Hudson": {
+            "baseline": 0.25559333471339524,
+            "adjusted": 0.25559333471339524,
+            "baselineChalk": 0.13499971210770084,
+            "adjustedChalk": 0.13499971210770084
+          },
+          "Liz Greene": {
+            "baseline": 0.08270542153050378,
+            "adjusted": 0.08270542153050378,
+            "baselineChalk": 0.03936940805300929,
+            "adjustedChalk": 0.03936940805300929
+          },
+          "chris ware": {
+            "baseline": 0.08541386833621442,
+            "adjusted": 0.08541386833621442,
+            "baselineChalk": 0.040721683715347456,
+            "adjustedChalk": 0.040721683715347456
+          },
+          "Jim Sharifi": {
+            "baseline": 0.05546081745086046,
+            "adjusted": 0.05546081745086046,
+            "baselineChalk": 0.02599587285524598,
+            "adjustedChalk": 0.02599587285524598
+          },
+          "Bonnie Schendell": {
+            "baseline": 0.08347920241328233,
+            "adjusted": 0.08347920241328233,
+            "baselineChalk": 0.03975531490415815,
+            "adjustedChalk": 0.03975531490415815
+          },
+          "Morgan Doxer": {
+            "baseline": 0.13893142335114717,
+            "adjusted": 0.16321571167557358,
+            "baselineChalk": 0.06832864472347835,
+            "adjustedChalk": 0.12791432236173916
+          },
+          "Olin Greene": {
+            "baseline": 0.04841800013273827,
+            "adjusted": 0.04841800013273827,
+            "baselineChalk": 0.022605180589489657,
+            "adjustedChalk": 0.022605180589489657
+          },
+          "Stacy Maggard": {
+            "baseline": 0.09228439907425354,
+            "adjusted": 0.09228439907425354,
+            "baselineChalk": 0.044170881347420816,
+            "adjustedChalk": 0.044170881347420816
+          },
+          "Aaron Cahn": {
+            "baseline": 0.07632359246523072,
+            "adjusted": 0.07632359246523072,
+            "baselineChalk": 0.036199568073880264,
+            "adjustedChalk": 0.036199568073880264
+          },
+          "Beth Gulding": {
+            "baseline": 0.19248794492454468,
+            "adjusted": 0.19248794492454468,
+            "baselineChalk": 0.09775852246871862,
+            "adjustedChalk": 0.09775852246871862
+          },
+          "Brian costanzo": {
+            "baseline": 0.27051180137409836,
+            "adjusted": 0.4790059006870492,
+            "baselineChalk": 0.14424327828557332,
+            "adjustedChalk": 0.4158716391427867
+          },
+          "Tayler Kenney": {
+            "baseline": 0.10739374604168513,
+            "adjusted": 0.10739374604168513,
+            "baselineChalk": 0.05185279312615254,
+            "adjustedChalk": 0.05185279312615254
+          },
+          "Jim Davis": {
+            "baseline": 0.09470451674142571,
+            "adjusted": 0.20360225837071286,
+            "baselineChalk": 0.045392340138797456,
+            "adjustedChalk": 0.17894617006939872
+          },
+          "Shaine Anderson": {
+            "baseline": 0.04205400751911684,
+            "adjusted": 0.11477700375955842,
+            "baselineChalk": 0.019564233093574714,
+            "adjustedChalk": 0.10353211654678736
+          },
+          "Jen Walton": {
+            "baseline": 0.10913833030481282,
+            "adjusted": 0.10913833030481282,
+            "baselineChalk": 0.0527484469144118,
+            "adjustedChalk": 0.0527484469144118
+          },
+          "Susan Bornt": {
+            "baseline": 0.13222895568255674,
+            "adjusted": 0.13222895568255674,
+            "baselineChalk": 0.06477603482174563,
+            "adjustedChalk": 0.06477603482174563
+          }
+        }
+      }
+    ]
+  }
+}
