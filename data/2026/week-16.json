@@ -5,7 +5,7 @@
   "capturedAt": "2026-12-24T11:00:00Z",
   "capturedAtPrecision": "approximate morning ET; retrieved Dec 24 before Thursday kickoff",
   "robTiebreaker": 44,
-  "completedGames": 4,
+  "completedGames": 6,
   "expectedGames": 16,
   "games": [
     {
@@ -464,16 +464,16 @@
       "away": "CIN",
       "home": "IND",
       "kickoffUtc": "2026-12-26T21:30:00Z",
-      "awayScore": null,
-      "homeScore": null,
-      "winner": null,
+      "awayScore": 41,
+      "homeScore": 23,
+      "winner": "CIN",
       "pick": "CIN",
-      "awayPoolPicks": null,
-      "homePoolPicks": null,
-      "noPickPoolPicks": null,
-      "awayPoolPct": null,
-      "homePoolPct": null,
-      "noPickPoolPct": null,
+      "awayPoolPicks": 19,
+      "homePoolPicks": 0,
+      "noPickPoolPicks": 1,
+      "awayPoolPct": 95,
+      "homePoolPct": 0,
+      "noPickPoolPct": 5,
       "awayMoneyline": -379,
       "homeMoneyline": 299,
       "awayImpliedWinPct": 79.12,
@@ -506,7 +506,23 @@
         "lineType": "initial_weekly_snapshot",
         "note": "Morning ET consensus snapshot; exact quote timestamp unavailable. Not sportsbook opening or closing odds."
       },
-      "closingOdds": null,
+      "closingOdds": {
+        "awayMoneyline": -472,
+        "homeMoneyline": 365,
+        "awayImpliedWinPct": 82.52,
+        "homeImpliedWinPct": 21.51,
+        "awayNoVigWinPct": 79.33,
+        "homeNoVigWinPct": 20.67,
+        "homeSpread": 9.5,
+        "total": 53.5,
+        "source": "Cypher Odds via Action Network",
+        "sourceUrl": "https://cypherodds.com/game/cincinnati-bengals-at-indianapolis-colts-2026-12-26",
+        "bookmaker": "DraftKings (NJ)",
+        "lineType": "archived_closing",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-26T21:27:00Z",
+        "note": "Last displayed pre-kickoff book-specific quote; not consensus."
+      },
       "initialOwnershipProjection": {
         "awayPct": 94.59,
         "homePct": 5.41,
@@ -535,22 +551,40 @@
           "Sydney Jacobs": 93.1
         }
       },
-      "recommendedPick": "CIN"
+      "recommendedPick": "CIN",
+      "ownershipSnapshot": {
+        "source": "CBS Week 16 standings screenshot supplied by user, Dec 27 8:20 AM ET",
+        "observedAt": "2026-12-27T13:20:00Z",
+        "poolSize": 20,
+        "submittedPicks": 19,
+        "awayPicks": 19,
+        "homePicks": 0,
+        "noPicks": 1,
+        "awaySubmittedPct": 100,
+        "homeSubmittedPct": 0,
+        "opponentsOnly": {
+          "awayPicks": 18,
+          "homePicks": 0,
+          "noPicks": 1,
+          "awaySubmittedPct": 100,
+          "homeSubmittedPct": 0
+        }
+      }
     },
     {
       "away": "WAS",
       "home": "MIN",
       "kickoffUtc": "2026-12-27T01:00:00Z",
-      "awayScore": null,
-      "homeScore": null,
-      "winner": null,
+      "awayScore": 17,
+      "homeScore": 10,
+      "winner": "WAS",
       "pick": "MIN",
-      "awayPoolPicks": null,
-      "homePoolPicks": null,
-      "noPickPoolPicks": null,
-      "awayPoolPct": null,
-      "homePoolPct": null,
-      "noPickPoolPct": null,
+      "awayPoolPicks": 2,
+      "homePoolPicks": 17,
+      "noPickPoolPicks": 1,
+      "awayPoolPct": 10,
+      "homePoolPct": 85,
+      "noPickPoolPct": 5,
       "awayMoneyline": 258,
       "homeMoneyline": -322,
       "awayImpliedWinPct": 27.93,
@@ -583,7 +617,23 @@
         "lineType": "initial_weekly_snapshot",
         "note": "Morning ET consensus snapshot; exact quote timestamp unavailable. Not sportsbook opening or closing odds."
       },
-      "closingOdds": null,
+      "closingOdds": {
+        "awayMoneyline": 290,
+        "homeMoneyline": -357,
+        "awayImpliedWinPct": 25.64,
+        "homeImpliedWinPct": 78.12,
+        "awayNoVigWinPct": 24.71,
+        "homeNoVigWinPct": 75.29,
+        "homeSpread": -7,
+        "total": 41.5,
+        "source": "Cypher Odds via Action Network",
+        "sourceUrl": "https://cypherodds.com/game/washington-commanders-at-minnesota-vikings-2026-12-26",
+        "bookmaker": "DraftKings (NJ)",
+        "lineType": "archived_closing",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T00:59:00Z",
+        "note": "Last displayed pre-kickoff book-specific quote; not consensus."
+      },
       "initialOwnershipProjection": {
         "awayPct": 12.61,
         "homePct": 87.39,
@@ -612,7 +662,25 @@
           "Sydney Jacobs": 18.61
         }
       },
-      "recommendedPick": "MIN"
+      "recommendedPick": "MIN",
+      "ownershipSnapshot": {
+        "source": "CBS Week 16 standings screenshot supplied by user, Dec 27 8:20 AM ET",
+        "observedAt": "2026-12-27T13:20:00Z",
+        "poolSize": 20,
+        "submittedPicks": 19,
+        "awayPicks": 2,
+        "homePicks": 17,
+        "noPicks": 1,
+        "awaySubmittedPct": 10.53,
+        "homeSubmittedPct": 89.47,
+        "opponentsOnly": {
+          "awayPicks": 2,
+          "homePicks": 16,
+          "noPicks": 1,
+          "awaySubmittedPct": 11.11,
+          "homeSubmittedPct": 88.89
+        }
+      }
     },
     {
       "away": "TB",
@@ -689,7 +757,23 @@
           "Sydney Jacobs": 67.28
         }
       },
-      "recommendedPick": "TB"
+      "recommendedPick": "TB",
+      "sundayMorningOdds": {
+        "awayMoneyline": -182,
+        "homeMoneyline": 152,
+        "awayImpliedWinPct": 64.54,
+        "homeImpliedWinPct": 39.68,
+        "awayNoVigWinPct": 61.92,
+        "homeNoVigWinPct": 38.08,
+        "homeSpread": 3.5,
+        "total": 40.5,
+        "source": "Dorworth News via The Odds API",
+        "bookmaker": "DraftKings (NY)",
+        "sourceUrl": "https://dorworth.com/sports/lines/nfl?date=2026-12-27&state=new-york",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
+        "lineType": "sunday_morning_snapshot"
+      }
     },
     {
       "away": "CAR",
@@ -766,7 +850,23 @@
           "Sydney Jacobs": 52.09
         }
       },
-      "recommendedPick": "CAR"
+      "recommendedPick": "CAR",
+      "sundayMorningOdds": {
+        "awayMoneyline": -151,
+        "homeMoneyline": 127,
+        "awayImpliedWinPct": 60.16,
+        "homeImpliedWinPct": 44.05,
+        "awayNoVigWinPct": 57.73,
+        "homeNoVigWinPct": 42.27,
+        "homeSpread": 2.5,
+        "total": 42.5,
+        "source": "Dorworth News via The Odds API",
+        "bookmaker": "DraftKings (NY)",
+        "sourceUrl": "https://dorworth.com/sports/lines/nfl?date=2026-12-27&state=new-york",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
+        "lineType": "sunday_morning_snapshot"
+      }
     },
     {
       "away": "LAC",
@@ -843,7 +943,23 @@
           "Sydney Jacobs": 75.94
         }
       },
-      "recommendedPick": "LAC"
+      "recommendedPick": "LAC",
+      "sundayMorningOdds": {
+        "awayMoneyline": -219,
+        "homeMoneyline": 182,
+        "awayImpliedWinPct": 68.65,
+        "homeImpliedWinPct": 35.46,
+        "awayNoVigWinPct": 65.94,
+        "homeNoVigWinPct": 34.06,
+        "homeSpread": 4.5,
+        "total": 42.5,
+        "source": "Dorworth News via The Odds API",
+        "bookmaker": "DraftKings (NY)",
+        "sourceUrl": "https://dorworth.com/sports/lines/nfl?date=2026-12-27&state=new-york",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
+        "lineType": "sunday_morning_snapshot"
+      }
     },
     {
       "away": "ARI",
@@ -920,7 +1036,23 @@
           "Sydney Jacobs": 22.01
         }
       },
-      "recommendedPick": "NO"
+      "recommendedPick": "NO",
+      "sundayMorningOdds": {
+        "awayMoneyline": 268,
+        "homeMoneyline": -332,
+        "awayImpliedWinPct": 27.17,
+        "homeImpliedWinPct": 76.85,
+        "awayNoVigWinPct": 26.12,
+        "homeNoVigWinPct": 73.88,
+        "homeSpread": -7,
+        "total": 44.5,
+        "source": "Dorworth News via The Odds API",
+        "bookmaker": "DraftKings (NY)",
+        "sourceUrl": "https://dorworth.com/sports/lines/nfl?date=2026-12-27&state=new-york",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
+        "lineType": "sunday_morning_snapshot"
+      }
     },
     {
       "away": "NE",
@@ -997,7 +1129,23 @@
           "Sydney Jacobs": 40.76
         }
       },
-      "recommendedPick": "NYJ"
+      "recommendedPick": "NYJ",
+      "sundayMorningOdds": {
+        "awayMoneyline": 117,
+        "homeMoneyline": -139,
+        "awayImpliedWinPct": 46.08,
+        "homeImpliedWinPct": 58.16,
+        "awayNoVigWinPct": 44.21,
+        "homeNoVigWinPct": 55.79,
+        "homeSpread": -2.5,
+        "total": 40.5,
+        "source": "Dorworth News via The Odds API",
+        "bookmaker": "DraftKings (NY)",
+        "sourceUrl": "https://dorworth.com/sports/lines/nfl?date=2026-12-27&state=new-york",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
+        "lineType": "sunday_morning_snapshot"
+      }
     },
     {
       "away": "CLE",
@@ -1074,7 +1222,23 @@
           "Sydney Jacobs": 42.11
         }
       },
-      "recommendedPick": "BAL"
+      "recommendedPick": "BAL",
+      "sundayMorningOdds": {
+        "awayMoneyline": 129,
+        "homeMoneyline": -153,
+        "awayImpliedWinPct": 43.67,
+        "homeImpliedWinPct": 60.47,
+        "awayNoVigWinPct": 41.93,
+        "homeNoVigWinPct": 58.07,
+        "homeSpread": -3,
+        "total": 41.5,
+        "source": "Dorworth News via The Odds API",
+        "bookmaker": "DraftKings (NY)",
+        "sourceUrl": "https://dorworth.com/sports/lines/nfl?date=2026-12-27&state=new-york",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
+        "lineType": "sunday_morning_snapshot"
+      }
     },
     {
       "away": "TEN",
@@ -1151,7 +1315,23 @@
           "Sydney Jacobs": 14.01
         }
       },
-      "recommendedPick": "TEN"
+      "recommendedPick": "TEN",
+      "sundayMorningOdds": {
+        "awayMoneyline": 130,
+        "homeMoneyline": -154,
+        "awayImpliedWinPct": 43.48,
+        "homeImpliedWinPct": 60.63,
+        "awayNoVigWinPct": 41.76,
+        "homeNoVigWinPct": 58.24,
+        "homeSpread": -3,
+        "total": 51.5,
+        "source": "Dorworth News via The Odds API",
+        "bookmaker": "DraftKings (NY)",
+        "sourceUrl": "https://dorworth.com/sports/lines/nfl?date=2026-12-27&state=new-york",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
+        "lineType": "sunday_morning_snapshot"
+      }
     },
     {
       "away": "SF",
@@ -1228,7 +1408,23 @@
           "Sydney Jacobs": 78.56
         }
       },
-      "recommendedPick": "SF"
+      "recommendedPick": "SF",
+      "sundayMorningOdds": {
+        "awayMoneyline": -152,
+        "homeMoneyline": 129,
+        "awayImpliedWinPct": 60.32,
+        "homeImpliedWinPct": 43.67,
+        "awayNoVigWinPct": 58.01,
+        "homeNoVigWinPct": 41.99,
+        "homeSpread": 3,
+        "total": 46.5,
+        "source": "Dorworth News via The Odds API",
+        "bookmaker": "DraftKings (NY)",
+        "sourceUrl": "https://dorworth.com/sports/lines/nfl?date=2026-12-27&state=new-york",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
+        "lineType": "sunday_morning_snapshot"
+      }
     },
     {
       "away": "JAC",
@@ -1305,7 +1501,23 @@
           "Sydney Jacobs": 88.81
         }
       },
-      "recommendedPick": "JAC"
+      "recommendedPick": "JAC",
+      "sundayMorningOdds": {
+        "awayMoneyline": -180,
+        "homeMoneyline": 151,
+        "awayImpliedWinPct": 64.29,
+        "homeImpliedWinPct": 39.84,
+        "awayNoVigWinPct": 61.74,
+        "homeNoVigWinPct": 38.26,
+        "homeSpread": 3,
+        "total": 54.5,
+        "source": "Dorworth News via The Odds API",
+        "bookmaker": "DraftKings (NY)",
+        "sourceUrl": "https://dorworth.com/sports/lines/nfl?date=2026-12-27&state=new-york",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
+        "lineType": "sunday_morning_snapshot"
+      }
     },
     {
       "away": "NYG",
@@ -1382,14 +1594,30 @@
           "Sydney Jacobs": 13.03
         }
       },
-      "recommendedPick": "DET"
+      "recommendedPick": "DET",
+      "sundayMorningOdds": {
+        "awayMoneyline": 234,
+        "homeMoneyline": -286,
+        "awayImpliedWinPct": 29.94,
+        "homeImpliedWinPct": 74.09,
+        "awayNoVigWinPct": 28.78,
+        "homeNoVigWinPct": 71.22,
+        "homeSpread": -6,
+        "total": 50.5,
+        "source": "Dorworth News via The Odds API",
+        "bookmaker": "DraftKings (NY)",
+        "sourceUrl": "https://dorworth.com/sports/lines/nfl?date=2026-12-28&state=new-york",
+        "retrievedOn": "2026-12-27",
+        "sourceQuoteTimestamp": "2026-12-27T13:00:00Z",
+        "lineType": "sunday_morning_snapshot"
+      }
     }
   ],
   "players": [
     {
       "name": "Maggie Burns",
-      "points": 3,
-      "seasonPoints": 156,
+      "points": 4,
+      "seasonPoints": 157,
       "rank": 10,
       "tiebreaker": null,
       "picks": [
@@ -1397,8 +1625,8 @@
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1415,8 +1643,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1431,17 +1659,17 @@
     },
     {
       "name": "BringBackPatThePatriot",
-      "points": 4,
-      "seasonPoints": 149,
-      "rank": 1,
+      "points": 5,
+      "seasonPoints": 150,
+      "rank": 3,
       "tiebreaker": null,
       "picks": [
         "HOU",
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1458,8 +1686,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1474,8 +1702,8 @@
     },
     {
       "name": "Sandy Hudson",
-      "points": 3,
-      "seasonPoints": 137,
+      "points": 4,
+      "seasonPoints": 138,
       "rank": 10,
       "tiebreaker": null,
       "picks": [
@@ -1483,8 +1711,8 @@
         "CHI",
         "DEN",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1501,8 +1729,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1517,8 +1745,8 @@
     },
     {
       "name": "Liz Greene",
-      "points": 4,
-      "seasonPoints": 151,
+      "points": 6,
+      "seasonPoints": 153,
       "rank": 1,
       "tiebreaker": null,
       "picks": [
@@ -1526,8 +1754,8 @@
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "WAS",
         null,
         null,
         null,
@@ -1544,8 +1772,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1560,17 +1788,17 @@
     },
     {
       "name": "chris ware",
-      "points": 4,
-      "seasonPoints": 144,
-      "rank": 1,
+      "points": 5,
+      "seasonPoints": 145,
+      "rank": 3,
       "tiebreaker": null,
       "picks": [
         "HOU",
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1587,8 +1815,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1603,8 +1831,8 @@
     },
     {
       "name": "Jim Sharifi",
-      "points": 4,
-      "seasonPoints": 151,
+      "points": 6,
+      "seasonPoints": 153,
       "rank": 1,
       "tiebreaker": null,
       "picks": [
@@ -1612,8 +1840,8 @@
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "WAS",
         null,
         null,
         null,
@@ -1630,8 +1858,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1646,8 +1874,8 @@
     },
     {
       "name": "Bonnie Schendell",
-      "points": 3,
-      "seasonPoints": 144,
+      "points": 4,
+      "seasonPoints": 145,
       "rank": 10,
       "tiebreaker": null,
       "picks": [
@@ -1655,8 +1883,8 @@
         "CHI",
         "DEN",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1673,8 +1901,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1689,8 +1917,8 @@
     },
     {
       "name": "Morgan Doxer",
-      "points": 3,
-      "seasonPoints": 138,
+      "points": 4,
+      "seasonPoints": 139,
       "rank": 10,
       "tiebreaker": null,
       "picks": [
@@ -1698,8 +1926,8 @@
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1716,8 +1944,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1732,8 +1960,8 @@
     },
     {
       "name": "Olin Greene",
-      "points": 3,
-      "seasonPoints": 147,
+      "points": 4,
+      "seasonPoints": 148,
       "rank": 10,
       "tiebreaker": null,
       "picks": [
@@ -1741,8 +1969,8 @@
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1759,8 +1987,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1775,8 +2003,8 @@
     },
     {
       "name": "Stacy Maggard",
-      "points": 3,
-      "seasonPoints": 141,
+      "points": 4,
+      "seasonPoints": 142,
       "rank": 10,
       "tiebreaker": null,
       "picks": [
@@ -1784,8 +2012,8 @@
         "GB",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1802,8 +2030,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1818,17 +2046,17 @@
     },
     {
       "name": "Aaron Cahn",
-      "points": 4,
-      "seasonPoints": 99,
-      "rank": 1,
+      "points": 5,
+      "seasonPoints": 100,
+      "rank": 3,
       "tiebreaker": null,
       "picks": [
         "HOU",
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1845,8 +2073,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1861,8 +2089,8 @@
     },
     {
       "name": "Beth Gulding",
-      "points": 3,
-      "seasonPoints": 147,
+      "points": 4,
+      "seasonPoints": 148,
       "rank": 10,
       "tiebreaker": null,
       "picks": [
@@ -1870,8 +2098,8 @@
         "CHI",
         "BUF",
         "LAR",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1888,8 +2116,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1904,17 +2132,17 @@
     },
     {
       "name": "Brian costanzo",
-      "points": 4,
-      "seasonPoints": 127,
-      "rank": 1,
+      "points": 5,
+      "seasonPoints": 128,
+      "rank": 3,
       "tiebreaker": null,
       "picks": [
         "HOU",
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1931,8 +2159,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1947,8 +2175,8 @@
     },
     {
       "name": "Tayler Kenney",
-      "points": 3,
-      "seasonPoints": 139,
+      "points": 4,
+      "seasonPoints": 140,
       "rank": 10,
       "tiebreaker": null,
       "picks": [
@@ -1956,8 +2184,8 @@
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -1974,8 +2202,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -1990,8 +2218,8 @@
     },
     {
       "name": "Jim Davis",
-      "points": 3,
-      "seasonPoints": 152,
+      "points": 4,
+      "seasonPoints": 153,
       "rank": 10,
       "tiebreaker": null,
       "picks": [
@@ -1999,8 +2227,8 @@
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -2017,8 +2245,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -2033,17 +2261,17 @@
     },
     {
       "name": "Shaine Anderson",
-      "points": 4,
-      "seasonPoints": 153,
-      "rank": 1,
+      "points": 5,
+      "seasonPoints": 154,
+      "rank": 3,
       "tiebreaker": null,
       "picks": [
         "HOU",
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -2060,8 +2288,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -2076,9 +2304,9 @@
     },
     {
       "name": "Rob Ham",
-      "points": 4,
-      "seasonPoints": 139,
-      "rank": 1,
+      "points": 5,
+      "seasonPoints": 140,
+      "rank": 3,
       "tiebreaker": 44,
       "picks": [
         "HOU",
@@ -2119,8 +2347,8 @@
     },
     {
       "name": "Jen Walton",
-      "points": 3,
-      "seasonPoints": 140,
+      "points": 4,
+      "seasonPoints": 141,
       "rank": 10,
       "tiebreaker": null,
       "picks": [
@@ -2128,8 +2356,8 @@
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -2146,8 +2374,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -2162,17 +2390,17 @@
     },
     {
       "name": "Susan Bornt",
-      "points": 4,
-      "seasonPoints": 128,
-      "rank": 1,
+      "points": 5,
+      "seasonPoints": 129,
+      "rank": 3,
       "tiebreaker": null,
       "picks": [
         "HOU",
         "CHI",
         "BUF",
         "SEA",
-        null,
-        null,
+        "CIN",
+        "MIN",
         null,
         null,
         null,
@@ -2189,8 +2417,8 @@
         "observed",
         "observed",
         "observed",
-        "unknown",
-        "unknown",
+        "observed",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -2247,7 +2475,7 @@
       ]
     }
   ],
-  "oddsNote": "Initial FantasyData consensus snapshot from Dec 24 morning ET; paired no-vig probabilities normalize raw implied probabilities. Source quote timestamp unavailable. Separate source-reported closing prices for first four games; top-level pregame snapshot preserved.",
+  "oddsNote": "Initial FantasyData consensus snapshot preserved; separate source-reported closing prices for first six games. Saturday closing odds from Cypher Odds, book-specific DraftKings NJ; Sunday morning 8 AM ET odds from Dorworth News, book-specific DraftKings NY, stored separately from initial snapshot.",
   "ownershipModelNote": "Projected only, conditional on participation and excluding Rob. Penalized logistic models on Weeks 2–15 with market logit, team effects, player chalk slope, home effects and player/team affinity. Blend: team models 0.15 (weekly decay .96), 0.10 (.80); affinity models 0.45 (.96), 0.30 (.80). Rolling holdouts Weeks 11–15 mean absolute game-level ownership error ~9 percentage points. Participation estimates from recent six weeks; expected 17.48 active opponents. Actual picks are unknown. No ownership projection should be treated as actual CBS data.",
   "strategySnapshot": {
     "recommendedPicks": [
@@ -2276,19 +2504,21 @@
     "marketFavoriteSlateEstimatedWinSharePct": 9.45,
     "notes": "220k simulated weeks in each of two models with independent game outcomes, common game-level opponent-pick sentiment shocks and variable participation. All 65536 slates evaluated; ties allocated equal estimated shares, not modeled as actual MNF tiebreakers. Recommendations are provisional, not submitted picks. Compare actual pool ownership after locks and adjust later games to live standings."
   },
-  "lastUpdatedAt": "2026-12-26T14:13:00Z",
+  "lastUpdatedAt": "2026-12-27T13:20:00Z",
   "resultSource": {
     "source": "CBS Week 16 weekly standings screenshots supplied by user",
     "images": [
       "IMG_1420.webp",
       "IMG_1421.webp",
-      "IMG_1422.png"
+      "IMG_1422.png",
+      "IMG_1423.webp",
+      "IMG_1424.webp"
     ],
     "poolSize": 20
   },
-  "snapshotNote": "Results, ranks, cumulative points and actual ownership through Friday's three games; Rob's full remaining card and tiebreaker (44) observed in Dec 26 9:13 AM ET screenshots, but future picks can change. Other opponents' remaining picks hidden, except Sydney's explicit no-picks in visible columns. Sunday games mapped by team rather than CBS column order.",
+  "snapshotNote": "Results, ranks, points and actual ownership through Saturday, Dec 26. Rob's full remaining slate and tiebreaker confirmed in Sunday 8:20 AM ET screenshots; future picks can change. Other opponents' remaining picks hidden, except Sydney's explicit no-picks; mapped by game teams.",
   "robPregameSnapshot": {
-    "capturedAt": "2026-12-26T14:13:00Z",
+    "capturedAt": "2026-12-27T13:20:00Z",
     "source": "CBS screenshots",
     "picks": {
       "HOU": "HOU",
