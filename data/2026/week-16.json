@@ -5,7 +5,7 @@
   "capturedAt": "2026-12-24T11:00:00Z",
   "capturedAtPrecision": "approximate morning ET; retrieved Dec 24 before Thursday kickoff",
   "robTiebreaker": 44,
-  "completedGames": 11,
+  "completedGames": 12,
   "expectedGames": 16,
   "games": [
     {
@@ -798,7 +798,7 @@
       "home": "PIT",
       "kickoffUtc": "2026-12-27T18:00:00Z",
       "awayScore": 16,
-      "homeScore": 0,
+      "homeScore": 6,
       "winner": "CAR",
       "pick": "CAR",
       "awayPoolPicks": 12,
@@ -1241,9 +1241,9 @@
       "away": "CLE",
       "home": "BAL",
       "kickoffUtc": "2026-12-27T18:00:00Z",
-      "awayScore": null,
-      "homeScore": null,
-      "winner": null,
+      "awayScore": 20,
+      "homeScore": 23,
+      "winner": "BAL",
       "pick": "BAL",
       "awayPoolPicks": 15,
       "homePoolPicks": 4,
@@ -1803,9 +1803,9 @@
     },
     {
       "name": "BringBackPatThePatriot",
-      "points": 8,
-      "seasonPoints": 153,
-      "rank": 4,
+      "points": 9,
+      "seasonPoints": 154,
+      "rank": 3,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -1891,7 +1891,7 @@
       "name": "Liz Greene",
       "points": 8,
       "seasonPoints": 155,
-      "rank": 4,
+      "rank": 6,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -1932,9 +1932,9 @@
     },
     {
       "name": "chris ware",
-      "points": 8,
-      "seasonPoints": 148,
-      "rank": 4,
+      "points": 9,
+      "seasonPoints": 149,
+      "rank": 3,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -1977,7 +1977,7 @@
       "name": "Jim Sharifi",
       "points": 8,
       "seasonPoints": 155,
-      "rank": 4,
+      "rank": 6,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -2063,7 +2063,7 @@
       "name": "Morgan Doxer",
       "points": 8,
       "seasonPoints": 143,
-      "rank": 4,
+      "rank": 6,
       "tiebreaker": null,
       "picks": [
         "PHI",
@@ -2149,7 +2149,7 @@
       "name": "Stacy Maggard",
       "points": 8,
       "seasonPoints": 146,
-      "rank": 4,
+      "rank": 6,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -2192,7 +2192,7 @@
       "name": "Aaron Cahn",
       "points": 8,
       "seasonPoints": 103,
-      "rank": 4,
+      "rank": 6,
       "tiebreaker": null,
       "picks": [
         "HOU",
@@ -2405,8 +2405,8 @@
     },
     {
       "name": "Shaine Anderson",
-      "points": 10,
-      "seasonPoints": 159,
+      "points": 11,
+      "seasonPoints": 160,
       "rank": 1,
       "tiebreaker": null,
       "picks": [
@@ -2448,8 +2448,8 @@
     },
     {
       "name": "Rob Ham",
-      "points": 10,
-      "seasonPoints": 145,
+      "points": 11,
+      "seasonPoints": 146,
       "rank": 1,
       "tiebreaker": 44,
       "picks": [
@@ -2648,7 +2648,7 @@
     "marketFavoriteSlateEstimatedWinSharePct": 9.45,
     "notes": "220k simulated weeks in each of two models with independent game outcomes, common game-level opponent-pick sentiment shocks and variable participation. All 65536 slates evaluated; ties allocated equal estimated shares, not modeled as actual MNF tiebreakers. Recommendations are provisional, not submitted picks. Compare actual pool ownership after locks and adjust later games to live standings."
   },
-  "lastUpdatedAt": "2026-12-27T21:33:00Z",
+  "lastUpdatedAt": "2026-12-27T23:43:00Z",
   "resultSource": {
     "source": "CBS Week 16 weekly standings screenshots supplied by user",
     "images": [
@@ -2660,11 +2660,13 @@
       "IMG_1425.webp",
       "IMG_1426.webp",
       "IMG_1428.png",
-      "IMG_1429.webp"
+      "IMG_1429.webp",
+      "IMG_1430.webp",
+      "IMG_1431.jpeg"
     ],
     "poolSize": 20
   },
-  "snapshotNote": "Final results through five Sunday 1 PM games, plus six earlier finals. CLE-BAL remains in OT; LV-TEN and SF-KC picks revealed at 4:33 PM ET. Scores and ranks based on completed games only; CBS live displayed ranks recorded separately.",
+  "snapshotNote": "Final results through all 12 games before 4 PM ET Sunday. LV-TEN and SF-KC scores are provisional; their picks are observed. Sunday night and Monday remain hidden except Rob's card. Completed-game points and ranks exclude 4 PM games.",
   "robPregameSnapshot": {
     "capturedAt": "2026-12-27T13:20:00Z",
     "source": "CBS screenshots",
@@ -2922,6 +2924,51 @@
     "displayedFirstPlace": [
       "Shaine Anderson",
       "Rob Ham"
+    ]
+  },
+  "eveningLiveSnapshot": {
+    "observedAt": "2026-12-27T23:43:00Z",
+    "source": "IMG_1430.webp and IMG_1431.jpeg",
+    "note": "Live 4 PM games; no final results assumed.",
+    "games": [
+      {
+        "away": "TEN",
+        "home": "LV",
+        "awayScore": 3,
+        "homeScore": 16,
+        "period": 4,
+        "clock": "6:49"
+      },
+      {
+        "away": "SF",
+        "home": "KC",
+        "awayScore": 9,
+        "homeScore": 13,
+        "period": 4,
+        "clock": "10:35"
+      }
+    ],
+    "displayedLeaders": [
+      {
+        "name": "Shaine Anderson",
+        "points": 12
+      },
+      {
+        "name": "Rob Ham",
+        "points": 12
+      },
+      {
+        "name": "BringBackPatThePatriot",
+        "points": 11
+      },
+      {
+        "name": "chris ware",
+        "points": 10
+      },
+      {
+        "name": "Stacy Maggard",
+        "points": 10
+      }
     ]
   }
 }
