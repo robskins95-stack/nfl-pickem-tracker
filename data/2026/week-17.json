@@ -1,0 +1,4121 @@
+{
+  "season": 2026,
+  "week": 17,
+  "status": "current",
+  "capturedAt": "2026-12-30T00:03:00Z",
+  "capturedAtPrecision": "Source board update time 7:03 PM ET Dec 29; exact line timestamps unavailable.",
+  "robTiebreaker": null,
+  "completedGames": 0,
+  "expectedGames": 16,
+  "games": [
+    {
+      "away": "BAL",
+      "home": "CIN",
+      "kickoffUtc": "2027-01-01T01:15:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": 405,
+      "homeMoneyline": -534,
+      "awayImpliedWinPct": 19.8,
+      "homeImpliedWinPct": 84.23,
+      "awayNoVigWinPct": 19.04,
+      "homeNoVigWinPct": 80.96,
+      "homeSpread": -10.5,
+      "total": 51.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": 405,
+        "homeMoneyline": -534,
+        "awayImpliedWinPct": 19.8,
+        "homeImpliedWinPct": 84.23,
+        "awayNoVigWinPct": 19.04,
+        "homeNoVigWinPct": 80.96,
+        "homeSpread": -10.5,
+        "total": 51.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 5.24,
+        "homePct": 94.76,
+        "expectedOpponentAwayPicks": 0.91,
+        "expectedOpponentHomePicks": 16.43,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 3.52,
+          "BringBackPatThePatriot": 2.33,
+          "Sandy Hudson": 3.64,
+          "Liz Greene": 2.97,
+          "chris ware": 3.39,
+          "Jim Sharifi": 2.27,
+          "Bonnie Schendell": 2.55,
+          "Morgan Doxer": 4.48,
+          "Olin Greene": 1.77,
+          "Stacy Maggard": 27.14,
+          "Aaron Cahn": 2.16,
+          "Beth Gulding": 3.43,
+          "Brian costanzo": 6.08,
+          "Tayler Kenney": 2.88,
+          "Jim Davis": 2.92,
+          "Shaine Anderson": 1.76,
+          "Jen Walton": 3.32,
+          "Susan Bornt": 3.61,
+          "Sydney Jacobs": 29.16
+        },
+        "scenarios": {
+          "baselineAwayPct": 3.6,
+          "affinityAdjustedAwayPct": 6.68,
+          "chalkAffinityAdjustedAwayPct": 5.42,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 4,
+              "affinityAdjustedAwayPct": 4,
+              "chalkAffinityAdjustedAwayPct": 2.54,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 2.66,
+              "affinityAdjustedAwayPct": 2.66,
+              "chalkAffinityAdjustedAwayPct": 1.68,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 4.15,
+              "affinityAdjustedAwayPct": 4.15,
+              "chalkAffinityAdjustedAwayPct": 2.63,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 3.38,
+              "affinityAdjustedAwayPct": 3.38,
+              "chalkAffinityAdjustedAwayPct": 2.14,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 3.87,
+              "affinityAdjustedAwayPct": 3.87,
+              "chalkAffinityAdjustedAwayPct": 2.45,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 2.59,
+              "affinityAdjustedAwayPct": 2.59,
+              "chalkAffinityAdjustedAwayPct": 1.64,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 2.91,
+              "affinityAdjustedAwayPct": 2.91,
+              "chalkAffinityAdjustedAwayPct": 1.84,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 5.1,
+              "affinityAdjustedAwayPct": 5.1,
+              "chalkAffinityAdjustedAwayPct": 3.25,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 2.02,
+              "affinityAdjustedAwayPct": 2.02,
+              "chalkAffinityAdjustedAwayPct": 1.27,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 3.53,
+              "affinityAdjustedAwayPct": 39.27,
+              "chalkAffinityAdjustedAwayPct": 38.62,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 2.46,
+              "affinityAdjustedAwayPct": 2.46,
+              "chalkAffinityAdjustedAwayPct": 1.55,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 3.91,
+              "affinityAdjustedAwayPct": 3.91,
+              "chalkAffinityAdjustedAwayPct": 2.48,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 6.9,
+              "affinityAdjustedAwayPct": 6.9,
+              "chalkAffinityAdjustedAwayPct": 4.43,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 3.28,
+              "affinityAdjustedAwayPct": 3.28,
+              "chalkAffinityAdjustedAwayPct": 2.08,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 3.32,
+              "affinityAdjustedAwayPct": 3.32,
+              "chalkAffinityAdjustedAwayPct": 2.1,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 2.01,
+              "affinityAdjustedAwayPct": 2.01,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 3.78,
+              "affinityAdjustedAwayPct": 3.78,
+              "chalkAffinityAdjustedAwayPct": 2.39,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 4.11,
+              "affinityAdjustedAwayPct": 4.11,
+              "chalkAffinityAdjustedAwayPct": 2.61,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 4.89,
+              "affinityAdjustedAwayPct": 41.73,
+              "chalkAffinityAdjustedAwayPct": 40.84,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "CIN"
+    },
+    {
+      "away": "WAS",
+      "home": "JAC",
+      "kickoffUtc": "2027-01-02T21:30:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": 239,
+      "homeMoneyline": -292,
+      "awayImpliedWinPct": 29.5,
+      "homeImpliedWinPct": 74.49,
+      "awayNoVigWinPct": 28.37,
+      "homeNoVigWinPct": 71.63,
+      "homeSpread": -6.5,
+      "total": 43.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": 239,
+        "homeMoneyline": -292,
+        "awayImpliedWinPct": 29.5,
+        "homeImpliedWinPct": 74.49,
+        "awayNoVigWinPct": 28.37,
+        "homeNoVigWinPct": 71.63,
+        "homeSpread": -6.5,
+        "total": 43.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 16.09,
+        "homePct": 83.91,
+        "expectedOpponentAwayPicks": 2.79,
+        "expectedOpponentHomePicks": 14.55,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 15.58,
+          "BringBackPatThePatriot": 10.55,
+          "Sandy Hudson": 13.53,
+          "Liz Greene": 49.04,
+          "chris ware": 12.47,
+          "Jim Sharifi": 9.56,
+          "Bonnie Schendell": 10.16,
+          "Morgan Doxer": 17.12,
+          "Olin Greene": 9.38,
+          "Stacy Maggard": 11.46,
+          "Aaron Cahn": 10.64,
+          "Beth Gulding": 13,
+          "Brian costanzo": 37.39,
+          "Tayler Kenney": 11.15,
+          "Jim Davis": 11.18,
+          "Shaine Anderson": 9.04,
+          "Jen Walton": 12.2,
+          "Susan Bornt": 12.95,
+          "Sydney Jacobs": 36.09
+        },
+        "scenarios": {
+          "baselineAwayPct": 13.9,
+          "affinityAdjustedAwayPct": 19.21,
+          "chalkAffinityAdjustedAwayPct": 15.15,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 17.51,
+              "affinityAdjustedAwayPct": 17.51,
+              "chalkAffinityAdjustedAwayPct": 11.71,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 11.92,
+              "affinityAdjustedAwayPct": 11.92,
+              "chalkAffinityAdjustedAwayPct": 7.8,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 15.25,
+              "affinityAdjustedAwayPct": 15.25,
+              "chalkAffinityAdjustedAwayPct": 10.11,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 15.12,
+              "affinityAdjustedAwayPct": 66.59,
+              "chalkAffinityAdjustedAwayPct": 65.42,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 14.06,
+              "affinityAdjustedAwayPct": 14.06,
+              "chalkAffinityAdjustedAwayPct": 9.28,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 10.82,
+              "affinityAdjustedAwayPct": 10.82,
+              "chalkAffinityAdjustedAwayPct": 7.05,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 11.48,
+              "affinityAdjustedAwayPct": 11.48,
+              "chalkAffinityAdjustedAwayPct": 7.5,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 14.41,
+              "affinityAdjustedAwayPct": 19.7,
+              "chalkAffinityAdjustedAwayPct": 17.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 10.62,
+              "affinityAdjustedAwayPct": 10.62,
+              "chalkAffinityAdjustedAwayPct": 6.91,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 12.94,
+              "affinityAdjustedAwayPct": 12.94,
+              "chalkAffinityAdjustedAwayPct": 8.5,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 12.02,
+              "affinityAdjustedAwayPct": 12.02,
+              "chalkAffinityAdjustedAwayPct": 7.87,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 14.66,
+              "affinityAdjustedAwayPct": 14.66,
+              "chalkAffinityAdjustedAwayPct": 9.69,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 23.57,
+              "affinityAdjustedAwayPct": 46.16,
+              "chalkAffinityAdjustedAwayPct": 42.45,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 12.6,
+              "affinityAdjustedAwayPct": 12.6,
+              "chalkAffinityAdjustedAwayPct": 8.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 12.63,
+              "affinityAdjustedAwayPct": 12.63,
+              "chalkAffinityAdjustedAwayPct": 8.28,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 10.23,
+              "affinityAdjustedAwayPct": 10.23,
+              "chalkAffinityAdjustedAwayPct": 6.65,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 13.76,
+              "affinityAdjustedAwayPct": 13.76,
+              "chalkAffinityAdjustedAwayPct": 9.07,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 14.6,
+              "affinityAdjustedAwayPct": 14.6,
+              "chalkAffinityAdjustedAwayPct": 9.65,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 17.09,
+              "affinityAdjustedAwayPct": 47,
+              "chalkAffinityAdjustedAwayPct": 44.17,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "JAC"
+    },
+    {
+      "away": "KC",
+      "home": "LAC",
+      "kickoffUtc": "2027-01-03T01:00:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": -390,
+      "homeMoneyline": 310,
+      "awayImpliedWinPct": 79.59,
+      "homeImpliedWinPct": 24.39,
+      "awayNoVigWinPct": 76.54,
+      "homeNoVigWinPct": 23.46,
+      "homeSpread": 7.5,
+      "total": 43.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": -390,
+        "homeMoneyline": 310,
+        "awayImpliedWinPct": 79.59,
+        "homeImpliedWinPct": 24.39,
+        "awayNoVigWinPct": 76.54,
+        "homeNoVigWinPct": 23.46,
+        "homeSpread": 7.5,
+        "total": 43.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 97.32,
+        "homePct": 2.68,
+        "expectedOpponentAwayPicks": 16.87,
+        "expectedOpponentHomePicks": 0.47,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 96.13,
+          "BringBackPatThePatriot": 97.82,
+          "Sandy Hudson": 97.22,
+          "Liz Greene": 97.55,
+          "chris ware": 96.95,
+          "Jim Sharifi": 97.91,
+          "Bonnie Schendell": 97.6,
+          "Morgan Doxer": 96.93,
+          "Olin Greene": 97.94,
+          "Stacy Maggard": 97.89,
+          "Aaron Cahn": 97.8,
+          "Beth Gulding": 97.09,
+          "Brian costanzo": 95.5,
+          "Tayler Kenney": 97.4,
+          "Jim Davis": 97.45,
+          "Shaine Anderson": 97.96,
+          "Jen Walton": 97.59,
+          "Susan Bornt": 97.2,
+          "Sydney Jacobs": 97.1
+        },
+        "scenarios": {
+          "baselineAwayPct": 97.02,
+          "affinityAdjustedAwayPct": 96.93,
+          "chalkAffinityAdjustedAwayPct": 97.99,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 97.05,
+              "affinityAdjustedAwayPct": 95.4,
+              "chalkAffinityAdjustedAwayPct": 95.94,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 97.52,
+              "affinityAdjustedAwayPct": 97.52,
+              "chalkAffinityAdjustedAwayPct": 98.43,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 96.83,
+              "affinityAdjustedAwayPct": 96.83,
+              "chalkAffinityAdjustedAwayPct": 97.99,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 97.21,
+              "affinityAdjustedAwayPct": 97.21,
+              "chalkAffinityAdjustedAwayPct": 98.24,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 96.53,
+              "affinityAdjustedAwayPct": 96.53,
+              "chalkAffinityAdjustedAwayPct": 97.8,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 97.61,
+              "affinityAdjustedAwayPct": 97.61,
+              "chalkAffinityAdjustedAwayPct": 98.49,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 97.26,
+              "affinityAdjustedAwayPct": 97.26,
+              "chalkAffinityAdjustedAwayPct": 98.27,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 96.5,
+              "affinityAdjustedAwayPct": 96.5,
+              "chalkAffinityAdjustedAwayPct": 97.78,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 97.65,
+              "affinityAdjustedAwayPct": 97.65,
+              "chalkAffinityAdjustedAwayPct": 98.52,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 97.6,
+              "affinityAdjustedAwayPct": 97.6,
+              "chalkAffinityAdjustedAwayPct": 98.49,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 97.5,
+              "affinityAdjustedAwayPct": 97.5,
+              "chalkAffinityAdjustedAwayPct": 98.42,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 96.68,
+              "affinityAdjustedAwayPct": 96.68,
+              "chalkAffinityAdjustedAwayPct": 97.9,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 94.88,
+              "affinityAdjustedAwayPct": 94.88,
+              "chalkAffinityAdjustedAwayPct": 96.73,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 97.03,
+              "affinityAdjustedAwayPct": 97.03,
+              "chalkAffinityAdjustedAwayPct": 98.13,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 97.1,
+              "affinityAdjustedAwayPct": 97.1,
+              "chalkAffinityAdjustedAwayPct": 98.17,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 97.68,
+              "affinityAdjustedAwayPct": 97.68,
+              "chalkAffinityAdjustedAwayPct": 98.54,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 97.25,
+              "affinityAdjustedAwayPct": 97.25,
+              "chalkAffinityAdjustedAwayPct": 98.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 96.81,
+              "affinityAdjustedAwayPct": 96.81,
+              "chalkAffinityAdjustedAwayPct": 97.98,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 96.7,
+              "affinityAdjustedAwayPct": 96.7,
+              "chalkAffinityAdjustedAwayPct": 97.91,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "KC"
+    },
+    {
+      "away": "LAR",
+      "home": "TB",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": -195,
+      "homeMoneyline": 163,
+      "awayImpliedWinPct": 66.1,
+      "homeImpliedWinPct": 38.02,
+      "awayNoVigWinPct": 63.48,
+      "homeNoVigWinPct": 36.52,
+      "homeSpread": 3.5,
+      "total": 40.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": -195,
+        "homeMoneyline": 163,
+        "awayImpliedWinPct": 66.1,
+        "homeImpliedWinPct": 38.02,
+        "awayNoVigWinPct": 63.48,
+        "homeNoVigWinPct": 36.52,
+        "homeSpread": 3.5,
+        "total": 40.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 80.72,
+        "homePct": 19.28,
+        "expectedOpponentAwayPicks": 14,
+        "expectedOpponentHomePicks": 3.34,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 80.01,
+          "BringBackPatThePatriot": 83.99,
+          "Sandy Hudson": 80.48,
+          "Liz Greene": 81.61,
+          "chris ware": 81.5,
+          "Jim Sharifi": 84.5,
+          "Bonnie Schendell": 84.78,
+          "Morgan Doxer": 77.41,
+          "Olin Greene": 85.59,
+          "Stacy Maggard": 81.93,
+          "Aaron Cahn": 83.07,
+          "Beth Gulding": 81.07,
+          "Brian costanzo": 56.25,
+          "Tayler Kenney": 81.53,
+          "Jim Davis": 82.91,
+          "Shaine Anderson": 84.25,
+          "Jen Walton": 81.68,
+          "Susan Bornt": 81.08,
+          "Sydney Jacobs": 81.2
+        },
+        "scenarios": {
+          "baselineAwayPct": 79.45,
+          "affinityAdjustedAwayPct": 78.28,
+          "chalkAffinityAdjustedAwayPct": 84.44,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 77.64,
+              "affinityAdjustedAwayPct": 77.64,
+              "chalkAffinityAdjustedAwayPct": 84.75,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 82.01,
+              "affinityAdjustedAwayPct": 82.01,
+              "chalkAffinityAdjustedAwayPct": 87.94,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 78.37,
+              "affinityAdjustedAwayPct": 79.81,
+              "chalkAffinityAdjustedAwayPct": 83.27,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 79.39,
+              "affinityAdjustedAwayPct": 79.39,
+              "chalkAffinityAdjustedAwayPct": 86.04,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 79.27,
+              "affinityAdjustedAwayPct": 79.27,
+              "chalkAffinityAdjustedAwayPct": 85.95,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 82.58,
+              "affinityAdjustedAwayPct": 82.58,
+              "chalkAffinityAdjustedAwayPct": 88.35,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 82.89,
+              "affinityAdjustedAwayPct": 82.89,
+              "chalkAffinityAdjustedAwayPct": 88.57,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 74.81,
+              "affinityAdjustedAwayPct": 74.81,
+              "chalkAffinityAdjustedAwayPct": 82.61,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 83.79,
+              "affinityAdjustedAwayPct": 83.79,
+              "chalkAffinityAdjustedAwayPct": 89.21,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 79.74,
+              "affinityAdjustedAwayPct": 79.74,
+              "chalkAffinityAdjustedAwayPct": 86.3,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 81,
+              "affinityAdjustedAwayPct": 81,
+              "chalkAffinityAdjustedAwayPct": 87.22,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 78.8,
+              "affinityAdjustedAwayPct": 78.8,
+              "chalkAffinityAdjustedAwayPct": 85.61,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 69.64,
+              "affinityAdjustedAwayPct": 47.32,
+              "chalkAffinityAdjustedAwayPct": 51.79,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 79.31,
+              "affinityAdjustedAwayPct": 79.31,
+              "chalkAffinityAdjustedAwayPct": 85.98,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 80.82,
+              "affinityAdjustedAwayPct": 80.82,
+              "chalkAffinityAdjustedAwayPct": 87.08,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 82.3,
+              "affinityAdjustedAwayPct": 82.3,
+              "chalkAffinityAdjustedAwayPct": 88.15,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 79.47,
+              "affinityAdjustedAwayPct": 79.47,
+              "chalkAffinityAdjustedAwayPct": 86.1,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 78.82,
+              "affinityAdjustedAwayPct": 78.82,
+              "chalkAffinityAdjustedAwayPct": 85.62,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 78.95,
+              "affinityAdjustedAwayPct": 78.95,
+              "chalkAffinityAdjustedAwayPct": 85.71,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "LAR"
+    },
+    {
+      "away": "NO",
+      "home": "ATL",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": -157,
+      "homeMoneyline": 133,
+      "awayImpliedWinPct": 61.09,
+      "homeImpliedWinPct": 42.92,
+      "awayNoVigWinPct": 58.74,
+      "homeNoVigWinPct": 41.26,
+      "homeSpread": 3,
+      "total": 44.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": -157,
+        "homeMoneyline": 133,
+        "awayImpliedWinPct": 61.09,
+        "homeImpliedWinPct": 42.92,
+        "awayNoVigWinPct": 58.74,
+        "homeNoVigWinPct": 41.26,
+        "homeSpread": 3,
+        "total": 44.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 70.59,
+        "homePct": 29.41,
+        "expectedOpponentAwayPicks": 12.24,
+        "expectedOpponentHomePicks": 5.1,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 76.52,
+          "BringBackPatThePatriot": 75.35,
+          "Sandy Hudson": 75.32,
+          "Liz Greene": 74.64,
+          "chris ware": 77.94,
+          "Jim Sharifi": 76.07,
+          "Bonnie Schendell": 52.64,
+          "Morgan Doxer": 71.81,
+          "Olin Greene": 75.07,
+          "Stacy Maggard": 75.21,
+          "Aaron Cahn": 74.27,
+          "Beth Gulding": 73.69,
+          "Brian costanzo": 30.78,
+          "Tayler Kenney": 74.21,
+          "Jim Davis": 74.91,
+          "Shaine Anderson": 77.53,
+          "Jen Walton": 75.6,
+          "Susan Bornt": 52.97,
+          "Sydney Jacobs": 73.88
+        },
+        "scenarios": {
+          "baselineAwayPct": 71.78,
+          "affinityAdjustedAwayPct": 66.24,
+          "chalkAffinityAdjustedAwayPct": 73.76,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 73.84,
+              "affinityAdjustedAwayPct": 73.84,
+              "chalkAffinityAdjustedAwayPct": 81.87,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 72.58,
+              "affinityAdjustedAwayPct": 72.58,
+              "chalkAffinityAdjustedAwayPct": 80.9,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 72.55,
+              "affinityAdjustedAwayPct": 72.55,
+              "chalkAffinityAdjustedAwayPct": 80.87,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 71.82,
+              "affinityAdjustedAwayPct": 71.82,
+              "chalkAffinityAdjustedAwayPct": 80.3,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 75.39,
+              "affinityAdjustedAwayPct": 75.39,
+              "chalkAffinityAdjustedAwayPct": 83.05,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 73.35,
+              "affinityAdjustedAwayPct": 73.35,
+              "chalkAffinityAdjustedAwayPct": 81.5,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 70.07,
+              "affinityAdjustedAwayPct": 41.7,
+              "chalkAffinityAdjustedAwayPct": 46.13,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 68.77,
+              "affinityAdjustedAwayPct": 68.77,
+              "chalkAffinityAdjustedAwayPct": 77.89,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 72.27,
+              "affinityAdjustedAwayPct": 72.27,
+              "chalkAffinityAdjustedAwayPct": 80.66,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 72.42,
+              "affinityAdjustedAwayPct": 72.42,
+              "chalkAffinityAdjustedAwayPct": 80.78,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 71.41,
+              "affinityAdjustedAwayPct": 71.41,
+              "chalkAffinityAdjustedAwayPct": 79.99,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 70.79,
+              "affinityAdjustedAwayPct": 70.79,
+              "chalkAffinityAdjustedAwayPct": 79.5,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 65.66,
+              "affinityAdjustedAwayPct": 13.33,
+              "chalkAffinityAdjustedAwayPct": 13.33,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 71.35,
+              "affinityAdjustedAwayPct": 71.35,
+              "chalkAffinityAdjustedAwayPct": 79.94,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 72.1,
+              "affinityAdjustedAwayPct": 72.1,
+              "chalkAffinityAdjustedAwayPct": 80.52,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 74.94,
+              "affinityAdjustedAwayPct": 74.94,
+              "chalkAffinityAdjustedAwayPct": 82.72,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 72.85,
+              "affinityAdjustedAwayPct": 72.85,
+              "chalkAffinityAdjustedAwayPct": 81.1,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 69.52,
+              "affinityAdjustedAwayPct": 42.45,
+              "chalkAffinityAdjustedAwayPct": 46.94,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 70.99,
+              "affinityAdjustedAwayPct": 70.99,
+              "chalkAffinityAdjustedAwayPct": 79.66,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "NO"
+    },
+    {
+      "away": "IND",
+      "home": "CLE",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": 193,
+      "homeMoneyline": -232,
+      "awayImpliedWinPct": 34.13,
+      "homeImpliedWinPct": 69.88,
+      "awayNoVigWinPct": 32.81,
+      "homeNoVigWinPct": 67.19,
+      "homeSpread": -4.5,
+      "total": 40.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": 193,
+        "homeMoneyline": -232,
+        "awayImpliedWinPct": 34.13,
+        "homeImpliedWinPct": 69.88,
+        "awayNoVigWinPct": 32.81,
+        "homeNoVigWinPct": 67.19,
+        "homeSpread": -4.5,
+        "total": 40.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 9.24,
+        "homePct": 90.76,
+        "expectedOpponentAwayPicks": 1.6,
+        "expectedOpponentHomePicks": 15.74,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 9.02,
+          "BringBackPatThePatriot": 8.23,
+          "Sandy Hudson": 12.48,
+          "Liz Greene": 7.47,
+          "chris ware": 10.78,
+          "Jim Sharifi": 7.81,
+          "Bonnie Schendell": 7.55,
+          "Morgan Doxer": 10.96,
+          "Olin Greene": 6.67,
+          "Stacy Maggard": 9.16,
+          "Aaron Cahn": 7.4,
+          "Beth Gulding": 9.79,
+          "Brian costanzo": 11.11,
+          "Tayler Kenney": 8.4,
+          "Jim Davis": 8.53,
+          "Shaine Anderson": 7.15,
+          "Jen Walton": 13.72,
+          "Susan Bornt": 9.24,
+          "Sydney Jacobs": 9.82
+        },
+        "scenarios": {
+          "baselineAwayPct": 9.87,
+          "affinityAdjustedAwayPct": 10.56,
+          "chalkAffinityAdjustedAwayPct": 7.29,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 10.21,
+              "affinityAdjustedAwayPct": 10.21,
+              "chalkAffinityAdjustedAwayPct": 6.63,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 9.33,
+              "affinityAdjustedAwayPct": 9.33,
+              "chalkAffinityAdjustedAwayPct": 6.04,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 10.24,
+              "affinityAdjustedAwayPct": 14.49,
+              "chalkAffinityAdjustedAwayPct": 12.7,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 8.47,
+              "affinityAdjustedAwayPct": 8.47,
+              "chalkAffinityAdjustedAwayPct": 5.47,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 12.18,
+              "affinityAdjustedAwayPct": 12.18,
+              "chalkAffinityAdjustedAwayPct": 7.98,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 8.86,
+              "affinityAdjustedAwayPct": 8.86,
+              "chalkAffinityAdjustedAwayPct": 5.73,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 8.56,
+              "affinityAdjustedAwayPct": 8.56,
+              "chalkAffinityAdjustedAwayPct": 5.53,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 12.38,
+              "affinityAdjustedAwayPct": 12.38,
+              "chalkAffinityAdjustedAwayPct": 8.12,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 7.57,
+              "affinityAdjustedAwayPct": 7.57,
+              "chalkAffinityAdjustedAwayPct": 4.87,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 10.37,
+              "affinityAdjustedAwayPct": 10.37,
+              "chalkAffinityAdjustedAwayPct": 6.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 8.39,
+              "affinityAdjustedAwayPct": 8.39,
+              "chalkAffinityAdjustedAwayPct": 5.41,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 11.08,
+              "affinityAdjustedAwayPct": 11.08,
+              "chalkAffinityAdjustedAwayPct": 7.22,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 12.55,
+              "affinityAdjustedAwayPct": 12.55,
+              "chalkAffinityAdjustedAwayPct": 8.23,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 9.52,
+              "affinityAdjustedAwayPct": 9.52,
+              "chalkAffinityAdjustedAwayPct": 6.17,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 9.66,
+              "affinityAdjustedAwayPct": 9.66,
+              "chalkAffinityAdjustedAwayPct": 6.27,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 8.11,
+              "affinityAdjustedAwayPct": 8.11,
+              "chalkAffinityAdjustedAwayPct": 5.23,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 8.86,
+              "affinityAdjustedAwayPct": 16.93,
+              "chalkAffinityAdjustedAwayPct": 15.36,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 10.46,
+              "affinityAdjustedAwayPct": 10.46,
+              "chalkAffinityAdjustedAwayPct": 6.8,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 11.11,
+              "affinityAdjustedAwayPct": 11.11,
+              "chalkAffinityAdjustedAwayPct": 7.25,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "CLE"
+    },
+    {
+      "away": "NYG",
+      "home": "DAL",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": 155,
+      "homeMoneyline": -184,
+      "awayImpliedWinPct": 39.22,
+      "homeImpliedWinPct": 64.79,
+      "awayNoVigWinPct": 37.71,
+      "homeNoVigWinPct": 62.29,
+      "homeSpread": -3.5,
+      "total": 53.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": 155,
+        "homeMoneyline": -184,
+        "awayImpliedWinPct": 39.22,
+        "homeImpliedWinPct": 64.79,
+        "awayNoVigWinPct": 37.71,
+        "homeNoVigWinPct": 62.29,
+        "homeSpread": -3.5,
+        "total": 53.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 47.27,
+        "homePct": 52.73,
+        "expectedOpponentAwayPicks": 8.2,
+        "expectedOpponentHomePicks": 9.14,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 77.79,
+          "BringBackPatThePatriot": 42.55,
+          "Sandy Hudson": 50.46,
+          "Liz Greene": 42.52,
+          "chris ware": 50.4,
+          "Jim Sharifi": 43.42,
+          "Bonnie Schendell": 43.37,
+          "Morgan Doxer": 69.97,
+          "Olin Greene": 39.59,
+          "Stacy Maggard": 39.53,
+          "Aaron Cahn": 42.14,
+          "Beth Gulding": 48.57,
+          "Brian costanzo": 49.73,
+          "Tayler Kenney": 46.73,
+          "Jim Davis": 37.16,
+          "Shaine Anderson": 31.07,
+          "Jen Walton": 47,
+          "Susan Bornt": 48,
+          "Sydney Jacobs": 46.06
+        },
+        "scenarios": {
+          "baselineAwayPct": 49.21,
+          "affinityAdjustedAwayPct": 51.06,
+          "chalkAffinityAdjustedAwayPct": 41.53,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 58.36,
+              "affinityAdjustedAwayPct": 87.5,
+              "chalkAffinityAdjustedAwayPct": 87.5,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 46.31,
+              "affinityAdjustedAwayPct": 46.31,
+              "chalkAffinityAdjustedAwayPct": 35.03,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 54.36,
+              "affinityAdjustedAwayPct": 54.36,
+              "chalkAffinityAdjustedAwayPct": 42.67,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 46.28,
+              "affinityAdjustedAwayPct": 46.28,
+              "chalkAffinityAdjustedAwayPct": 35,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 54.29,
+              "affinityAdjustedAwayPct": 54.29,
+              "chalkAffinityAdjustedAwayPct": 42.61,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 47.21,
+              "affinityAdjustedAwayPct": 47.21,
+              "chalkAffinityAdjustedAwayPct": 35.85,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 47.15,
+              "affinityAdjustedAwayPct": 47.15,
+              "chalkAffinityAdjustedAwayPct": 35.8,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 53.51,
+              "affinityAdjustedAwayPct": 78.64,
+              "chalkAffinityAdjustedAwayPct": 77.76,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 43.25,
+              "affinityAdjustedAwayPct": 43.25,
+              "chalkAffinityAdjustedAwayPct": 32.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 43.19,
+              "affinityAdjustedAwayPct": 43.19,
+              "chalkAffinityAdjustedAwayPct": 32.21,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 45.89,
+              "affinityAdjustedAwayPct": 45.89,
+              "chalkAffinityAdjustedAwayPct": 34.65,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 52.45,
+              "affinityAdjustedAwayPct": 52.45,
+              "chalkAffinityAdjustedAwayPct": 40.81,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 53.62,
+              "affinityAdjustedAwayPct": 53.62,
+              "chalkAffinityAdjustedAwayPct": 41.95,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 50.59,
+              "affinityAdjustedAwayPct": 50.59,
+              "chalkAffinityAdjustedAwayPct": 39.02,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 46.06,
+              "affinityAdjustedAwayPct": 35.53,
+              "chalkAffinityAdjustedAwayPct": 29.9,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 39.87,
+              "affinityAdjustedAwayPct": 29.31,
+              "chalkAffinityAdjustedAwayPct": 24.02,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 50.86,
+              "affinityAdjustedAwayPct": 50.86,
+              "chalkAffinityAdjustedAwayPct": 39.28,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 51.88,
+              "affinityAdjustedAwayPct": 51.88,
+              "chalkAffinityAdjustedAwayPct": 40.26,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 49.91,
+              "affinityAdjustedAwayPct": 49.91,
+              "chalkAffinityAdjustedAwayPct": 38.37,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "DAL"
+    },
+    {
+      "away": "PIT",
+      "home": "TEN",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": -133,
+      "homeMoneyline": 112,
+      "awayImpliedWinPct": 57.08,
+      "homeImpliedWinPct": 47.17,
+      "awayNoVigWinPct": 54.75,
+      "homeNoVigWinPct": 45.25,
+      "homeSpread": 2.5,
+      "total": 37.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": -133,
+        "homeMoneyline": 112,
+        "awayImpliedWinPct": 57.08,
+        "homeImpliedWinPct": 47.17,
+        "awayNoVigWinPct": 54.75,
+        "homeNoVigWinPct": 45.25,
+        "homeSpread": 2.5,
+        "total": 37.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 85.65,
+        "homePct": 14.35,
+        "expectedOpponentAwayPicks": 14.85,
+        "expectedOpponentHomePicks": 2.49,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 86.66,
+          "BringBackPatThePatriot": 84.62,
+          "Sandy Hudson": 86.44,
+          "Liz Greene": 84.99,
+          "chris ware": 85.11,
+          "Jim Sharifi": 86.36,
+          "Bonnie Schendell": 85.85,
+          "Morgan Doxer": 83,
+          "Olin Greene": 85.13,
+          "Stacy Maggard": 85.67,
+          "Aaron Cahn": 85.15,
+          "Beth Gulding": 91.25,
+          "Brian costanzo": 81.49,
+          "Tayler Kenney": 84.8,
+          "Jim Davis": 87.06,
+          "Shaine Anderson": 85.46,
+          "Jen Walton": 86.33,
+          "Susan Bornt": 86.64,
+          "Sydney Jacobs": 85.3
+        },
+        "scenarios": {
+          "baselineAwayPct": 83.86,
+          "affinityAdjustedAwayPct": 84.05,
+          "chalkAffinityAdjustedAwayPct": 89.03,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 84.97,
+              "affinityAdjustedAwayPct": 84.97,
+              "chalkAffinityAdjustedAwayPct": 90.04,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 82.71,
+              "affinityAdjustedAwayPct": 82.71,
+              "chalkAffinityAdjustedAwayPct": 88.44,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 84.72,
+              "affinityAdjustedAwayPct": 84.72,
+              "chalkAffinityAdjustedAwayPct": 89.87,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 83.11,
+              "affinityAdjustedAwayPct": 83.11,
+              "chalkAffinityAdjustedAwayPct": 88.73,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 83.25,
+              "affinityAdjustedAwayPct": 83.25,
+              "chalkAffinityAdjustedAwayPct": 88.83,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 84.63,
+              "affinityAdjustedAwayPct": 84.63,
+              "chalkAffinityAdjustedAwayPct": 89.81,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 84.07,
+              "affinityAdjustedAwayPct": 84.07,
+              "chalkAffinityAdjustedAwayPct": 89.41,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 80.92,
+              "affinityAdjustedAwayPct": 80.92,
+              "chalkAffinityAdjustedAwayPct": 87.16,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 83.28,
+              "affinityAdjustedAwayPct": 83.28,
+              "chalkAffinityAdjustedAwayPct": 88.85,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 83.87,
+              "affinityAdjustedAwayPct": 83.87,
+              "chalkAffinityAdjustedAwayPct": 89.27,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 83.29,
+              "affinityAdjustedAwayPct": 83.29,
+              "chalkAffinityAdjustedAwayPct": 88.86,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 86.26,
+              "affinityAdjustedAwayPct": 93.75,
+              "chalkAffinityAdjustedAwayPct": 93.75,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 83.34,
+              "affinityAdjustedAwayPct": 79.17,
+              "chalkAffinityAdjustedAwayPct": 81.95,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 82.91,
+              "affinityAdjustedAwayPct": 82.91,
+              "chalkAffinityAdjustedAwayPct": 88.59,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 85.41,
+              "affinityAdjustedAwayPct": 85.41,
+              "chalkAffinityAdjustedAwayPct": 90.35,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 83.63,
+              "affinityAdjustedAwayPct": 83.63,
+              "chalkAffinityAdjustedAwayPct": 89.1,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 84.61,
+              "affinityAdjustedAwayPct": 84.61,
+              "chalkAffinityAdjustedAwayPct": 89.79,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 84.95,
+              "affinityAdjustedAwayPct": 84.95,
+              "chalkAffinityAdjustedAwayPct": 90.03,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 83.47,
+              "affinityAdjustedAwayPct": 83.47,
+              "chalkAffinityAdjustedAwayPct": 88.98,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "TEN"
+    },
+    {
+      "away": "BUF",
+      "home": "MIA",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": -1600,
+      "homeMoneyline": 900,
+      "awayImpliedWinPct": 94.12,
+      "homeImpliedWinPct": 10,
+      "awayNoVigWinPct": 90.4,
+      "homeNoVigWinPct": 9.6,
+      "homeSpread": 17.5,
+      "total": 43.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": -1600,
+        "homeMoneyline": 900,
+        "awayImpliedWinPct": 94.12,
+        "homeImpliedWinPct": 10,
+        "awayNoVigWinPct": 90.4,
+        "homeNoVigWinPct": 9.6,
+        "homeSpread": 17.5,
+        "total": 43.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 98.25,
+        "homePct": 1.75,
+        "expectedOpponentAwayPicks": 17.03,
+        "expectedOpponentHomePicks": 0.3,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 98.25,
+          "BringBackPatThePatriot": 98.25,
+          "Sandy Hudson": 98.25,
+          "Liz Greene": 98.25,
+          "chris ware": 98.25,
+          "Jim Sharifi": 98.25,
+          "Bonnie Schendell": 98.25,
+          "Morgan Doxer": 98.25,
+          "Olin Greene": 98.25,
+          "Stacy Maggard": 98.25,
+          "Aaron Cahn": 98.25,
+          "Beth Gulding": 98.25,
+          "Brian costanzo": 98.25,
+          "Tayler Kenney": 98.25,
+          "Jim Davis": 98.25,
+          "Shaine Anderson": 98.25,
+          "Jen Walton": 98.25,
+          "Susan Bornt": 98.25,
+          "Sydney Jacobs": 98.25
+        },
+        "scenarios": {
+          "baselineAwayPct": 98,
+          "affinityAdjustedAwayPct": 98,
+          "chalkAffinityAdjustedAwayPct": 98.74,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 98,
+              "affinityAdjustedAwayPct": 98,
+              "chalkAffinityAdjustedAwayPct": 98.74,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "BUF"
+    },
+    {
+      "away": "MIN",
+      "home": "NYJ",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": -207,
+      "homeMoneyline": 173,
+      "awayImpliedWinPct": 67.43,
+      "homeImpliedWinPct": 36.63,
+      "awayNoVigWinPct": 64.8,
+      "homeNoVigWinPct": 35.2,
+      "homeSpread": 4.5,
+      "total": 37.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": -207,
+        "homeMoneyline": 173,
+        "awayImpliedWinPct": 67.43,
+        "homeImpliedWinPct": 36.63,
+        "awayNoVigWinPct": 64.8,
+        "homeNoVigWinPct": 35.2,
+        "homeSpread": 4.5,
+        "total": 37.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 91.26,
+        "homePct": 8.74,
+        "expectedOpponentAwayPicks": 15.82,
+        "expectedOpponentHomePicks": 1.52,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 88.48,
+          "BringBackPatThePatriot": 92.47,
+          "Sandy Hudson": 90.1,
+          "Liz Greene": 92.06,
+          "chris ware": 92.85,
+          "Jim Sharifi": 92.14,
+          "Bonnie Schendell": 92.55,
+          "Morgan Doxer": 90.67,
+          "Olin Greene": 92.75,
+          "Stacy Maggard": 92.19,
+          "Aaron Cahn": 92.02,
+          "Beth Gulding": 88.33,
+          "Brian costanzo": 88.3,
+          "Tayler Kenney": 90.49,
+          "Jim Davis": 91.64,
+          "Shaine Anderson": 92.72,
+          "Jen Walton": 91.7,
+          "Susan Bornt": 92.42,
+          "Sydney Jacobs": 90.08
+        },
+        "scenarios": {
+          "baselineAwayPct": 90.41,
+          "affinityAdjustedAwayPct": 90.23,
+          "chalkAffinityAdjustedAwayPct": 93.13,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 86.99,
+              "affinityAdjustedAwayPct": 86.99,
+              "chalkAffinityAdjustedAwayPct": 91.45,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 91.47,
+              "affinityAdjustedAwayPct": 91.47,
+              "chalkAffinityAdjustedAwayPct": 94.49,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 88.8,
+              "affinityAdjustedAwayPct": 88.8,
+              "chalkAffinityAdjustedAwayPct": 92.69,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 91.01,
+              "affinityAdjustedAwayPct": 91.01,
+              "chalkAffinityAdjustedAwayPct": 94.18,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 91.04,
+              "affinityAdjustedAwayPct": 93.75,
+              "chalkAffinityAdjustedAwayPct": 93.75,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 91.09,
+              "affinityAdjustedAwayPct": 91.09,
+              "chalkAffinityAdjustedAwayPct": 94.24,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 91.55,
+              "affinityAdjustedAwayPct": 91.55,
+              "chalkAffinityAdjustedAwayPct": 94.54,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 89.44,
+              "affinityAdjustedAwayPct": 89.44,
+              "chalkAffinityAdjustedAwayPct": 93.13,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 91.77,
+              "affinityAdjustedAwayPct": 91.77,
+              "chalkAffinityAdjustedAwayPct": 94.7,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 91.15,
+              "affinityAdjustedAwayPct": 91.15,
+              "chalkAffinityAdjustedAwayPct": 94.28,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 90.95,
+              "affinityAdjustedAwayPct": 90.95,
+              "chalkAffinityAdjustedAwayPct": 94.15,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 91.08,
+              "affinityAdjustedAwayPct": 86.17,
+              "chalkAffinityAdjustedAwayPct": 87.74,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 86.79,
+              "affinityAdjustedAwayPct": 86.79,
+              "chalkAffinityAdjustedAwayPct": 91.31,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 91.2,
+              "affinityAdjustedAwayPct": 89.35,
+              "chalkAffinityAdjustedAwayPct": 90.91,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 90.53,
+              "affinityAdjustedAwayPct": 90.53,
+              "chalkAffinityAdjustedAwayPct": 93.86,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 91.74,
+              "affinityAdjustedAwayPct": 91.74,
+              "chalkAffinityAdjustedAwayPct": 94.67,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 90.6,
+              "affinityAdjustedAwayPct": 90.6,
+              "chalkAffinityAdjustedAwayPct": 93.91,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 91.55,
+              "affinityAdjustedAwayPct": 92.86,
+              "chalkAffinityAdjustedAwayPct": 92.86,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 88.78,
+              "affinityAdjustedAwayPct": 88.78,
+              "chalkAffinityAdjustedAwayPct": 92.68,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "MIN"
+    },
+    {
+      "away": "SEA",
+      "home": "CAR",
+      "kickoffUtc": "2027-01-03T18:00:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": -180,
+      "homeMoneyline": 151,
+      "awayImpliedWinPct": 64.29,
+      "homeImpliedWinPct": 39.84,
+      "awayNoVigWinPct": 61.74,
+      "homeNoVigWinPct": 38.26,
+      "homeSpread": 3.5,
+      "total": 45.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": -180,
+        "homeMoneyline": 151,
+        "awayImpliedWinPct": 64.29,
+        "homeImpliedWinPct": 39.84,
+        "awayNoVigWinPct": 61.74,
+        "homeNoVigWinPct": 38.26,
+        "homeSpread": 3.5,
+        "total": 45.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 71.65,
+        "homePct": 28.35,
+        "expectedOpponentAwayPicks": 12.42,
+        "expectedOpponentHomePicks": 4.92,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 70.65,
+          "BringBackPatThePatriot": 73.2,
+          "Sandy Hudson": 70.03,
+          "Liz Greene": 72.35,
+          "chris ware": 71.84,
+          "Jim Sharifi": 76.25,
+          "Bonnie Schendell": 72.46,
+          "Morgan Doxer": 70.59,
+          "Olin Greene": 74.83,
+          "Stacy Maggard": 72.64,
+          "Aaron Cahn": 71.46,
+          "Beth Gulding": 68.37,
+          "Brian costanzo": 62.45,
+          "Tayler Kenney": 70.34,
+          "Jim Davis": 72.12,
+          "Shaine Anderson": 74.93,
+          "Jen Walton": 74.69,
+          "Susan Bornt": 70.91,
+          "Sydney Jacobs": 70.3
+        },
+        "scenarios": {
+          "baselineAwayPct": 68.64,
+          "affinityAdjustedAwayPct": 68.82,
+          "chalkAffinityAdjustedAwayPct": 77.49,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 67.53,
+              "affinityAdjustedAwayPct": 67.53,
+              "chalkAffinityAdjustedAwayPct": 76.89,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 70.26,
+              "affinityAdjustedAwayPct": 70.26,
+              "chalkAffinityAdjustedAwayPct": 79.08,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 66.87,
+              "affinityAdjustedAwayPct": 66.87,
+              "chalkAffinityAdjustedAwayPct": 76.35,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 69.35,
+              "affinityAdjustedAwayPct": 69.35,
+              "chalkAffinityAdjustedAwayPct": 78.36,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 68.8,
+              "affinityAdjustedAwayPct": 68.8,
+              "chalkAffinityAdjustedAwayPct": 77.91,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 73.55,
+              "affinityAdjustedAwayPct": 73.55,
+              "chalkAffinityAdjustedAwayPct": 81.65,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 69.47,
+              "affinityAdjustedAwayPct": 69.47,
+              "chalkAffinityAdjustedAwayPct": 78.45,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 66.84,
+              "affinityAdjustedAwayPct": 70.09,
+              "chalkAffinityAdjustedAwayPct": 74.83,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 72.02,
+              "affinityAdjustedAwayPct": 72.02,
+              "chalkAffinityAdjustedAwayPct": 80.46,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 69.65,
+              "affinityAdjustedAwayPct": 69.65,
+              "chalkAffinityAdjustedAwayPct": 78.6,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 68.39,
+              "affinityAdjustedAwayPct": 68.39,
+              "chalkAffinityAdjustedAwayPct": 77.59,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 65.1,
+              "affinityAdjustedAwayPct": 65.1,
+              "chalkAffinityAdjustedAwayPct": 74.91,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 58.87,
+              "affinityAdjustedAwayPct": 58.87,
+              "chalkAffinityAdjustedAwayPct": 69.61,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 67.2,
+              "affinityAdjustedAwayPct": 67.2,
+              "chalkAffinityAdjustedAwayPct": 76.62,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 69.11,
+              "affinityAdjustedAwayPct": 69.11,
+              "chalkAffinityAdjustedAwayPct": 78.16,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 72.12,
+              "affinityAdjustedAwayPct": 72.12,
+              "chalkAffinityAdjustedAwayPct": 80.54,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 71.87,
+              "affinityAdjustedAwayPct": 71.87,
+              "chalkAffinityAdjustedAwayPct": 80.34,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 69.5,
+              "affinityAdjustedAwayPct": 69.37,
+              "chalkAffinityAdjustedAwayPct": 73.85,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 67.15,
+              "affinityAdjustedAwayPct": 67.15,
+              "chalkAffinityAdjustedAwayPct": 76.59,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "SEA"
+    },
+    {
+      "away": "LV",
+      "home": "ARI",
+      "kickoffUtc": "2027-01-03T21:05:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": -282,
+      "homeMoneyline": 231,
+      "awayImpliedWinPct": 73.82,
+      "homeImpliedWinPct": 30.21,
+      "awayNoVigWinPct": 70.96,
+      "homeNoVigWinPct": 29.04,
+      "homeSpread": 5.5,
+      "total": 46.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": -282,
+        "homeMoneyline": 231,
+        "awayImpliedWinPct": 73.82,
+        "homeImpliedWinPct": 30.21,
+        "awayNoVigWinPct": 70.96,
+        "homeNoVigWinPct": 29.04,
+        "homeSpread": 5.5,
+        "total": 46.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 93.51,
+        "homePct": 6.49,
+        "expectedOpponentAwayPicks": 16.21,
+        "expectedOpponentHomePicks": 1.13,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 93.02,
+          "BringBackPatThePatriot": 94.86,
+          "Sandy Hudson": 92.92,
+          "Liz Greene": 93.99,
+          "chris ware": 93.17,
+          "Jim Sharifi": 94.99,
+          "Bonnie Schendell": 94.56,
+          "Morgan Doxer": 92.12,
+          "Olin Greene": 95.02,
+          "Stacy Maggard": 94.42,
+          "Aaron Cahn": 94.3,
+          "Beth Gulding": 93,
+          "Brian costanzo": 85.5,
+          "Tayler Kenney": 93.67,
+          "Jim Davis": 94.22,
+          "Shaine Anderson": 95.61,
+          "Jen Walton": 93.96,
+          "Susan Bornt": 94.32,
+          "Sydney Jacobs": 93.58
+        },
+        "scenarios": {
+          "baselineAwayPct": 92.98,
+          "affinityAdjustedAwayPct": 92.57,
+          "chalkAffinityAdjustedAwayPct": 94.98,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 92.09,
+              "affinityAdjustedAwayPct": 92.09,
+              "chalkAffinityAdjustedAwayPct": 94.9,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 94.16,
+              "affinityAdjustedAwayPct": 94.16,
+              "chalkAffinityAdjustedAwayPct": 96.27,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 91.97,
+              "affinityAdjustedAwayPct": 91.97,
+              "chalkAffinityAdjustedAwayPct": 94.82,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 93.17,
+              "affinityAdjustedAwayPct": 93.17,
+              "chalkAffinityAdjustedAwayPct": 95.62,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 92.25,
+              "affinityAdjustedAwayPct": 92.25,
+              "chalkAffinityAdjustedAwayPct": 95.01,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 94.31,
+              "affinityAdjustedAwayPct": 94.31,
+              "chalkAffinityAdjustedAwayPct": 96.36,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 93.82,
+              "affinityAdjustedAwayPct": 93.82,
+              "chalkAffinityAdjustedAwayPct": 96.05,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 91.07,
+              "affinityAdjustedAwayPct": 91.07,
+              "chalkAffinityAdjustedAwayPct": 94.23,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 94.33,
+              "affinityAdjustedAwayPct": 94.33,
+              "chalkAffinityAdjustedAwayPct": 96.38,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 93.66,
+              "affinityAdjustedAwayPct": 93.66,
+              "chalkAffinityAdjustedAwayPct": 95.94,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 93.53,
+              "affinityAdjustedAwayPct": 93.53,
+              "chalkAffinityAdjustedAwayPct": 95.86,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 92.06,
+              "affinityAdjustedAwayPct": 92.06,
+              "chalkAffinityAdjustedAwayPct": 94.89,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 89.86,
+              "affinityAdjustedAwayPct": 82.43,
+              "chalkAffinityAdjustedAwayPct": 84.21,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 92.82,
+              "affinityAdjustedAwayPct": 92.82,
+              "chalkAffinityAdjustedAwayPct": 95.39,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 93.43,
+              "affinityAdjustedAwayPct": 93.43,
+              "chalkAffinityAdjustedAwayPct": 95.79,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 95.01,
+              "affinityAdjustedAwayPct": 95.01,
+              "chalkAffinityAdjustedAwayPct": 96.82,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 93.14,
+              "affinityAdjustedAwayPct": 93.14,
+              "chalkAffinityAdjustedAwayPct": 95.6,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 93.55,
+              "affinityAdjustedAwayPct": 93.55,
+              "chalkAffinityAdjustedAwayPct": 95.87,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 92.71,
+              "affinityAdjustedAwayPct": 92.71,
+              "chalkAffinityAdjustedAwayPct": 95.32,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "LV"
+    },
+    {
+      "away": "DET",
+      "home": "CHI",
+      "kickoffUtc": "2027-01-03T21:25:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": 187,
+      "homeMoneyline": -225,
+      "awayImpliedWinPct": 34.84,
+      "homeImpliedWinPct": 69.23,
+      "awayNoVigWinPct": 33.48,
+      "homeNoVigWinPct": 66.52,
+      "homeSpread": -5.5,
+      "total": 49.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": 187,
+        "homeMoneyline": -225,
+        "awayImpliedWinPct": 34.84,
+        "homeImpliedWinPct": 69.23,
+        "awayNoVigWinPct": 33.48,
+        "homeNoVigWinPct": 66.52,
+        "homeSpread": -5.5,
+        "total": 49.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 20.48,
+        "homePct": 79.52,
+        "expectedOpponentAwayPicks": 3.55,
+        "expectedOpponentHomePicks": 13.79,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 20.81,
+          "BringBackPatThePatriot": 18.74,
+          "Sandy Hudson": 22.51,
+          "Liz Greene": 20.42,
+          "chris ware": 23.02,
+          "Jim Sharifi": 18.79,
+          "Bonnie Schendell": 20.67,
+          "Morgan Doxer": 25.1,
+          "Olin Greene": 16.08,
+          "Stacy Maggard": 18.29,
+          "Aaron Cahn": 18.62,
+          "Beth Gulding": 21.49,
+          "Brian costanzo": 24.81,
+          "Tayler Kenney": 20.76,
+          "Jim Davis": 18.91,
+          "Shaine Anderson": 16.49,
+          "Jen Walton": 18.92,
+          "Susan Bornt": 23.02,
+          "Sydney Jacobs": 23.07
+        },
+        "scenarios": {
+          "baselineAwayPct": 22.88,
+          "affinityAdjustedAwayPct": 22.88,
+          "chalkAffinityAdjustedAwayPct": 15.67,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 23.26,
+              "affinityAdjustedAwayPct": 23.26,
+              "chalkAffinityAdjustedAwayPct": 15.93,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 20.99,
+              "affinityAdjustedAwayPct": 20.99,
+              "chalkAffinityAdjustedAwayPct": 14.24,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 25.1,
+              "affinityAdjustedAwayPct": 25.1,
+              "chalkAffinityAdjustedAwayPct": 17.32,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 22.83,
+              "affinityAdjustedAwayPct": 22.83,
+              "chalkAffinityAdjustedAwayPct": 15.61,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 25.66,
+              "affinityAdjustedAwayPct": 25.66,
+              "chalkAffinityAdjustedAwayPct": 17.75,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 21.05,
+              "affinityAdjustedAwayPct": 21.05,
+              "chalkAffinityAdjustedAwayPct": 14.28,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 23.1,
+              "affinityAdjustedAwayPct": 23.1,
+              "chalkAffinityAdjustedAwayPct": 15.8,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 27.91,
+              "affinityAdjustedAwayPct": 27.91,
+              "chalkAffinityAdjustedAwayPct": 19.48,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 18.06,
+              "affinityAdjustedAwayPct": 18.06,
+              "chalkAffinityAdjustedAwayPct": 12.11,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 20.5,
+              "affinityAdjustedAwayPct": 20.5,
+              "chalkAffinityAdjustedAwayPct": 13.88,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 20.85,
+              "affinityAdjustedAwayPct": 20.85,
+              "chalkAffinityAdjustedAwayPct": 14.14,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 23.99,
+              "affinityAdjustedAwayPct": 23.99,
+              "chalkAffinityAdjustedAwayPct": 16.48,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 27.6,
+              "affinityAdjustedAwayPct": 27.6,
+              "chalkAffinityAdjustedAwayPct": 19.24,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 23.2,
+              "affinityAdjustedAwayPct": 23.2,
+              "chalkAffinityAdjustedAwayPct": 15.88,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 21.18,
+              "affinityAdjustedAwayPct": 21.18,
+              "chalkAffinityAdjustedAwayPct": 14.38,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 18.51,
+              "affinityAdjustedAwayPct": 18.51,
+              "chalkAffinityAdjustedAwayPct": 12.43,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 21.19,
+              "affinityAdjustedAwayPct": 21.19,
+              "chalkAffinityAdjustedAwayPct": 14.38,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 25.66,
+              "affinityAdjustedAwayPct": 25.66,
+              "chalkAffinityAdjustedAwayPct": 17.75,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 25.71,
+              "affinityAdjustedAwayPct": 25.71,
+              "chalkAffinityAdjustedAwayPct": 17.78,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "CHI"
+    },
+    {
+      "away": "PHI",
+      "home": "SF",
+      "kickoffUtc": "2027-01-03T21:25:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": 930,
+      "homeMoneyline": -1680,
+      "awayImpliedWinPct": 9.71,
+      "homeImpliedWinPct": 94.38,
+      "awayNoVigWinPct": 9.33,
+      "homeNoVigWinPct": 90.67,
+      "homeSpread": -16.5,
+      "total": 40.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": 930,
+        "homeMoneyline": -1680,
+        "awayImpliedWinPct": 9.71,
+        "homeImpliedWinPct": 94.38,
+        "awayNoVigWinPct": 9.33,
+        "homeNoVigWinPct": 90.67,
+        "homeSpread": -16.5,
+        "total": 40.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 12.09,
+        "homePct": 87.91,
+        "expectedOpponentAwayPicks": 2.1,
+        "expectedOpponentHomePicks": 15.24,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 1.75,
+          "BringBackPatThePatriot": 1.75,
+          "Sandy Hudson": 1.75,
+          "Liz Greene": 1.75,
+          "chris ware": 1.75,
+          "Jim Sharifi": 1.75,
+          "Bonnie Schendell": 1.75,
+          "Morgan Doxer": 63.21,
+          "Olin Greene": 1.75,
+          "Stacy Maggard": 1.75,
+          "Aaron Cahn": 1.75,
+          "Beth Gulding": 1.75,
+          "Brian costanzo": 2.3,
+          "Tayler Kenney": 63.17,
+          "Jim Davis": 63.17,
+          "Shaine Anderson": 1.75,
+          "Jen Walton": 1.75,
+          "Susan Bornt": 1.75,
+          "Sydney Jacobs": 1.75
+        },
+        "scenarios": {
+          "baselineAwayPct": 2.04,
+          "affinityAdjustedAwayPct": 17.42,
+          "chalkAffinityAdjustedAwayPct": 16.79,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 2.14,
+              "affinityAdjustedAwayPct": 93.75,
+              "chalkAffinityAdjustedAwayPct": 93.75,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 2.63,
+              "affinityAdjustedAwayPct": 2.63,
+              "chalkAffinityAdjustedAwayPct": 1.66,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 93.75,
+              "chalkAffinityAdjustedAwayPct": 93.75,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 93.75,
+              "chalkAffinityAdjustedAwayPct": 93.75,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 2,
+              "affinityAdjustedAwayPct": 2,
+              "chalkAffinityAdjustedAwayPct": 1.26,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "SF"
+    },
+    {
+      "away": "DEN",
+      "home": "NE",
+      "kickoffUtc": "2027-01-04T01:20:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": -146,
+      "homeMoneyline": 124,
+      "awayImpliedWinPct": 59.35,
+      "homeImpliedWinPct": 44.64,
+      "awayNoVigWinPct": 57.07,
+      "homeNoVigWinPct": 42.93,
+      "homeSpread": 3,
+      "total": 38.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": -146,
+        "homeMoneyline": 124,
+        "awayImpliedWinPct": 59.35,
+        "homeImpliedWinPct": 44.64,
+        "awayNoVigWinPct": 57.07,
+        "homeNoVigWinPct": 42.93,
+        "homeSpread": 3,
+        "total": 38.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 75.69,
+        "homePct": 24.31,
+        "expectedOpponentAwayPicks": 13.12,
+        "expectedOpponentHomePicks": 4.21,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 78.2,
+          "BringBackPatThePatriot": 73.06,
+          "Sandy Hudson": 87.27,
+          "Liz Greene": 75.1,
+          "chris ware": 75.87,
+          "Jim Sharifi": 74.75,
+          "Bonnie Schendell": 76.32,
+          "Morgan Doxer": 73.52,
+          "Olin Greene": 74.92,
+          "Stacy Maggard": 75.07,
+          "Aaron Cahn": 74.74,
+          "Beth Gulding": 74.48,
+          "Brian costanzo": 69.14,
+          "Tayler Kenney": 76.56,
+          "Jim Davis": 74.97,
+          "Shaine Anderson": 77.4,
+          "Jen Walton": 76.38,
+          "Susan Bornt": 75.19,
+          "Sydney Jacobs": 73.99
+        },
+        "scenarios": {
+          "baselineAwayPct": 72.32,
+          "affinityAdjustedAwayPct": 73.59,
+          "chalkAffinityAdjustedAwayPct": 81.17,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 74.72,
+              "affinityAdjustedAwayPct": 77.99,
+              "chalkAffinityAdjustedAwayPct": 81.9,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 70.11,
+              "affinityAdjustedAwayPct": 70.11,
+              "chalkAffinityAdjustedAwayPct": 78.96,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 74.31,
+              "affinityAdjustedAwayPct": 93.75,
+              "chalkAffinityAdjustedAwayPct": 93.75,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 72.3,
+              "affinityAdjustedAwayPct": 72.3,
+              "chalkAffinityAdjustedAwayPct": 80.68,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 73.14,
+              "affinityAdjustedAwayPct": 73.14,
+              "chalkAffinityAdjustedAwayPct": 81.33,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 71.92,
+              "affinityAdjustedAwayPct": 71.92,
+              "chalkAffinityAdjustedAwayPct": 80.39,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 73.62,
+              "affinityAdjustedAwayPct": 73.62,
+              "chalkAffinityAdjustedAwayPct": 81.71,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 70.6,
+              "affinityAdjustedAwayPct": 70.6,
+              "chalkAffinityAdjustedAwayPct": 79.35,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 72.11,
+              "affinityAdjustedAwayPct": 72.11,
+              "chalkAffinityAdjustedAwayPct": 80.53,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 72.27,
+              "affinityAdjustedAwayPct": 72.27,
+              "chalkAffinityAdjustedAwayPct": 80.66,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 71.92,
+              "affinityAdjustedAwayPct": 71.92,
+              "chalkAffinityAdjustedAwayPct": 80.38,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 71.64,
+              "affinityAdjustedAwayPct": 71.64,
+              "chalkAffinityAdjustedAwayPct": 80.16,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 65.92,
+              "affinityAdjustedAwayPct": 65.92,
+              "chalkAffinityAdjustedAwayPct": 75.58,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 73.88,
+              "affinityAdjustedAwayPct": 73.88,
+              "chalkAffinityAdjustedAwayPct": 81.9,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 72.16,
+              "affinityAdjustedAwayPct": 72.16,
+              "chalkAffinityAdjustedAwayPct": 80.57,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 74.8,
+              "affinityAdjustedAwayPct": 74.8,
+              "chalkAffinityAdjustedAwayPct": 82.6,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 73.69,
+              "affinityAdjustedAwayPct": 73.69,
+              "chalkAffinityAdjustedAwayPct": 81.75,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 72.4,
+              "affinityAdjustedAwayPct": 72.4,
+              "chalkAffinityAdjustedAwayPct": 80.76,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 72.54,
+              "affinityAdjustedAwayPct": 72.64,
+              "chalkAffinityAdjustedAwayPct": 76.8,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "NE"
+    },
+    {
+      "away": "HOU",
+      "home": "GB",
+      "kickoffUtc": "2027-01-05T01:15:00Z",
+      "awayScore": null,
+      "homeScore": null,
+      "winner": null,
+      "pick": null,
+      "awayPoolPicks": null,
+      "homePoolPicks": null,
+      "noPickPoolPicks": null,
+      "awayPoolPct": null,
+      "homePoolPct": null,
+      "noPickPoolPct": null,
+      "awayMoneyline": 145,
+      "homeMoneyline": -172,
+      "awayImpliedWinPct": 40.82,
+      "homeImpliedWinPct": 63.24,
+      "awayNoVigWinPct": 39.23,
+      "homeNoVigWinPct": 60.77,
+      "homeSpread": -3.5,
+      "total": 41.5,
+      "oddsMetadata": {
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "initialOdds": {
+        "awayMoneyline": 145,
+        "homeMoneyline": -172,
+        "awayImpliedWinPct": 40.82,
+        "homeImpliedWinPct": 63.24,
+        "awayNoVigWinPct": 39.23,
+        "homeNoVigWinPct": 60.77,
+        "homeSpread": -3.5,
+        "total": 41.5,
+        "source": "SportsFBI DraftKings board; source page updated Dec 29, 7:03 PM ET",
+        "sourceUrl": "https://sportsfbi.com/nfl/odds",
+        "retrievedOn": "2026-12-29",
+        "sourceQuoteTimestamp": null,
+        "lineType": "initial_weekly_snapshot",
+        "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
+      },
+      "closingOdds": null,
+      "initialOwnershipProjection": {
+        "awayPct": 12.26,
+        "homePct": 87.74,
+        "expectedOpponentAwayPicks": 2.13,
+        "expectedOpponentHomePicks": 15.21,
+        "expectedActiveOpponents": 17.34,
+        "perOpponentAwayPct": {
+          "Maggie Burns": 12.05,
+          "BringBackPatThePatriot": 12.71,
+          "Sandy Hudson": 11.99,
+          "Liz Greene": 11.32,
+          "chris ware": 12.81,
+          "Jim Sharifi": 12.75,
+          "Bonnie Schendell": 11.06,
+          "Morgan Doxer": 12.7,
+          "Olin Greene": 11.59,
+          "Stacy Maggard": 10.64,
+          "Aaron Cahn": 11.79,
+          "Beth Gulding": 11.88,
+          "Brian costanzo": 14.31,
+          "Tayler Kenney": 11.97,
+          "Jim Davis": 12.46,
+          "Shaine Anderson": 11.65,
+          "Jen Walton": 11.34,
+          "Susan Bornt": 17.43,
+          "Sydney Jacobs": 11.82
+        },
+        "scenarios": {
+          "baselineAwayPct": 13.58,
+          "affinityAdjustedAwayPct": 13.88,
+          "chalkAffinityAdjustedAwayPct": 9.33,
+          "perOpponent": {
+            "Maggie Burns": {
+              "baselineAwayPct": 13.6,
+              "affinityAdjustedAwayPct": 13.6,
+              "chalkAffinityAdjustedAwayPct": 8.96,
+              "weeklyParticipationPct": 96.92
+            },
+            "BringBackPatThePatriot": {
+              "baselineAwayPct": 14.33,
+              "affinityAdjustedAwayPct": 14.33,
+              "chalkAffinityAdjustedAwayPct": 9.47,
+              "weeklyParticipationPct": 96.92
+            },
+            "Sandy Hudson": {
+              "baselineAwayPct": 13.53,
+              "affinityAdjustedAwayPct": 13.53,
+              "chalkAffinityAdjustedAwayPct": 8.91,
+              "weeklyParticipationPct": 96.92
+            },
+            "Liz Greene": {
+              "baselineAwayPct": 12.78,
+              "affinityAdjustedAwayPct": 12.78,
+              "chalkAffinityAdjustedAwayPct": 8.39,
+              "weeklyParticipationPct": 96.92
+            },
+            "chris ware": {
+              "baselineAwayPct": 14.44,
+              "affinityAdjustedAwayPct": 14.44,
+              "chalkAffinityAdjustedAwayPct": 9.54,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Sharifi": {
+              "baselineAwayPct": 14.38,
+              "affinityAdjustedAwayPct": 14.38,
+              "chalkAffinityAdjustedAwayPct": 9.5,
+              "weeklyParticipationPct": 96.92
+            },
+            "Bonnie Schendell": {
+              "baselineAwayPct": 12.5,
+              "affinityAdjustedAwayPct": 12.5,
+              "chalkAffinityAdjustedAwayPct": 8.19,
+              "weeklyParticipationPct": 96.92
+            },
+            "Morgan Doxer": {
+              "baselineAwayPct": 14.32,
+              "affinityAdjustedAwayPct": 14.32,
+              "chalkAffinityAdjustedAwayPct": 9.46,
+              "weeklyParticipationPct": 96.92
+            },
+            "Olin Greene": {
+              "baselineAwayPct": 13.09,
+              "affinityAdjustedAwayPct": 13.09,
+              "chalkAffinityAdjustedAwayPct": 8.6,
+              "weeklyParticipationPct": 96.92
+            },
+            "Stacy Maggard": {
+              "baselineAwayPct": 12.03,
+              "affinityAdjustedAwayPct": 12.03,
+              "chalkAffinityAdjustedAwayPct": 7.87,
+              "weeklyParticipationPct": 96.92
+            },
+            "Aaron Cahn": {
+              "baselineAwayPct": 13.31,
+              "affinityAdjustedAwayPct": 13.31,
+              "chalkAffinityAdjustedAwayPct": 8.75,
+              "weeklyParticipationPct": 66.15
+            },
+            "Beth Gulding": {
+              "baselineAwayPct": 13.4,
+              "affinityAdjustedAwayPct": 13.4,
+              "chalkAffinityAdjustedAwayPct": 8.82,
+              "weeklyParticipationPct": 96.92
+            },
+            "Brian costanzo": {
+              "baselineAwayPct": 16.1,
+              "affinityAdjustedAwayPct": 16.1,
+              "chalkAffinityAdjustedAwayPct": 10.71,
+              "weeklyParticipationPct": 96.92
+            },
+            "Tayler Kenney": {
+              "baselineAwayPct": 13.5,
+              "affinityAdjustedAwayPct": 13.5,
+              "chalkAffinityAdjustedAwayPct": 8.89,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jim Davis": {
+              "baselineAwayPct": 14.05,
+              "affinityAdjustedAwayPct": 14.05,
+              "chalkAffinityAdjustedAwayPct": 9.27,
+              "weeklyParticipationPct": 96.92
+            },
+            "Shaine Anderson": {
+              "baselineAwayPct": 13.15,
+              "affinityAdjustedAwayPct": 13.15,
+              "chalkAffinityAdjustedAwayPct": 8.64,
+              "weeklyParticipationPct": 96.92
+            },
+            "Jen Walton": {
+              "baselineAwayPct": 12.8,
+              "affinityAdjustedAwayPct": 12.8,
+              "chalkAffinityAdjustedAwayPct": 8.41,
+              "weeklyParticipationPct": 96.92
+            },
+            "Susan Bornt": {
+              "baselineAwayPct": 12.98,
+              "affinityAdjustedAwayPct": 20.77,
+              "chalkAffinityAdjustedAwayPct": 18.55,
+              "weeklyParticipationPct": 66.15
+            },
+            "Sydney Jacobs": {
+              "baselineAwayPct": 13.34,
+              "affinityAdjustedAwayPct": 13.34,
+              "chalkAffinityAdjustedAwayPct": 8.77,
+              "weeklyParticipationPct": 50.77
+            }
+          }
+        }
+      },
+      "recommendedPick": "HOU"
+    }
+  ],
+  "players": [
+    {
+      "name": "Maggie Burns",
+      "points": 0,
+      "seasonPoints": 163,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "BringBackPatThePatriot",
+      "points": 0,
+      "seasonPoints": 158,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Sandy Hudson",
+      "points": 0,
+      "seasonPoints": 143,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Liz Greene",
+      "points": 0,
+      "seasonPoints": 158,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "chris ware",
+      "points": 0,
+      "seasonPoints": 152,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Jim Sharifi",
+      "points": 0,
+      "seasonPoints": 158,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Bonnie Schendell",
+      "points": 0,
+      "seasonPoints": 151,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Morgan Doxer",
+      "points": 0,
+      "seasonPoints": 146,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Olin Greene",
+      "points": 0,
+      "seasonPoints": 153,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Stacy Maggard",
+      "points": 0,
+      "seasonPoints": 150,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Aaron Cahn",
+      "points": 0,
+      "seasonPoints": 106,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Beth Gulding",
+      "points": 0,
+      "seasonPoints": 154,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Brian costanzo",
+      "points": 0,
+      "seasonPoints": 133,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Tayler Kenney",
+      "points": 0,
+      "seasonPoints": 147,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Jim Davis",
+      "points": 0,
+      "seasonPoints": 159,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Shaine Anderson",
+      "points": 0,
+      "seasonPoints": 163,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Rob Ham",
+      "points": 0,
+      "seasonPoints": 149,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Jen Walton",
+      "points": 0,
+      "seasonPoints": 146,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Susan Bornt",
+      "points": 0,
+      "seasonPoints": 134,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    },
+    {
+      "name": "Sydney Jacobs",
+      "points": 0,
+      "seasonPoints": 123,
+      "rank": null,
+      "tiebreaker": null,
+      "picks": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pickStatuses": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ]
+    }
+  ],
+  "oddsNote": "Week 17 initial paired DraftKings moneylines from SportsFBI, Dec 29 7:03 PM ET; raw implied and normalized no-vig win percentages calculated from paired American moneylines. Closing odds are not yet known. Kickoff schedule cross-checked with NFL.com.",
+  "scheduleSource": "https://www.nfl.com/news/week-17-schedule-change",
+  "ownershipModelNote": "Training: 4069 observed opponent selections from Weeks 2–16. Excluded Rob, missing picks and 50% or absent no-vig odds. Paired archived closing odds preferred when available, otherwise historical recorded no-vig snapshot. Penalized logistic blend: market, team, home, player chalk, and player-team affinities; weights 0.15/0.10 team-only and 0.45/0.30 player-team, with recency decays .96/.80. Three scenarios baseline, team-affinity override, and stronger-chalk plus affinity, with 1.6x favorite pick odds before affinity; team-affinity rules recomputed through final W16. Recent six-week participation estimates. Actual picks are unknown.",
+  "strategySnapshot": {
+    "recommendedPicks": [
+      "CIN",
+      "JAC",
+      "KC",
+      "LAR",
+      "NO",
+      "CLE",
+      "DAL",
+      "TEN",
+      "BUF",
+      "MIN",
+      "SEA",
+      "LV",
+      "CHI",
+      "SF",
+      "NE",
+      "HOU"
+    ],
+    "marketUnderdogs": [
+      "TEN",
+      "NE",
+      "HOU"
+    ],
+    "suggestedTiebreaker": 42,
+    "modelEstimatedWinSharePct": 11.01,
+    "marketFavoriteSlateEstimatedWinSharePct": 4.9,
+    "scenarioWinSharePct": [
+      10.03,
+      11.15,
+      11.86
+    ],
+    "scenarioFavoriteWinSharePct": [
+      4.8,
+      6.22,
+      3.67
+    ],
+    "simulations": 480000,
+    "alternativeSlates": [
+      {
+        "marketUnderdogs": [
+          "TEN",
+          "HOU"
+        ],
+        "modelEstimatedWinSharePct": 10.66
+      },
+      {
+        "marketUnderdogs": [
+          "TEN",
+          "NYJ",
+          "NE",
+          "HOU"
+        ],
+        "modelEstimatedWinSharePct": 10.57
+      },
+      {
+        "marketUnderdogs": [
+          "ATL",
+          "TEN",
+          "NE",
+          "HOU"
+        ],
+        "modelEstimatedWinSharePct": 10.49
+      },
+      {
+        "marketUnderdogs": [
+          "TEN",
+          "NYJ",
+          "HOU"
+        ],
+        "modelEstimatedWinSharePct": 10.49
+      }
+    ],
+    "notes": "160,000 simulated weeks in each of three ownership models, all 65,536 slates evaluated. Independent market win outcomes and conditional independent opponent picks; variable weekly participation; equal win shares for ties as a proxy for MNF tiebreaker. Provisional strategy, no actual Rob picks recorded. Recheck after each lock. Tiebreaker 42 placeholder based on 41.5 market total, not locked."
+  },
+  "snapshotNote": "Initial pregame capture only. All players' weekly picks and tiebreakers unknown; preceding season totals carried forward solely as context."
+}
