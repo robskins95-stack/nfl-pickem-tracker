@@ -5,23 +5,23 @@
   "capturedAt": "2026-12-30T00:03:00Z",
   "capturedAtPrecision": "Source board update time 7:03 PM ET Dec 29; exact line timestamps unavailable.",
   "robTiebreaker": 44,
-  "completedGames": 0,
+  "completedGames": 1,
   "expectedGames": 16,
   "games": [
     {
       "away": "BAL",
       "home": "CIN",
       "kickoffUtc": "2027-01-01T01:15:00Z",
-      "awayScore": null,
-      "homeScore": null,
-      "winner": null,
+      "awayScore": 30,
+      "homeScore": 37,
+      "winner": "CIN",
       "pick": "CIN",
-      "awayPoolPicks": null,
-      "homePoolPicks": null,
-      "noPickPoolPicks": null,
-      "awayPoolPct": null,
-      "homePoolPct": null,
-      "noPickPoolPct": null,
+      "awayPoolPicks": 0,
+      "homePoolPicks": 14,
+      "noPickPoolPicks": 6,
+      "awayPoolPct": 0,
+      "homePoolPct": 70,
+      "noPickPoolPct": 30,
       "awayMoneyline": 405,
       "homeMoneyline": -534,
       "awayImpliedWinPct": 19.8,
@@ -54,7 +54,29 @@
         "lineType": "initial_weekly_snapshot",
         "note": "Latest displayed DraftKings pair, not an opening or closing line; source page update time recorded, exact per-game quote timestamp unavailable."
       },
-      "closingOdds": null,
+      "closingOdds": {
+        "awayMoneyline": 437,
+        "homeMoneyline": -586,
+        "awayImpliedWinPct": 18.62,
+        "homeImpliedWinPct": 85.42,
+        "awayNoVigWinPct": 17.9,
+        "homeNoVigWinPct": 82.1,
+        "homeSpread": -10.5,
+        "total": 52.5,
+        "source": "Cypher Odds, DraftKings (NJ) via Action Network",
+        "sourceUrl": "https://cypherodds.com/game/baltimore-ravens-at-cincinnati-bengals-2026-12-31",
+        "bookmaker": "DraftKings (NJ)",
+        "lineType": "archived_closing",
+        "retrievedOn": "2027-01-01",
+        "sourceQuoteTimestamp": "2027-01-01T01:15:00Z",
+        "note": "Source lists last stored pregame quote at 8:15 PM ET; last actual moneyline change 8:12 PM ET. Book-specific pair.",
+        "crossCheck": {
+          "source": "Sharp Sully",
+          "sourceUrl": "https://sharpsully.com/nfl/ravens-at-bengals-week-17-2026",
+          "awayMoneyline": 437,
+          "homeMoneyline": -586
+        }
+      },
       "initialOwnershipProjection": {
         "awayPct": 5.24,
         "homePct": 94.76,
@@ -204,7 +226,25 @@
           }
         }
       },
-      "recommendedPick": "CIN"
+      "recommendedPick": "CIN",
+      "ownershipSnapshot": {
+        "source": "CBS Week 17 standings screenshot supplied by Rob (IMG_1438.png), Jan 1 at 7:41 PM ET",
+        "observedAt": "2027-01-02T00:41:00Z",
+        "poolSize": 20,
+        "submittedPicks": 14,
+        "awayPicks": 0,
+        "homePicks": 14,
+        "noPicks": 6,
+        "awaySubmittedPct": 0,
+        "homeSubmittedPct": 100,
+        "opponentsOnly": {
+          "awayPicks": 0,
+          "homePicks": 13,
+          "noPicks": 6,
+          "awaySubmittedPct": 0,
+          "homeSubmittedPct": 100
+        }
+      }
     },
     {
       "away": "WAS",
@@ -402,7 +442,23 @@
           }
         }
       },
-      "recommendedPick": "JAC"
+      "recommendedPick": "JAC",
+      "fridayEveningOdds": {
+        "awayMoneyline": 256,
+        "homeMoneyline": -316,
+        "awayImpliedWinPct": 28.09,
+        "homeImpliedWinPct": 75.96,
+        "awayNoVigWinPct": 27,
+        "homeNoVigWinPct": 73,
+        "homeSpread": -6.5,
+        "total": 43.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "KC",
@@ -600,7 +656,23 @@
           }
         }
       },
-      "recommendedPick": "KC"
+      "recommendedPick": "KC",
+      "fridayEveningOdds": {
+        "awayMoneyline": -393,
+        "homeMoneyline": 311,
+        "awayImpliedWinPct": 79.72,
+        "homeImpliedWinPct": 24.33,
+        "awayNoVigWinPct": 76.62,
+        "homeNoVigWinPct": 23.38,
+        "homeSpread": 7,
+        "total": 43.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "LAR",
@@ -798,7 +870,23 @@
           }
         }
       },
-      "recommendedPick": "LAR"
+      "recommendedPick": "LAR",
+      "fridayEveningOdds": {
+        "awayMoneyline": -191,
+        "homeMoneyline": 160,
+        "awayImpliedWinPct": 65.64,
+        "homeImpliedWinPct": 38.46,
+        "awayNoVigWinPct": 63.05,
+        "homeNoVigWinPct": 36.95,
+        "homeSpread": 3.5,
+        "total": 40.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "NO",
@@ -996,7 +1084,23 @@
           }
         }
       },
-      "recommendedPick": "NO"
+      "recommendedPick": "NO",
+      "fridayEveningOdds": {
+        "awayMoneyline": -131,
+        "homeMoneyline": 111,
+        "awayImpliedWinPct": 56.71,
+        "homeImpliedWinPct": 47.39,
+        "awayNoVigWinPct": 54.47,
+        "homeNoVigWinPct": 45.53,
+        "homeSpread": 2.5,
+        "total": 45.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "IND",
@@ -1194,7 +1298,23 @@
           }
         }
       },
-      "recommendedPick": "CLE"
+      "recommendedPick": "CLE",
+      "fridayEveningOdds": {
+        "awayMoneyline": 238,
+        "homeMoneyline": -291,
+        "awayImpliedWinPct": 29.59,
+        "homeImpliedWinPct": 74.42,
+        "awayNoVigWinPct": 28.45,
+        "homeNoVigWinPct": 71.55,
+        "homeSpread": -6.5,
+        "total": 41.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "NYG",
@@ -1392,7 +1512,23 @@
           }
         }
       },
-      "recommendedPick": "DAL"
+      "recommendedPick": "DAL",
+      "fridayEveningOdds": {
+        "awayMoneyline": 131,
+        "homeMoneyline": -156,
+        "awayImpliedWinPct": 43.29,
+        "homeImpliedWinPct": 60.94,
+        "awayNoVigWinPct": 41.53,
+        "homeNoVigWinPct": 58.47,
+        "homeSpread": -3,
+        "total": 53.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "PIT",
@@ -1590,7 +1726,23 @@
           }
         }
       },
-      "recommendedPick": "TEN"
+      "recommendedPick": "TEN",
+      "fridayEveningOdds": {
+        "awayMoneyline": -145,
+        "homeMoneyline": 123,
+        "awayImpliedWinPct": 59.18,
+        "homeImpliedWinPct": 44.84,
+        "awayNoVigWinPct": 56.89,
+        "homeNoVigWinPct": 43.11,
+        "homeSpread": 2.5,
+        "total": 38.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "BUF",
@@ -1788,7 +1940,23 @@
           }
         }
       },
-      "recommendedPick": "BUF"
+      "recommendedPick": "BUF",
+      "fridayEveningOdds": {
+        "awayMoneyline": -1760,
+        "homeMoneyline": 960,
+        "awayImpliedWinPct": 94.62,
+        "homeImpliedWinPct": 9.43,
+        "awayNoVigWinPct": 90.93,
+        "homeNoVigWinPct": 9.07,
+        "homeSpread": 16.5,
+        "total": 44.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "MIN",
@@ -1986,7 +2154,23 @@
           }
         }
       },
-      "recommendedPick": "MIN"
+      "recommendedPick": "MIN",
+      "fridayEveningOdds": {
+        "awayMoneyline": -187,
+        "homeMoneyline": 157,
+        "awayImpliedWinPct": 65.16,
+        "homeImpliedWinPct": 38.91,
+        "awayNoVigWinPct": 62.61,
+        "homeNoVigWinPct": 37.39,
+        "homeSpread": 3.5,
+        "total": 38.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "SEA",
@@ -2184,7 +2368,23 @@
           }
         }
       },
-      "recommendedPick": "SEA"
+      "recommendedPick": "SEA",
+      "fridayEveningOdds": {
+        "awayMoneyline": -198,
+        "homeMoneyline": 166,
+        "awayImpliedWinPct": 66.44,
+        "homeImpliedWinPct": 37.59,
+        "awayNoVigWinPct": 63.86,
+        "homeNoVigWinPct": 36.14,
+        "homeSpread": 3.5,
+        "total": 45.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "LV",
@@ -2382,7 +2582,23 @@
           }
         }
       },
-      "recommendedPick": "LV"
+      "recommendedPick": "LV",
+      "fridayEveningOdds": {
+        "awayMoneyline": -233,
+        "homeMoneyline": 194,
+        "awayImpliedWinPct": 69.97,
+        "homeImpliedWinPct": 34.01,
+        "awayNoVigWinPct": 67.29,
+        "homeNoVigWinPct": 32.71,
+        "homeSpread": 4.5,
+        "total": 46.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "DET",
@@ -2580,7 +2796,23 @@
           }
         }
       },
-      "recommendedPick": "CHI"
+      "recommendedPick": "CHI",
+      "fridayEveningOdds": {
+        "awayMoneyline": 185,
+        "homeMoneyline": -222,
+        "awayImpliedWinPct": 35.09,
+        "homeImpliedWinPct": 68.94,
+        "awayNoVigWinPct": 33.73,
+        "homeNoVigWinPct": 66.27,
+        "homeSpread": -5.5,
+        "total": 49.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "PHI",
@@ -2778,7 +3010,23 @@
           }
         }
       },
-      "recommendedPick": "SF"
+      "recommendedPick": "SF",
+      "fridayEveningOdds": {
+        "awayMoneyline": 810,
+        "homeMoneyline": -1340,
+        "awayImpliedWinPct": 10.99,
+        "homeImpliedWinPct": 93.06,
+        "awayNoVigWinPct": 10.56,
+        "homeNoVigWinPct": 89.44,
+        "homeSpread": -15.5,
+        "total": 38.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "DEN",
@@ -2976,7 +3224,23 @@
           }
         }
       },
-      "recommendedPick": "NE"
+      "recommendedPick": "NE",
+      "fridayEveningOdds": {
+        "awayMoneyline": -148,
+        "homeMoneyline": 125,
+        "awayImpliedWinPct": 59.68,
+        "homeImpliedWinPct": 44.44,
+        "awayNoVigWinPct": 57.31,
+        "homeNoVigWinPct": 42.69,
+        "homeSpread": 2.5,
+        "total": 38.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     },
     {
       "away": "HOU",
@@ -3174,18 +3438,34 @@
           }
         }
       },
-      "recommendedPick": "HOU"
+      "recommendedPick": "HOU",
+      "fridayEveningOdds": {
+        "awayMoneyline": 147,
+        "homeMoneyline": -175,
+        "awayImpliedWinPct": 40.49,
+        "homeImpliedWinPct": 63.64,
+        "awayNoVigWinPct": 38.88,
+        "homeNoVigWinPct": 61.12,
+        "homeSpread": -3.5,
+        "total": 41.5,
+        "source": "AgentBets.ai DraftKings board",
+        "sourceUrl": "https://agentbets.ai/odds/draftkings/nfl",
+        "bookmaker": "DraftKings",
+        "sourceQuoteTimestamp": "2027-01-02T00:00:00Z",
+        "retrievedOn": "2027-01-01",
+        "lineType": "friday_evening_snapshot"
+      }
     }
   ],
   "players": [
     {
       "name": "Maggie Burns",
-      "points": 0,
-      "seasonPoints": 163,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 164,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3203,7 +3483,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3223,12 +3503,12 @@
     },
     {
       "name": "BringBackPatThePatriot",
-      "points": 0,
-      "seasonPoints": 158,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 159,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3246,7 +3526,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3266,12 +3546,12 @@
     },
     {
       "name": "Sandy Hudson",
-      "points": 0,
-      "seasonPoints": 143,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 144,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3289,7 +3569,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3309,12 +3589,12 @@
     },
     {
       "name": "Liz Greene",
-      "points": 0,
-      "seasonPoints": 158,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 159,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3332,7 +3612,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3352,12 +3632,12 @@
     },
     {
       "name": "chris ware",
-      "points": 0,
-      "seasonPoints": 152,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 153,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3375,7 +3655,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3395,12 +3675,12 @@
     },
     {
       "name": "Jim Sharifi",
-      "points": 0,
-      "seasonPoints": 158,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 159,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3418,7 +3698,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3438,12 +3718,12 @@
     },
     {
       "name": "Bonnie Schendell",
-      "points": 0,
-      "seasonPoints": 151,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 152,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3461,7 +3741,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3481,12 +3761,12 @@
     },
     {
       "name": "Morgan Doxer",
-      "points": 0,
-      "seasonPoints": 146,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 147,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3504,7 +3784,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3526,7 +3806,7 @@
       "name": "Olin Greene",
       "points": 0,
       "seasonPoints": 153,
-      "rank": null,
+      "rank": 15,
       "tiebreaker": null,
       "picks": [
         null,
@@ -3547,7 +3827,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "no_pick",
         "unknown",
         "unknown",
         "unknown",
@@ -3569,7 +3849,7 @@
       "name": "Stacy Maggard",
       "points": 0,
       "seasonPoints": 150,
-      "rank": null,
+      "rank": 15,
       "tiebreaker": null,
       "picks": [
         null,
@@ -3590,7 +3870,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "no_pick",
         "unknown",
         "unknown",
         "unknown",
@@ -3612,7 +3892,7 @@
       "name": "Aaron Cahn",
       "points": 0,
       "seasonPoints": 106,
-      "rank": null,
+      "rank": 15,
       "tiebreaker": null,
       "picks": [
         null,
@@ -3633,7 +3913,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "no_pick",
         "unknown",
         "unknown",
         "unknown",
@@ -3653,12 +3933,12 @@
     },
     {
       "name": "Beth Gulding",
-      "points": 0,
-      "seasonPoints": 154,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 155,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3676,7 +3956,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3696,12 +3976,12 @@
     },
     {
       "name": "Brian costanzo",
-      "points": 0,
-      "seasonPoints": 133,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 134,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3719,7 +3999,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3741,7 +4021,7 @@
       "name": "Tayler Kenney",
       "points": 0,
       "seasonPoints": 147,
-      "rank": null,
+      "rank": 15,
       "tiebreaker": null,
       "picks": [
         null,
@@ -3762,7 +4042,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "no_pick",
         "unknown",
         "unknown",
         "unknown",
@@ -3784,7 +4064,7 @@
       "name": "Jim Davis",
       "points": 0,
       "seasonPoints": 159,
-      "rank": null,
+      "rank": 15,
       "tiebreaker": null,
       "picks": [
         null,
@@ -3805,7 +4085,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "no_pick",
         "unknown",
         "unknown",
         "unknown",
@@ -3825,12 +4105,12 @@
     },
     {
       "name": "Shaine Anderson",
-      "points": 0,
-      "seasonPoints": 163,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 164,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3848,7 +4128,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3868,9 +4148,9 @@
     },
     {
       "name": "Rob Ham",
-      "points": 0,
-      "seasonPoints": 149,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 150,
+      "rank": 1,
       "tiebreaker": 44,
       "picks": [
         "CIN",
@@ -3911,12 +4191,12 @@
     },
     {
       "name": "Jen Walton",
-      "points": 0,
-      "seasonPoints": 146,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 147,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3934,7 +4214,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3954,12 +4234,12 @@
     },
     {
       "name": "Susan Bornt",
-      "points": 0,
-      "seasonPoints": 134,
-      "rank": null,
+      "points": 1,
+      "seasonPoints": 135,
+      "rank": 1,
       "tiebreaker": null,
       "picks": [
-        null,
+        "CIN",
         null,
         null,
         null,
@@ -3977,7 +4257,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "observed",
         "unknown",
         "unknown",
         "unknown",
@@ -3999,7 +4279,7 @@
       "name": "Sydney Jacobs",
       "points": 0,
       "seasonPoints": 123,
-      "rank": null,
+      "rank": 15,
       "tiebreaker": null,
       "picks": [
         null,
@@ -4020,7 +4300,7 @@
         null
       ],
       "pickStatuses": [
-        "unknown",
+        "no_pick",
         "unknown",
         "unknown",
         "unknown",
@@ -4117,8 +4397,8 @@
     ],
     "notes": "160,000 simulated weeks in each of three ownership models, all 65,536 slates evaluated. Independent market win outcomes and conditional independent opponent picks; variable weekly participation; equal win shares for ties as a proxy for MNF tiebreaker. Provisional strategy, no actual Rob picks recorded. Recheck after each lock. Tiebreaker 42 placeholder based on 41.5 market total, not locked."
   },
-  "snapshotNote": "Initial pregame capture; Rob's CBS entry was saved with all 16 selections and a 44-point MNF tiebreaker. Opponents' picks and tiebreakers are unknown. Preceding season totals carried forward as context; all games unplayed.",
-  "lastUpdatedAt": "2026-12-30T00:19:00Z",
+  "snapshotNote": "After TNF: Cincinnati 37, Baltimore 30 (OT). All 14 submitted TNF selections were CIN; 6 missed picks. Three with missed TNF have visible future lock icons, and three have no picks in visible future columns; later submissions remain possible. Upcoming opponent selections remain unknown. Original pregame and ownership projection snapshots preserved.",
+  "lastUpdatedAt": "2027-01-02T00:41:00Z",
   "robPregameSnapshot": {
     "capturedAt": "2026-12-30T00:19:00Z",
     "source": "CBS Week 17 saved picks screenshots supplied by Rob, Dec 29 at 7:19 PM ET (IMG_1435.webp and IMG_1436.png)",
@@ -4141,5 +4421,571 @@
       "HOU"
     ],
     "tiebreaker": 44
+  },
+  "resultSource": {
+    "source": "CBS Week 17 standings screenshot supplied by Rob (IMG_1438.png), Jan 1 at 7:41 PM ET",
+    "images": [
+      "IMG_1438.png"
+    ],
+    "poolSize": 20
+  },
+  "postThursdaySnapshot": {
+    "observedAt": "2027-01-02T00:41:00Z",
+    "source": "CBS Week 17 standings screenshot supplied by Rob (IMG_1438.png), Jan 1 at 7:41 PM ET",
+    "players": [
+      {
+        "name": "Maggie Burns",
+        "points": 1,
+        "seasonPoints": 164,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Shaine Anderson",
+        "points": 1,
+        "seasonPoints": 164,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "BringBackPatThePatriot",
+        "points": 1,
+        "seasonPoints": 159,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Jim Sharifi",
+        "points": 1,
+        "seasonPoints": 159,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Liz Greene",
+        "points": 1,
+        "seasonPoints": 159,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Beth Gulding",
+        "points": 1,
+        "seasonPoints": 155,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "chris ware",
+        "points": 1,
+        "seasonPoints": 153,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Bonnie Schendell",
+        "points": 1,
+        "seasonPoints": 152,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Rob Ham",
+        "points": 1,
+        "seasonPoints": 150,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Jen Walton",
+        "points": 1,
+        "seasonPoints": 147,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Morgan Doxer",
+        "points": 1,
+        "seasonPoints": 147,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Sandy Hudson",
+        "points": 1,
+        "seasonPoints": 144,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Susan Bornt",
+        "points": 1,
+        "seasonPoints": 135,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Brian costanzo",
+        "points": 1,
+        "seasonPoints": 134,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Jim Davis",
+        "points": 0,
+        "seasonPoints": 159,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Olin Greene",
+        "points": 0,
+        "seasonPoints": 153,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Stacy Maggard",
+        "points": 0,
+        "seasonPoints": 150,
+        "visibleUpcomingStatus": "no_picks_in_visible_columns"
+      },
+      {
+        "name": "Tayler Kenney",
+        "points": 0,
+        "seasonPoints": 147,
+        "visibleUpcomingStatus": "submitted_or_locked_visible"
+      },
+      {
+        "name": "Sydney Jacobs",
+        "points": 0,
+        "seasonPoints": 123,
+        "visibleUpcomingStatus": "no_picks_in_visible_columns"
+      },
+      {
+        "name": "Aaron Cahn",
+        "points": 0,
+        "seasonPoints": 106,
+        "visibleUpcomingStatus": "no_picks_in_visible_columns"
+      }
+    ],
+    "note": "Only upcoming columns visible in screenshot assessed; no future picks inferred for opponents."
+  },
+  "fridayStrategySnapshot": {
+    "observedAt": "2027-01-02T00:41:00Z",
+    "source": "CBS standings plus AgentBets.ai 7 PM ET DraftKings market snapshot",
+    "recommendedPicks": [
+      "CIN",
+      "JAC",
+      "KC",
+      "LAR",
+      "NO",
+      "CLE",
+      "DAL",
+      "TEN",
+      "BUF",
+      "MIN",
+      "SEA",
+      "LV",
+      "CHI",
+      "SF",
+      "NE",
+      "HOU"
+    ],
+    "marketUnderdogs": [
+      "TEN",
+      "NE",
+      "HOU"
+    ],
+    "modelEstimatedWinSharePct": 11.95,
+    "marketFavoriteSlateEstimatedWinSharePct": 6.91,
+    "scenarioWinSharePct": [
+      11.37,
+      11.99,
+      12.49
+    ],
+    "simulations": 270000,
+    "alternativeSlates": [
+      {
+        "remainingPicks": [
+          "JAC",
+          "KC",
+          "LAR",
+          "ATL",
+          "CLE",
+          "DAL",
+          "TEN",
+          "BUF",
+          "MIN",
+          "SEA",
+          "LV",
+          "CHI",
+          "SF",
+          "NE",
+          "HOU"
+        ],
+        "marketUnderdogs": [
+          "ATL",
+          "TEN",
+          "NE",
+          "HOU"
+        ],
+        "modelEstimatedWinSharePct": 11.8
+      },
+      {
+        "remainingPicks": [
+          "JAC",
+          "KC",
+          "LAR",
+          "NO",
+          "CLE",
+          "DAL",
+          "TEN",
+          "BUF",
+          "NYJ",
+          "SEA",
+          "LV",
+          "CHI",
+          "SF",
+          "NE",
+          "GB"
+        ],
+        "marketUnderdogs": [
+          "TEN",
+          "NYJ",
+          "NE"
+        ],
+        "modelEstimatedWinSharePct": 11.77
+      },
+      {
+        "remainingPicks": [
+          "JAC",
+          "KC",
+          "LAR",
+          "NO",
+          "CLE",
+          "DAL",
+          "TEN",
+          "BUF",
+          "NYJ",
+          "SEA",
+          "LV",
+          "CHI",
+          "SF",
+          "DEN",
+          "HOU"
+        ],
+        "marketUnderdogs": [
+          "TEN",
+          "NYJ",
+          "HOU"
+        ],
+        "modelEstimatedWinSharePct": 11.72
+      },
+      {
+        "remainingPicks": [
+          "JAC",
+          "KC",
+          "LAR",
+          "ATL",
+          "CLE",
+          "DAL",
+          "TEN",
+          "BUF",
+          "MIN",
+          "SEA",
+          "LV",
+          "CHI",
+          "SF",
+          "DEN",
+          "HOU"
+        ],
+        "marketUnderdogs": [
+          "ATL",
+          "TEN",
+          "HOU"
+        ],
+        "modelEstimatedWinSharePct": 11.7
+      },
+      {
+        "remainingPicks": [
+          "JAC",
+          "KC",
+          "LAR",
+          "ATL",
+          "CLE",
+          "DAL",
+          "TEN",
+          "BUF",
+          "MIN",
+          "SEA",
+          "LV",
+          "CHI",
+          "SF",
+          "NE",
+          "GB"
+        ],
+        "marketUnderdogs": [
+          "ATL",
+          "TEN",
+          "NE"
+        ],
+        "modelEstimatedWinSharePct": 11.66
+      },
+      {
+        "remainingPicks": [
+          "JAC",
+          "KC",
+          "LAR",
+          "NO",
+          "CLE",
+          "DAL",
+          "TEN",
+          "BUF",
+          "NYJ",
+          "SEA",
+          "LV",
+          "CHI",
+          "SF",
+          "NE",
+          "HOU"
+        ],
+        "marketUnderdogs": [
+          "TEN",
+          "NYJ",
+          "NE",
+          "HOU"
+        ],
+        "modelEstimatedWinSharePct": 11.65
+      }
+    ],
+    "perGame": [
+      {
+        "game": "WAS@JAC",
+        "ourPick": "JAC",
+        "winPct": 73,
+        "projectedOpponentOwnershipPct": [
+          87.45,
+          82.17,
+          86.05
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 9.21
+      },
+      {
+        "game": "KC@LAC",
+        "ourPick": "KC",
+        "winPct": 76.62,
+        "projectedOpponentOwnershipPct": [
+          97,
+          96.91,
+          97.99
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 9.08
+      },
+      {
+        "game": "LAR@TB",
+        "ourPick": "LAR",
+        "winPct": 63.05,
+        "projectedOpponentOwnershipPct": [
+          78.82,
+          77.77,
+          84.08
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 10.99
+      },
+      {
+        "game": "NO@ATL",
+        "ourPick": "NO",
+        "winPct": 54.47,
+        "projectedOpponentOwnershipPct": [
+          65.01,
+          60.95,
+          69.31
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 11.8
+      },
+      {
+        "game": "IND@CLE",
+        "ourPick": "CLE",
+        "winPct": 71.55,
+        "projectedOpponentOwnershipPct": [
+          92.96,
+          91.5,
+          94.18
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 9.92
+      },
+      {
+        "game": "NYG@DAL",
+        "ourPick": "DAL",
+        "winPct": 58.47,
+        "projectedOpponentOwnershipPct": [
+          43.16,
+          43.97,
+          53.82
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 10.03
+      },
+      {
+        "game": "PIT@TEN",
+        "ourPick": "TEN",
+        "winPct": 43.11,
+        "projectedOpponentOwnershipPct": [
+          14.08,
+          14.55,
+          9.98
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 10.55
+      },
+      {
+        "game": "BUF@MIA",
+        "ourPick": "BUF",
+        "winPct": 90.93,
+        "projectedOpponentOwnershipPct": [
+          98.21,
+          98.14,
+          98.83
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 6.05
+      },
+      {
+        "game": "MIN@NYJ",
+        "ourPick": "MIN",
+        "winPct": 62.61,
+        "projectedOpponentOwnershipPct": [
+          88.84,
+          89.22,
+          92.33
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 11.65
+      },
+      {
+        "game": "SEA@CAR",
+        "ourPick": "SEA",
+        "winPct": 63.86,
+        "projectedOpponentOwnershipPct": [
+          72.04,
+          71.12,
+          79.25
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 10.42
+      },
+      {
+        "game": "LV@ARI",
+        "ourPick": "LV",
+        "winPct": 67.29,
+        "projectedOpponentOwnershipPct": [
+          90.62,
+          90.97,
+          93.89
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 10.73
+      },
+      {
+        "game": "DET@CHI",
+        "ourPick": "CHI",
+        "winPct": 66.27,
+        "projectedOpponentOwnershipPct": [
+          76.56,
+          76.74,
+          84.09
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 10.34
+      },
+      {
+        "game": "PHI@SF",
+        "ourPick": "SF",
+        "winPct": 89.44,
+        "projectedOpponentOwnershipPct": [
+          97.39,
+          80.92,
+          82.24
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 6.17
+      },
+      {
+        "game": "DEN@NE",
+        "ourPick": "NE",
+        "winPct": 42.69,
+        "projectedOpponentOwnershipPct": [
+          27.32,
+          26.08,
+          18.56
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 11.64
+      },
+      {
+        "game": "HOU@GB",
+        "ourPick": "HOU",
+        "winPct": 38.88,
+        "projectedOpponentOwnershipPct": [
+          13.37,
+          13.91,
+          9.41
+        ],
+        "expectedActiveOpponents": [
+          16,
+          16.6,
+          17.2
+        ],
+        "onePickFlipEstimatedWinSharePct": 11.61
+      }
+    ],
+    "notes": "Three 90k-simulation scenarios; all 32768 remaining slates evaluated. Conditioned on observed Thursday score; 13 tied opponents and 3 trailing opponents with visible upcoming lock icons treated active; 3 with no visible upcoming picks modeled as inactive/possible late entrants (0%, 25%, 50%; Sydney probability 0.4x). Updated opponent pick odds approximately via logit market change factors 1.8 or 1.2 on original per-player forecast. Independent game outcomes and conditional opponent picks, equal tie shares proxy; probabilities approximate model output, not actual odds. No actual Rob picks changed. Friday injuries: Drake Maye OUT per Patriots, CeeDee Lamb expected out per Cowboys; reflected to extent market priced them. Source URLs https://www.patriots.com/news/week-17-injury-report-patriots-vs-broncos and https://www.dallascowboys.com/news/updates-december-2026."
   }
 }
